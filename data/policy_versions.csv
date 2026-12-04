@@ -1,0 +1,1061 @@
+company,doc,group,timestamp,original,date,quarter,words,real_text,ai_terms,text_hash,ai_per_10k,real_change
+Adobe,ML FAQ,platform,20190104055716,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2019-01-04,2019Q1,975,True,20,a067d266530edff1fe718296121441b5,205.12820512820514,False
+Adobe,ML FAQ,platform,20190414031630,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2019-04-14,2019Q2,932,True,22,f90ec2d0f1b51ed6cf26a3703d56bf48,236.05150214592277,True
+Adobe,ML FAQ,platform,20190708165829,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2019-07-08,2019Q3,932,True,22,f90ec2d0f1b51ed6cf26a3703d56bf48,236.05150214592277,False
+Adobe,ML FAQ,platform,20191008163415,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2019-10-08,2019Q4,936,True,22,27b69477109a9fbdcbb4ac731208ecc2,235.04273504273505,True
+Adobe,ML FAQ,platform,20200215044139,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2020-02-15,2020Q1,804,True,23,9b7d2e4e24adfc6e2322df04591bfb70,286.06965174129357,True
+Adobe,ML FAQ,platform,20200428004902,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2020-04-28,2020Q2,977,True,35,6c03f8b476811291764e529ac196b974,358.23950870010236,True
+Adobe,ML FAQ,platform,20200812215026,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2020-08-12,2020Q3,1254,True,38,a275835af01237603025fecf36a1b9f3,303.03030303030306,True
+Adobe,ML FAQ,platform,20201112025620,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2020-11-12,2020Q4,1254,True,38,a275835af01237603025fecf36a1b9f3,303.03030303030306,False
+Adobe,ML FAQ,platform,20210429001905,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2021-04-29,2021Q2,1475,True,49,80b67af7c06d5ad5777beffa50c18ccb,332.20338983050846,True
+Adobe,ML FAQ,platform,20210717212711,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2021-07-17,2021Q3,1475,True,49,80b67af7c06d5ad5777beffa50c18ccb,332.20338983050846,False
+Adobe,ML FAQ,platform,20211009143419,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2021-10-09,2021Q4,1390,True,46,b364f71b548fdd3239702ca7cb660901,330.9352517985611,True
+Adobe,ML FAQ,platform,20220128170353,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2022-01-28,2022Q1,1399,True,46,466b7d621d299746f8d61d6aafd8cb94,328.80629020729094,True
+Adobe,ML FAQ,platform,20220616070534,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2022-06-16,2022Q2,1400,True,46,348f44afb31a01355d6a3cac648749d3,328.57142857142856,True
+Adobe,ML FAQ,platform,20220726023442,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2022-07-26,2022Q3,1400,True,46,348f44afb31a01355d6a3cac648749d3,328.57142857142856,False
+Adobe,ML FAQ,platform,20221012022335,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2022-10-12,2022Q4,1124,True,11,ab5631716bb29cf4c900a0319687d0c3,97.86476868327402,True
+Adobe,ML FAQ,platform,20230103200423,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2023-01-03,2023Q1,1124,True,11,ab5631716bb29cf4c900a0319687d0c3,97.86476868327402,False
+Adobe,ML FAQ,platform,20230623085128,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2023-06-23,2023Q2,1130,True,11,6770e9cc2da2d1399e0d5f49648d32de,97.34513274336283,True
+Adobe,ML FAQ,platform,20230705124111,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2023-07-05,2023Q3,1130,True,11,6770e9cc2da2d1399e0d5f49648d32de,97.34513274336283,False
+Adobe,ML FAQ,platform,20231122173536,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2023-11-22,2023Q4,1281,True,11,e7db11e13ae39b9367eb192e1150253c,85.87041373926621,True
+Adobe,ML FAQ,platform,20240119215239,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2024-01-19,2024Q1,1287,True,11,6df1789100051d497992e0abb2071d15,85.47008547008548,True
+Adobe,ML FAQ,platform,20240414053809,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2024-04-14,2024Q2,1293,True,12,6ee1e9f265c9dd41a7a9088d60fc49b8,92.80742459396751,True
+Adobe,ML FAQ,platform,20240724030842,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2024-07-24,2024Q3,920,True,4,fd5e20726f2942c14a8bad7ab84a2a2b,43.47826086956522,True
+Adobe,ML FAQ,platform,20241029094029,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2024-10-29,2024Q4,893,True,4,7a208894752b13608e687a6c3b1e7254,44.79283314669653,True
+Adobe,ML FAQ,platform,20250103230541,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2025-01-03,2025Q1,864,True,4,68d1b404711ab15a1c720fee1a91b28f,46.29629629629629,True
+Adobe,ML FAQ,platform,20250407113510,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2025-04-07,2025Q2,865,True,4,d9468e5251ccc26dabaa676b889721af,46.24277456647399,True
+Adobe,ML FAQ,platform,20250701204244,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2025-07-01,2025Q3,865,True,4,d9468e5251ccc26dabaa676b889721af,46.24277456647399,False
+Adobe,ML FAQ,platform,20251001022453,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2025-10-01,2025Q4,865,True,4,900e81eed525482d50dc211e46c59718,46.24277456647399,True
+Adobe,ML FAQ,platform,20260109072609,https://helpx.adobe.com/manage-account/using/machine-learning-faq.html,2026-01-09,2026Q1,865,True,4,900e81eed525482d50dc211e46c59718,46.24277456647399,False
+Adobe,privacy,platform,20190102092550,https://www.adobe.com/privacy/policy.html,2019-01-02,2019Q1,4153,True,3,6565c5ce2bb7c0587b711044f927205c,7.223693715386468,False
+Adobe,privacy,platform,20190401191723,https://www.adobe.com/privacy/policy.html,2019-04-01,2019Q2,4159,True,3,9d9e58e41c85d3413c1c8367fee7a3f8,7.21327242125511,True
+Adobe,privacy,platform,20190701001722,https://www.adobe.com/privacy/policy.html,2019-07-01,2019Q3,4159,True,3,9d9e58e41c85d3413c1c8367fee7a3f8,7.21327242125511,False
+Adobe,privacy,platform,20191001004311,https://www.adobe.com/privacy/policy.html,2019-10-01,2019Q4,4163,True,3,b08cb7ee74bab8a63c2a49423681b099,7.20634158059092,True
+Adobe,privacy,platform,20200101000153,https://www.adobe.com/privacy/policy.html,2020-01-01,2020Q1,4787,True,3,278538ba1bcd031e90f1e7e30dbde95b,6.266973052015876,True
+Adobe,privacy,platform,20200401000834,https://www.adobe.com/privacy/policy.html,2020-04-01,2020Q2,4787,True,3,278538ba1bcd031e90f1e7e30dbde95b,6.266973052015876,False
+Adobe,privacy,platform,20200701022155,https://www.adobe.com/privacy/policy.html,2020-07-01,2020Q3,4787,True,3,278538ba1bcd031e90f1e7e30dbde95b,6.266973052015876,False
+Adobe,privacy,platform,20201001013646,https://www.adobe.com/privacy/policy.html,2020-10-01,2020Q4,4781,True,3,49770a361a9dee80ec31ea3360b32d4f,6.274837900020916,True
+Adobe,privacy,platform,20210101030124,https://www.adobe.com/privacy/policy.html,2021-01-01,2021Q1,4973,True,3,e6c35e37a85c287e4c8d3aa7ae3d4d53,6.032575909913533,True
+Adobe,privacy,platform,20210401020232,https://www.adobe.com/privacy/policy.html,2021-04-01,2021Q2,4973,True,3,e6c35e37a85c287e4c8d3aa7ae3d4d53,6.032575909913533,False
+Adobe,privacy,platform,20210701022726,https://www.adobe.com/privacy/policy.html,2021-07-01,2021Q3,4973,True,3,e6c35e37a85c287e4c8d3aa7ae3d4d53,6.032575909913533,False
+Adobe,privacy,platform,20211001012550,https://www.adobe.com/privacy/policy.html,2021-10-01,2021Q4,4973,True,3,e6c35e37a85c287e4c8d3aa7ae3d4d53,6.032575909913533,False
+Adobe,privacy,platform,20220101013523,https://www.adobe.com/privacy/policy.html,2022-01-01,2022Q1,4972,True,3,60e630a3899dffe1aa2e8205ece69420,6.033789219629927,True
+Adobe,privacy,platform,20220401024406,https://www.adobe.com/privacy/policy.html,2022-04-01,2022Q2,5548,True,3,0cf54c20aeadf023fe7dcfb04d287332,5.407354001441961,True
+Adobe,privacy,platform,20220701004403,https://www.adobe.com/privacy/policy.html,2022-07-01,2022Q3,5548,True,3,b321d0f5bbe7aca8eb540377f8f111d8,5.407354001441961,True
+Adobe,privacy,platform,20221001000620,https://www.adobe.com/privacy/policy.html,2022-10-01,2022Q4,5548,True,3,b321d0f5bbe7aca8eb540377f8f111d8,5.407354001441961,False
+Adobe,privacy,platform,20230101061754,https://www.adobe.com/privacy/policy.html,2023-01-01,2023Q1,6170,True,3,c706df4807893652e7cc14a6b938e413,4.862236628849271,True
+Adobe,privacy,platform,20230401015540,https://www.adobe.com/privacy/policy.html,2023-04-01,2023Q2,6170,True,3,c706df4807893652e7cc14a6b938e413,4.862236628849271,False
+Adobe,privacy,platform,20230701055519,https://www.adobe.com/privacy/policy.html,2023-07-01,2023Q3,6212,True,3,86a597f668dfc532e5b529df222bd6f4,4.829362524146813,True
+Adobe,privacy,platform,20231001044115,https://www.adobe.com/privacy/policy.html,2023-10-01,2023Q4,6609,True,5,b66510edb440b8f349f04855a117b321,7.565441065214102,True
+Adobe,privacy,platform,20240101002837,https://www.adobe.com/privacy/policy.html,2024-01-01,2024Q1,6748,True,5,dafcb25fc498819fbad5a18d0e8894e2,7.409602845287492,True
+Adobe,privacy,platform,20240401002354,https://www.adobe.com/privacy/policy.html,2024-04-01,2024Q2,6756,True,5,a7633ac0c27c6b5c2078bbaaa13c2ee9,7.400828892835998,True
+Adobe,privacy,platform,20240701045949,https://www.adobe.com/privacy/policy.html,2024-07-01,2024Q3,6970,True,2,d2a7ae4f5b03384251b62eda094f6282,2.869440459110473,True
+Adobe,privacy,platform,20241001023337,https://www.adobe.com/privacy/policy.html,2024-10-01,2024Q4,6970,True,2,d2a7ae4f5b03384251b62eda094f6282,2.869440459110473,False
+Adobe,privacy,platform,20250101003516,https://www.adobe.com/privacy/policy.html,2025-01-01,2025Q1,6970,True,2,d2a7ae4f5b03384251b62eda094f6282,2.869440459110473,False
+Adobe,privacy,platform,20250401185650,https://www.adobe.com/privacy/policy.html,2025-04-01,2025Q2,6963,True,2,aa1c214a02dec355fde6ca285c3b551c,2.8723251472066638,True
+Adobe,privacy,platform,20250701165922,https://www.adobe.com/privacy/policy.html,2025-07-01,2025Q3,6440,True,2,668293bed6fd0540ceb21c513edd1d49,3.1055900621118013,True
+Adobe,privacy,platform,20251001055343,https://www.adobe.com/privacy/policy.html,2025-10-01,2025Q4,6414,True,2,8ec11aaf2e99d8d4d877033b90d0d841,3.1181789834736513,True
+Adobe,privacy,platform,20260101033358,https://www.adobe.com/privacy/policy.html,2026-01-01,2026Q1,6598,True,2,f84f729545073c293ee4e52ad082b50b,3.031221582297666,True
+Adobe,privacy,platform,20260401000815,https://www.adobe.com/privacy/policy.html,2026-04-01,2026Q2,6598,True,2,f84f729545073c293ee4e52ad082b50b,3.031221582297666,False
+Adobe,privacy,platform,20260701075508,https://www.adobe.com/privacy/policy.html,2026-07-01,2026Q3,6598,True,2,f84f729545073c293ee4e52ad082b50b,3.031221582297666,False
+Adobe,privacy,platform,20261001004027,https://www.adobe.com/privacy/policy.html,2026-10-01,2026Q4,6598,True,2,f84f729545073c293ee4e52ad082b50b,3.031221582297666,False
+Adobe,terms,platform,20190102162736,https://www.adobe.com/legal/terms.html,2019-01-02,2019Q1,5137,True,2,50ac5cf6414406c00d9ae17d57ed6a35,3.8933229511387974,False
+Adobe,terms,platform,20190402084149,https://www.adobe.com/legal/terms.html,2019-04-02,2019Q2,5136,True,2,465bbca46c41800d08f98890e6cacc88,3.894080996884735,True
+Adobe,terms,platform,20190701021651,https://www.adobe.com/legal/terms.html,2019-07-01,2019Q3,5134,True,2,c71cab888d25a10ee5c1ec824766b125,3.8955979742890534,True
+Adobe,terms,platform,20191001120145,https://www.adobe.com/legal/terms.html,2019-10-01,2019Q4,5132,True,2,167eb022c7998a3ad89b5a77d08bda01,3.897116134060795,True
+Adobe,terms,platform,20200101021806,https://www.adobe.com/legal/terms.html,2020-01-01,2020Q1,5132,True,2,167eb022c7998a3ad89b5a77d08bda01,3.897116134060795,False
+Adobe,terms,platform,20200401013654,https://www.adobe.com/legal/terms.html,2020-04-01,2020Q2,5151,True,2,ef6a08f88331a882675d521d8139e328,3.8827412152980005,True
+Adobe,terms,platform,20200701044730,https://www.adobe.com/legal/terms.html,2020-07-01,2020Q3,7483,True,3,88945e5f03a4a7052929360749bffeb5,4.009087264466124,True
+Adobe,terms,platform,20201001044603,https://www.adobe.com/legal/terms.html,2020-10-01,2020Q4,7486,True,3,f088d43b0204ddfcfdf8a7962533302b,4.007480630510286,True
+Adobe,terms,platform,20210101003157,https://www.adobe.com/legal/terms.html,2021-01-01,2021Q1,7486,True,3,f088d43b0204ddfcfdf8a7962533302b,4.007480630510286,False
+Adobe,terms,platform,20210401051019,https://www.adobe.com/legal/terms.html,2021-04-01,2021Q2,7486,True,3,f088d43b0204ddfcfdf8a7962533302b,4.007480630510286,False
+Adobe,terms,platform,20210701035502,https://www.adobe.com/legal/terms.html,2021-07-01,2021Q3,7492,True,3,2a26cdaaab2921e3ca224eb82eaa9393,4.00427122263748,True
+Adobe,terms,platform,20211001012618,https://www.adobe.com/legal/terms.html,2021-10-01,2021Q4,7497,True,3,1fc2b7501c97d7616560311c9cd5fe92,4.001600640256103,True
+Adobe,terms,platform,20220101013614,https://www.adobe.com/legal/terms.html,2022-01-01,2022Q1,7500,True,3,d4d878c57e5913cb847cd8d939b75e7a,4.0,True
+Adobe,terms,platform,20220401003105,https://www.adobe.com/legal/terms.html,2022-04-01,2022Q2,7500,True,3,11c3ddd1970d349e6c92f2a0138b15a7,4.0,True
+Adobe,terms,platform,20220701020839,https://www.adobe.com/legal/terms.html,2022-07-01,2022Q3,7499,True,3,205d8c31b5f268d31f3936b91b4629a5,4.000533404453927,True
+Adobe,terms,platform,20221001203551,https://www.adobe.com/legal/terms.html,2022-10-01,2022Q4,9611,True,7,8fd15327ff646009f869f19d8d6d4059,7.283321194464676,True
+Adobe,terms,platform,20230101000029,https://www.adobe.com/legal/terms.html,2023-01-01,2023Q1,9611,True,7,8fd15327ff646009f869f19d8d6d4059,7.283321194464676,False
+Adobe,terms,platform,20230401215833,https://www.adobe.com/legal/terms.html,2023-04-01,2023Q2,9797,True,11,526e92036e18809e84eb5210d4ca1f58,11.22792691640298,True
+Adobe,terms,platform,20230701181140,https://www.adobe.com/legal/terms.html,2023-07-01,2023Q3,9818,True,11,a1c958f07356ae186e1d0d04218ac73d,11.203911183540436,True
+Adobe,terms,platform,20231001072016,https://www.adobe.com/legal/terms.html,2023-10-01,2023Q4,9823,True,12,ee42d4d7c3b0d28585e6bbdffe69a972,12.216227221826326,True
+Adobe,terms,platform,20240101024553,https://www.adobe.com/legal/terms.html,2024-01-01,2024Q1,9823,True,12,ee42d4d7c3b0d28585e6bbdffe69a972,12.216227221826326,False
+Adobe,terms,platform,20240401184014,https://www.adobe.com/legal/terms.html,2024-04-01,2024Q2,10221,True,13,3e7172a75385dc5f18fec3722b47fc79,12.71891204383133,True
+Adobe,terms,platform,20240701135432,https://www.adobe.com/legal/terms.html,2024-07-01,2024Q3,12070,True,21,8e0455dddda8e28d3e85ea8cb24b1e8b,17.39850869925435,True
+Adobe,terms,platform,20241001132137,https://www.adobe.com/legal/terms.html,2024-10-01,2024Q4,12070,True,21,8e0455dddda8e28d3e85ea8cb24b1e8b,17.39850869925435,False
+Adobe,terms,platform,20250101210746,https://www.adobe.com/legal/terms.html,2025-01-01,2025Q1,12075,True,21,e72d075204c7abce86ca14a5ae4c00d6,17.391304347826086,True
+Adobe,terms,platform,20250401050200,https://www.adobe.com/legal/terms.html,2025-04-01,2025Q2,11992,True,19,77f9551c8499364755bd4f5b318947e1,15.843895930620414,True
+Adobe,terms,platform,20250701204559,https://www.adobe.com/legal/terms.html,2025-07-01,2025Q3,11990,True,19,c2740e4ee7191b0ec41d1349908550f8,15.8465387823186,True
+Adobe,terms,platform,20251001074937,https://www.adobe.com/legal/terms.html,2025-10-01,2025Q4,12003,True,19,1595986b29b27b44266b5a114ef468bc,15.829375989335999,True
+Adobe,terms,platform,20260101033359,https://www.adobe.com/legal/terms.html,2026-01-01,2026Q1,12012,True,19,b131242666943ee25b65674e61fa9604,15.817515817515817,True
+Adobe,terms,platform,20260401043629,https://www.adobe.com/legal/terms.html,2026-04-01,2026Q2,12012,True,19,ae5adc81f72a6f3669e580efde6c91aa,15.817515817515817,True
+Adobe,terms,platform,20260701035028,https://www.adobe.com/legal/terms.html,2026-07-01,2026Q3,11996,True,19,6309515215eccd3ac0f0296a9d2cf028,15.838612870956986,True
+Anthropic,privacy,AI lab,20240225205441,https://www.anthropic.com/legal/privacy,2024-02-25,2024Q1,2816,True,5,90d75d0e564cee3934e6ad1340c77785,17.755681818181817,False
+Anthropic,privacy,AI lab,20240401064328,https://www.anthropic.com/legal/privacy,2024-04-01,2024Q2,3246,True,7,000274ac23323edf024685ab62b1dee6,21.565003080714725,True
+Anthropic,privacy,AI lab,20240701234555,https://www.anthropic.com/legal/privacy,2024-07-01,2024Q3,3896,True,8,f67da6aea7556900aaa35b3aa58c30cf,20.53388090349076,True
+Anthropic,privacy,AI lab,20241001142130,https://www.anthropic.com/legal/privacy,2024-10-01,2024Q4,4505,True,8,79af49cd8a43ab3e77e396549e5ba043,17.758046614872367,True
+Anthropic,privacy,AI lab,20250101020724,https://www.anthropic.com/legal/privacy,2025-01-01,2025Q1,4717,True,8,eff6b4d68040db7a623873ba17fdffd4,16.959932160271357,True
+Anthropic,privacy,AI lab,20250402200611,https://www.anthropic.com/legal/privacy,2025-04-02,2025Q2,4826,True,8,85c642baa8651db3ec18a8030552d0b6,16.576875259013676,True
+Anthropic,privacy,AI lab,20250702010806,https://www.anthropic.com/legal/privacy,2025-07-02,2025Q3,4833,True,8,4ba43543925992963e4b7e0d2be4c6a5,16.552865714876887,True
+Anthropic,privacy,AI lab,20251001025550,https://www.anthropic.com/legal/privacy,2025-10-01,2025Q4,4993,True,11,47c9de8ff3bc797cedbd3cad341bc57f,22.030843180452635,True
+Anthropic,privacy,AI lab,20260101085212,https://www.anthropic.com/legal/privacy,2026-01-01,2026Q1,5140,True,11,c3e7b74301a81c1f02a6f73e3d3f69f7,21.400778210116734,True
+Anthropic,privacy,AI lab,20260401044045,https://www.anthropic.com/legal/privacy,2026-04-01,2026Q2,5150,True,11,75a7706e67386fffce0d1666bb22f820,21.359223300970875,True
+Anthropic,privacy,AI lab,20260701143549,https://www.anthropic.com/legal/privacy,2026-07-01,2026Q3,5883,True,11,e0a5bd02ab28209ba31408016a2911ac,18.697943226245112,True
+Anthropic,privacy,AI lab,20261001070213,https://www.anthropic.com/legal/privacy,2026-10-01,2026Q4,6168,True,11,ae20344021c8446161e703e1166ea8f8,17.833981841763944,True
+Anthropic,terms,AI lab,20240225205440,https://www.anthropic.com/legal/consumer-terms,2024-02-25,2024Q1,3883,True,6,341ae22bfcb0dc693a4ba1d650bf15c6,15.45197012619109,False
+Anthropic,terms,AI lab,20240401023651,https://www.anthropic.com/legal/consumer-terms,2024-04-01,2024Q2,3883,True,6,341ae22bfcb0dc693a4ba1d650bf15c6,15.45197012619109,False
+Anthropic,terms,AI lab,20240704215943,https://www.anthropic.com/legal/consumer-terms,2024-07-04,2024Q3,5185,True,6,09d5ddcc9c227061b8ed0593fadd1bb9,11.571841851494696,True
+Anthropic,terms,AI lab,20241001141606,https://www.anthropic.com/legal/consumer-terms,2024-10-01,2024Q4,5185,True,6,09d5ddcc9c227061b8ed0593fadd1bb9,11.571841851494696,False
+Anthropic,terms,AI lab,20250101020721,https://www.anthropic.com/legal/consumer-terms,2025-01-01,2025Q1,5176,True,6,420c79b71cb992a940ab96711f923436,11.5919629057187,True
+Anthropic,terms,AI lab,20250406110257,https://www.anthropic.com/legal/consumer-terms,2025-04-06,2025Q2,4142,True,6,97b3c5f72bba691eea825258ff9aa9dd,14.485755673587638,True
+Anthropic,terms,AI lab,20250701004641,https://www.anthropic.com/legal/consumer-terms,2025-07-01,2025Q3,5505,True,6,bfc81c6e0c28cc8e08575ce98130868a,10.899182561307903,True
+Anthropic,terms,AI lab,20251001041136,https://www.anthropic.com/legal/consumer-terms,2025-10-01,2025Q4,4725,True,5,ddaa9f6be73a63ba39068206ce9c5b9f,10.582010582010582,True
+Anthropic,terms,AI lab,20260101085326,https://www.anthropic.com/legal/consumer-terms,2026-01-01,2026Q1,5949,True,5,e7a0cc31842bb22d0878a9d65985c27d,8.404773911581778,True
+Anthropic,terms,AI lab,20260402033509,https://www.anthropic.com/legal/consumer-terms,2026-04-02,2026Q2,5949,True,5,ed5a7f43b353624a1c136a3ec1e6ab86,8.404773911581778,True
+Anthropic,terms,AI lab,20260701065756,https://www.anthropic.com/legal/consumer-terms,2026-07-01,2026Q3,4703,True,5,b6ad202b581da3cb6aa8be07b359e414,10.6315118009781,True
+Anthropic,terms,AI lab,20261001070215,https://www.anthropic.com/legal/consumer-terms,2026-10-01,2026Q4,4703,True,5,b6ad202b581da3cb6aa8be07b359e414,10.6315118009781,False
+Discord,privacy,platform,20200504203421,https://discord.com/privacy,2020-05-04,2020Q2,3146,True,0,43d7c64317d48305713a795d2dccb37e,0.0,False
+Discord,privacy,platform,20200701185904,https://discord.com/privacy,2020-07-01,2020Q3,3375,True,0,343b145189c2363f1dac652ea0bf40eb,0.0,True
+Discord,privacy,platform,20201001144426,https://discord.com/privacy,2020-10-01,2020Q4,3412,True,0,106c02634f57df691aca0600d3460a97,0.0,True
+Discord,privacy,platform,20210101055734,https://discord.com/privacy,2021-01-01,2021Q1,3424,True,0,52d52b173e8686917e188685aeaa32d6,0.0,True
+Discord,privacy,platform,20210401020324,https://discord.com/privacy,2021-04-01,2021Q2,3424,True,0,52d52b173e8686917e188685aeaa32d6,0.0,False
+Discord,privacy,platform,20210703171032,https://discord.com/privacy,2021-07-03,2021Q3,3414,True,0,4291c88792d0159d5f22e6fb59a13c22,0.0,True
+Discord,privacy,platform,20211001052424,https://discord.com/privacy,2021-10-01,2021Q4,3414,True,0,4291c88792d0159d5f22e6fb59a13c22,0.0,False
+Discord,privacy,platform,20220101190206,https://discord.com/privacy,2022-01-01,2022Q1,3416,True,0,119491ec8d2430a7393c89a719455000,0.0,True
+Discord,privacy,platform,20220401075259,https://discord.com/privacy,2022-04-01,2022Q2,5305,True,0,2efbd542f93b342af50d95c8cd05c830,0.0,True
+Discord,privacy,platform,20220701042846,https://discord.com/privacy,2022-07-01,2022Q3,5305,True,0,2efbd542f93b342af50d95c8cd05c830,0.0,False
+Discord,privacy,platform,20221001065259,https://discord.com/privacy,2022-10-01,2022Q4,5331,True,0,fc4c43a405cce4a539ab94fc87c82b4d,0.0,True
+Discord,privacy,platform,20230101165034,https://discord.com/privacy,2023-01-01,2023Q1,5335,True,0,c68eb45176436fbd2fd8dd7ffcf2dfa0,0.0,True
+Discord,privacy,platform,20230401024207,https://discord.com/privacy,2023-04-01,2023Q2,6277,True,0,9e8b02d893488a0bcc235dc5e7f675aa,0.0,True
+Discord,privacy,platform,20230701000248,https://discord.com/privacy,2023-07-01,2023Q3,6283,True,0,0f404a4281997a2116c2162aa5e443f9,0.0,True
+Discord,privacy,platform,20231001100203,https://discord.com/privacy,2023-10-01,2023Q4,6249,True,0,1049b0cb3b05f4b204f04175ddbdb9bf,0.0,True
+Discord,privacy,platform,20240101023938,https://discord.com/privacy,2024-01-01,2024Q1,6289,True,0,bc9e31c1dd02c3ea12e767e157bc73d5,0.0,True
+Discord,privacy,platform,20240401001735,https://discord.com/privacy,2024-04-01,2024Q2,5368,True,0,10c80ca6ca033dc497c33ba1f2e22651,0.0,True
+Discord,privacy,platform,20240701001840,https://discord.com/privacy,2024-07-01,2024Q3,5370,True,0,3d7341f77d6277b80095f8fe9f731d06,0.0,True
+Discord,privacy,platform,20241001001806,https://discord.com/privacy,2024-10-01,2024Q4,5370,True,0,3d7341f77d6277b80095f8fe9f731d06,0.0,False
+Discord,privacy,platform,20250101101202,https://discord.com/privacy,2025-01-01,2025Q1,5397,True,0,56f446c1f2144494aaeba3ec915329cd,0.0,True
+Discord,privacy,platform,20250401014413,https://discord.com/privacy,2025-04-01,2025Q2,5361,True,0,b945615fb79945cba4cbfade93ab2c49,0.0,True
+Discord,privacy,platform,20250701103926,https://discord.com/privacy,2025-07-01,2025Q3,5361,True,0,b945615fb79945cba4cbfade93ab2c49,0.0,False
+Discord,privacy,platform,20251001013626,https://discord.com/privacy,2025-10-01,2025Q4,5695,True,1,04539044eeae3c4d9e5b711c2f354f94,1.755926251097454,True
+Discord,privacy,platform,20260101011009,https://discord.com/privacy,2026-01-01,2026Q1,5695,True,1,04539044eeae3c4d9e5b711c2f354f94,1.755926251097454,False
+Discord,privacy,platform,20260401011707,https://discord.com/privacy,2026-04-01,2026Q2,5780,True,1,b9ebbef023028857fca1d5bab58110c8,1.7301038062283736,True
+Discord,privacy,platform,20260701094508,https://discord.com/privacy,2026-07-01,2026Q3,5780,True,1,b9ebbef023028857fca1d5bab58110c8,1.7301038062283736,False
+Discord,privacy,platform,20261001020228,https://discord.com/privacy,2026-10-01,2026Q4,5780,True,1,b9ebbef023028857fca1d5bab58110c8,1.7301038062283736,False
+Discord,terms,platform,20200504203421,https://discord.com/terms,2020-05-04,2020Q2,7158,True,0,f12a7c19437ec4dc7c0925577d895b9b,0.0,False
+Discord,terms,platform,20200701185908,https://discord.com/terms,2020-07-01,2020Q3,7161,True,0,79a178304540235762ea31baf8140c80,0.0,True
+Discord,terms,platform,20201001122436,https://discord.com/terms,2020-10-01,2020Q4,7198,True,0,a8e5a8e2274b38c5807571f35d103a7a,0.0,True
+Discord,terms,platform,20210101055738,https://discord.com/terms,2021-01-01,2021Q1,7200,True,0,d0ce43f2bd4f764fc5ebb7d9ff6c6e1e,0.0,True
+Discord,terms,platform,20210401020324,https://discord.com/terms,2021-04-01,2021Q2,7200,True,0,d0ce43f2bd4f764fc5ebb7d9ff6c6e1e,0.0,False
+Discord,terms,platform,20210703224102,https://discord.com/terms,2021-07-03,2021Q3,7190,True,0,f0523e71a67b0f719ce0551469ed9423,0.0,True
+Discord,terms,platform,20211001052500,https://discord.com/terms,2021-10-01,2021Q4,7190,True,0,f0523e71a67b0f719ce0551469ed9423,0.0,False
+Discord,terms,platform,20220102105524,https://discord.com/terms,2022-01-02,2022Q1,7192,True,0,e335f2caf17b63d2c4d3ddd8f5d5961b,0.0,True
+Discord,terms,platform,20220401092809,https://discord.com/terms,2022-04-01,2022Q2,5104,True,0,b00fa9b4a13ac833844ea0634537e56b,0.0,True
+Discord,terms,platform,20220701042840,https://discord.com/terms,2022-07-01,2022Q3,5104,True,0,b00fa9b4a13ac833844ea0634537e56b,0.0,False
+Discord,terms,platform,20221001065301,https://discord.com/terms,2022-10-01,2022Q4,5238,True,0,4cd8a0ae777e088efe14a45870ef8443,0.0,True
+Discord,terms,platform,20230101165032,https://discord.com/terms,2023-01-01,2023Q1,5120,True,0,08df21356efd2518b936f3a2f7b87b90,0.0,True
+Discord,terms,platform,20230401000725,https://discord.com/terms,2023-04-01,2023Q2,7046,True,0,f1a7c5f4c8ca37414629cc4e227118ce,0.0,True
+Discord,terms,platform,20230701000553,https://discord.com/terms,2023-07-01,2023Q3,7052,True,0,0e90d4835e3a613bc634b95d0ee79573,0.0,True
+Discord,terms,platform,20231001100230,https://discord.com/terms,2023-10-01,2023Q4,7047,True,0,31967a39d644fd07710f1bc20665b44f,0.0,True
+Discord,terms,platform,20240101042900,https://discord.com/terms,2024-01-01,2024Q1,7053,True,0,fe224fd0ce15dd1c6485c6981a3ed2fa,0.0,True
+Discord,terms,platform,20240401025510,https://discord.com/terms,2024-04-01,2024Q2,7369,True,0,4e9213bd390dc3bb1dc0463101df37cb,0.0,True
+Discord,terms,platform,20240701001821,https://discord.com/terms,2024-07-01,2024Q3,7369,True,0,4e9213bd390dc3bb1dc0463101df37cb,0.0,False
+Discord,terms,platform,20241001045046,https://discord.com/terms,2024-10-01,2024Q4,7369,True,0,4e9213bd390dc3bb1dc0463101df37cb,0.0,False
+Discord,terms,platform,20250101064837,https://discord.com/terms,2025-01-01,2025Q1,7370,True,0,cca29a3c84b519e116177538ba373a56,0.0,True
+Discord,terms,platform,20250401014434,https://discord.com/terms,2025-04-01,2025Q2,7334,True,0,d10cc7b1451cf138e4cac0f2e3daa344,0.0,True
+Discord,terms,platform,20250701125332,https://discord.com/terms,2025-07-01,2025Q3,7334,True,0,d10cc7b1451cf138e4cac0f2e3daa344,0.0,False
+Discord,terms,platform,20251001000624,https://discord.com/terms,2025-10-01,2025Q4,9635,True,0,a3b6e0e9b3db0641a3464a1a33daa597,0.0,True
+Discord,terms,platform,20260101014011,https://discord.com/terms,2026-01-01,2026Q1,9635,True,0,a3b6e0e9b3db0641a3464a1a33daa597,0.0,False
+Discord,terms,platform,20260401011707,https://discord.com/terms,2026-04-01,2026Q2,9632,True,0,2e5a823b7f0cb1d65e873cc09af9fcd5,0.0,True
+Discord,terms,platform,20260701065459,https://discord.com/terms,2026-07-01,2026Q3,9632,True,0,2e5a823b7f0cb1d65e873cc09af9fcd5,0.0,False
+Discord,terms,platform,20261001004005,https://discord.com/terms,2026-10-01,2026Q4,9632,True,0,2e5a823b7f0cb1d65e873cc09af9fcd5,0.0,False
+Dropbox,AI principles,platform,20230726223945,https://www.dropbox.com/ai-principles,2023-07-26,2023Q3,390,True,2,ac760f9756ae06c2c222347205895f48,51.282051282051285,False
+Dropbox,AI principles,platform,20231001094156,https://www.dropbox.com/ai-principles,2023-10-01,2023Q4,390,True,2,ac760f9756ae06c2c222347205895f48,51.282051282051285,False
+Dropbox,AI principles,platform,20240112183755,https://www.dropbox.com/ai-principles,2024-01-12,2024Q1,368,True,1,ba21b6891e172bcfe96e999437fc8525,27.17391304347826,True
+Dropbox,AI principles,platform,20240415011255,https://www.dropbox.com/ai-principles,2024-04-15,2024Q2,389,True,0,3eac05ce519322f26a13a49e77ec9d4a,0.0,True
+Dropbox,AI principles,platform,20260405151327,https://www.dropbox.com/ai-principles,2026-04-05,2026Q2,337,True,3,b39c1c1a8079ad64b560aa2e13823847,89.02077151335313,True
+Dropbox,AI principles,platform,20260704172404,https://www.dropbox.com/ai-principles,2026-07-04,2026Q3,337,True,3,b39c1c1a8079ad64b560aa2e13823847,89.02077151335313,False
+Dropbox,AI principles,platform,20261002235359,https://www.dropbox.com/ai-principles,2026-10-02,2026Q4,337,True,3,b39c1c1a8079ad64b560aa2e13823847,89.02077151335313,False
+Dropbox,privacy,platform,20190101044818,https://www.dropbox.com/privacy,2019-01-01,2019Q1,10961,True,0,bb87adc427ef4cf21ee8409ba9747ec0,0.0,False
+Dropbox,privacy,platform,20190401094513,https://www.dropbox.com/privacy,2019-04-01,2019Q2,1450,True,0,28b7f5568542c7b0834a0f287e4a6508,0.0,True
+Dropbox,privacy,platform,20190701233333,https://www.dropbox.com/privacy,2019-07-01,2019Q3,1456,True,0,a54c187ce84cdf9701a9f06d2c96b402,0.0,True
+Dropbox,privacy,platform,20191001154445,https://www.dropbox.com/privacy,2019-10-01,2019Q4,1614,True,0,f1890569e5d6bd2b89de01a1a9d8c44a,0.0,True
+Dropbox,privacy,platform,20200101024622,https://www.dropbox.com/privacy,2020-01-01,2020Q1,1615,True,0,1f517ab3f866a3d66d3df59a315bc44e,0.0,True
+Dropbox,privacy,platform,20200401204142,https://www.dropbox.com/privacy,2020-04-01,2020Q2,1615,True,0,1f517ab3f866a3d66d3df59a315bc44e,0.0,False
+Dropbox,privacy,platform,20200702000618,https://www.dropbox.com/privacy,2020-07-02,2020Q3,11873,True,0,74eb65a8b1defc678023b8c9bbe311fd,0.0,True
+Dropbox,privacy,platform,20201001102858,https://www.dropbox.com/privacy,2020-10-01,2020Q4,1744,True,0,8a0513a61ea02c2b74aa7f1fa22090ff,0.0,True
+Dropbox,privacy,platform,20210102035351,https://www.dropbox.com/privacy,2021-01-02,2021Q1,12604,True,0,2b5df63ca43b33501e65e264c199c164,0.0,True
+Dropbox,privacy,platform,20210401161840,https://www.dropbox.com/privacy,2021-04-01,2021Q2,12604,True,0,2b5df63ca43b33501e65e264c199c164,0.0,False
+Dropbox,privacy,platform,20210701165552,https://www.dropbox.com/privacy,2021-07-01,2021Q3,12604,True,0,ae317def036530e3c2664fc72f4c86d9,0.0,True
+Dropbox,privacy,platform,20211001175934,https://www.dropbox.com/privacy,2021-10-01,2021Q4,12792,True,0,9bd9c326da32f8acb8e4ba08b6a16e95,0.0,True
+Dropbox,privacy,platform,20220101122209,https://www.dropbox.com/privacy,2022-01-01,2022Q1,2501,True,0,9f7c652a3ba65696e8b36c59ee8b3896,0.0,True
+Dropbox,privacy,platform,20220401073535,https://www.dropbox.com/privacy,2022-04-01,2022Q2,2563,True,0,8042f31a92deaf53f1fa07c67bf44563,0.0,True
+Dropbox,privacy,platform,20220703125323,https://www.dropbox.com/privacy,2022-07-03,2022Q3,2585,True,0,3c91ad8f1ff911bcabd3cc7f478a2437,0.0,True
+Dropbox,privacy,platform,20221001074556,https://www.dropbox.com/privacy,2022-10-01,2022Q4,2585,True,0,3c91ad8f1ff911bcabd3cc7f478a2437,0.0,False
+Dropbox,privacy,platform,20230102133148,https://www.dropbox.com/privacy,2023-01-02,2023Q1,2579,True,0,12dde885f12f33c81aff32b69880ccf1,0.0,True
+Dropbox,privacy,platform,20230403062517,https://www.dropbox.com/privacy,2023-04-03,2023Q2,2536,True,0,fbe87f5e2ed201e0f20135a78e8f8c3a,0.0,True
+Dropbox,privacy,platform,20230705222101,https://www.dropbox.com/privacy/,2023-07-05,2023Q3,2747,True,0,70472625bf6f7c5abbfbe1804d6e2385,0.0,True
+Dropbox,privacy,platform,20231006162219,https://www.dropbox.com/privacy,2023-10-06,2023Q4,2809,True,0,ddc0affbc5af57d63f25009a7c246219,0.0,True
+Dropbox,privacy,platform,20240102153258,https://www.dropbox.com/privacy,2024-01-02,2024Q1,2809,True,0,609e214036548b1a4ca1c5205a487bc3,0.0,True
+Dropbox,privacy,platform,20240401154025,https://www.dropbox.com/privacy,2024-04-01,2024Q2,2809,True,0,609e214036548b1a4ca1c5205a487bc3,0.0,False
+Dropbox,privacy,platform,20240705045516,https://www.dropbox.com/privacy,2024-07-05,2024Q3,2809,True,0,609e214036548b1a4ca1c5205a487bc3,0.0,False
+Dropbox,privacy,platform,20241001022653,https://www.dropbox.com/privacy,2024-10-01,2024Q4,3326,True,0,8dd742af73248b7fd8b307d349d7c534,0.0,True
+Dropbox,privacy,platform,20250103054651,https://www.dropbox.com/privacy,2025-01-03,2025Q1,2809,True,0,609e214036548b1a4ca1c5205a487bc3,0.0,True
+Dropbox,privacy,platform,20250403042803,https://www.dropbox.com/privacy,2025-04-03,2025Q2,2809,True,0,609e214036548b1a4ca1c5205a487bc3,0.0,False
+Dropbox,privacy,platform,20250701221635,https://www.dropbox.com/privacy,2025-07-01,2025Q3,2884,True,2,7de6c99a5e4cf9389b2c82df69c4282f,6.934812760055479,True
+Dropbox,privacy,platform,20251003193619,https://www.dropbox.com/privacy,2025-10-03,2025Q4,2884,True,2,7de6c99a5e4cf9389b2c82df69c4282f,6.934812760055479,False
+Dropbox,privacy,platform,20260102112801,https://www.dropbox.com/privacy,2026-01-02,2026Q1,2989,True,0,4a345245c8cd46a6ab38181ce8cfcd42,0.0,True
+Dropbox,privacy,platform,20260403100327,https://www.dropbox.com/privacy,2026-04-03,2026Q2,2884,True,2,7de6c99a5e4cf9389b2c82df69c4282f,6.934812760055479,True
+Dropbox,privacy,platform,20260702070322,https://www.dropbox.com/privacy,2026-07-02,2026Q3,2884,True,2,7de6c99a5e4cf9389b2c82df69c4282f,6.934812760055479,False
+Dropbox,privacy,platform,20261004125742,https://www.dropbox.com/privacy,2026-10-04,2026Q4,2898,True,2,87ff2ccebf82481c25f9a5fa29e2acd3,6.901311249137336,True
+Dropbox,terms,platform,20190101002244,https://www.dropbox.com/terms,2019-01-01,2019Q1,1461,True,0,46523e27cc871a8d5678924690e32b45,0.0,False
+Dropbox,terms,platform,20190401100219,https://www.dropbox.com/terms,2019-04-01,2019Q2,10532,True,0,559145767cefe3f9edb6319ee7c8be95,0.0,True
+Dropbox,terms,platform,20190701141633,https://www.dropbox.com/terms,2019-07-01,2019Q3,1289,True,0,e5ddf6ca9a4b503cc97383bcfa10d5a3,0.0,True
+Dropbox,terms,platform,20191003165258,https://www.dropbox.com/terms,2019-10-03,2019Q4,1614,True,0,f1890569e5d6bd2b89de01a1a9d8c44a,0.0,True
+Dropbox,terms,platform,20200104211648,https://www.dropbox.com/terms,2020-01-04,2020Q1,11800,True,0,c6ca8f646e4d45dd5408a818a6039ad5,0.0,True
+Dropbox,terms,platform,20200405181557,https://www.dropbox.com/terms,2020-04-05,2020Q2,11668,True,0,e836a0cdb83d589fbd95ae6688072277,0.0,True
+Dropbox,terms,platform,20200705213610,https://www.dropbox.com/terms,2020-07-05,2020Q3,1629,True,0,22a2a024b69fcdc7b8664cbd5b0a76d7,0.0,True
+Dropbox,terms,platform,20201001023902,https://www.dropbox.com/terms,2020-10-01,2020Q4,1744,True,0,9d1ad27a43330bc1e7a209fd1ec80d3b,0.0,True
+Dropbox,terms,platform,20210101050003,https://www.dropbox.com/terms,2021-01-01,2021Q1,12604,True,0,acf327101f0644917ebca39bf1e7bfad,0.0,True
+Dropbox,terms,platform,20210402114546,https://www.dropbox.com/terms,2021-04-02,2021Q2,12605,True,0,53bcc79036befb68f8a01a592b711861,0.0,True
+Dropbox,terms,platform,20210701165941,https://www.dropbox.com/terms,2021-07-01,2021Q3,12605,True,0,5a25e7099f5e279bb364ac04f2a73980,0.0,True
+Dropbox,terms,platform,20211005221815,https://www.dropbox.com/terms,2021-10-05,2021Q4,12793,True,0,0d24959f4a5505e0174da223aaebc454,0.0,True
+Dropbox,terms,platform,20220125130316,https://www.dropbox.com/terms,2022-01-25,2022Q1,3367,True,0,e49e919622819ccacd4bc9744c58570c,0.0,True
+Dropbox,terms,platform,20220401211502,https://www.dropbox.com/terms,2022-04-01,2022Q2,3197,True,0,5bb48b8f26326bf58931fe1576d41000,0.0,True
+Dropbox,terms,platform,20220701043117,https://www.dropbox.com/terms,2022-07-01,2022Q3,3373,True,0,19d01246e88b932904a6565b0e51369a,0.0,True
+Dropbox,terms,platform,20221006140219,https://www.dropbox.com/terms,2022-10-06,2022Q4,3373,True,0,19d01246e88b932904a6565b0e51369a,0.0,False
+Dropbox,terms,platform,20230104200956,https://www.dropbox.com/terms,2023-01-04,2023Q1,3374,True,0,fd1ce97a53fd0a880a7f5a143f65a415,0.0,True
+Dropbox,terms,platform,20230401005620,https://www.dropbox.com/terms,2023-04-01,2023Q2,3332,True,0,b212caf0e82a9d5b044cc80fc3289746,0.0,True
+Dropbox,terms,platform,20230701002345,https://www.dropbox.com/terms,2023-07-01,2023Q3,3771,True,0,cd832758829b4f26f7bcf03bd890a78d,0.0,True
+Dropbox,terms,platform,20231004084640,https://www.dropbox.com/terms,2023-10-04,2023Q4,3771,True,0,cd832758829b4f26f7bcf03bd890a78d,0.0,False
+Dropbox,terms,platform,20240102005915,https://www.dropbox.com/terms,2024-01-02,2024Q1,3771,True,0,cd832758829b4f26f7bcf03bd890a78d,0.0,False
+Dropbox,terms,platform,20240401004501,https://www.dropbox.com/terms,2024-04-01,2024Q2,3771,True,0,cd832758829b4f26f7bcf03bd890a78d,0.0,False
+Dropbox,terms,platform,20240701044022,https://www.dropbox.com/terms,2024-07-01,2024Q3,3771,True,0,cd832758829b4f26f7bcf03bd890a78d,0.0,False
+Dropbox,terms,platform,20241002172445,https://www.dropbox.com/terms,2024-10-02,2024Q4,3771,True,0,cd832758829b4f26f7bcf03bd890a78d,0.0,False
+Dropbox,terms,platform,20250109194858,https://www.dropbox.com/terms,2025-01-09,2025Q1,4143,True,0,50dbbd336d8c2d1e99894fab56a77657,0.0,True
+Dropbox,terms,platform,20250401030222,https://www.dropbox.com/terms,2025-04-01,2025Q2,4143,True,0,50dbbd336d8c2d1e99894fab56a77657,0.0,False
+Dropbox,terms,platform,20250702055552,https://www.dropbox.com/terms,2025-07-02,2025Q3,4143,True,0,50dbbd336d8c2d1e99894fab56a77657,0.0,False
+Dropbox,terms,platform,20251001000811,https://www.dropbox.com/terms,2025-10-01,2025Q4,4143,True,0,50dbbd336d8c2d1e99894fab56a77657,0.0,False
+Dropbox,terms,platform,20260101011220,https://www.dropbox.com/terms,2026-01-01,2026Q1,4143,True,0,50dbbd336d8c2d1e99894fab56a77657,0.0,False
+Dropbox,terms,platform,20260401030447,https://www.dropbox.com/terms,2026-04-01,2026Q2,4143,True,0,50dbbd336d8c2d1e99894fab56a77657,0.0,False
+Dropbox,terms,platform,20260701075255,https://www.dropbox.com/terms,2026-07-01,2026Q3,4143,True,0,50dbbd336d8c2d1e99894fab56a77657,0.0,False
+Dropbox,terms,platform,20261001070459,https://www.dropbox.com/terms,2026-10-01,2026Q4,4161,True,0,6324c189e8d991a16d32d205f44c3617,0.0,True
+Google,privacy,platform,20190101015506,https://policies.google.com/privacy,2019-01-01,2019Q1,7372,True,0,791c41db37071ec0c981055688c35d45,0.0,False
+Google,privacy,platform,20190401001310,https://policies.google.com/privacy,2019-04-01,2019Q2,7401,True,0,3757d45eb93f9eb50dde8a6991cd00d7,0.0,True
+Google,privacy,platform,20190701003007,https://policies.google.com/privacy,2019-07-01,2019Q3,7402,True,0,ed7d21834d10f007b9ea851dc0e0b5e5,0.0,True
+Google,privacy,platform,20191001004238,https://policies.google.com/privacy,2019-10-01,2019Q4,7402,True,0,ed7d21834d10f007b9ea851dc0e0b5e5,0.0,False
+Google,privacy,platform,20200101000943,https://policies.google.com/privacy,2020-01-01,2020Q1,8021,True,0,4570c04103ffe8db61ce9173f10d1aa7,0.0,True
+Google,privacy,platform,20200401003658,https://policies.google.com/privacy,2020-04-01,2020Q2,8082,True,0,13b08f7898006d3d1bc437edf791f311,0.0,True
+Google,privacy,platform,20200701004445,https://policies.google.com/privacy,2020-07-01,2020Q3,8085,True,0,f517411989f3cde928ccd18665db1b7b,0.0,True
+Google,privacy,platform,20201001000027,https://policies.google.com/privacy,2020-10-01,2020Q4,8600,True,0,161e8f121386ba0484af32b804a9ebe3,0.0,True
+Google,privacy,platform,20210101004840,https://policies.google.com/privacy,2021-01-01,2021Q1,8581,True,0,c8e75ec766e1e572a8513d0cfca2e937,0.0,True
+Google,privacy,platform,20210401001054,https://policies.google.com/privacy,2021-04-01,2021Q2,8650,True,0,5dd038d710e7d68dc648b6957d1166dd,0.0,True
+Google,privacy,platform,20210701000946,https://policies.google.com/privacy,2021-07-01,2021Q3,8650,True,0,5dd038d710e7d68dc648b6957d1166dd,0.0,False
+Google,privacy,platform,20211001010801,https://policies.google.com/privacy,2021-10-01,2021Q4,8710,True,0,a466bb51316a7412d0f8e41705cc04e8,0.0,True
+Google,privacy,platform,20220101000803,https://policies.google.com/privacy,2022-01-01,2022Q1,8710,True,0,a466bb51316a7412d0f8e41705cc04e8,0.0,False
+Google,privacy,platform,20220401000610,https://policies.google.com/privacy,2022-04-01,2022Q2,9121,True,0,39c57117465f8dd9aa6543aae5a1468c,0.0,True
+Google,privacy,platform,20220701002144,https://policies.google.com/privacy,2022-07-01,2022Q3,9121,True,0,39c57117465f8dd9aa6543aae5a1468c,0.0,False
+Google,privacy,platform,20221001000602,https://policies.google.com/privacy,2022-10-01,2022Q4,8451,True,0,5cc8d91800f451fee9b2675aba6037ce,0.0,True
+Google,privacy,platform,20230101003632,https://policies.google.com/privacy,2023-01-01,2023Q1,8860,True,0,b2ce1c8f0eb5a0a58f6c604ffaec7ab3,0.0,True
+Google,privacy,platform,20230401000131,https://policies.google.com/privacy,2023-04-01,2023Q2,9102,True,0,0be4835036666bed468e5e244efd15f2,0.0,True
+Google,privacy,platform,20230701004051,https://policies.google.com/privacy,2023-07-01,2023Q3,9639,True,0,50e2898c358149ace1044eb387bdc2cb,0.0,True
+Google,privacy,platform,20231001001203,https://policies.google.com/privacy,2023-10-01,2023Q4,9641,True,0,20975c05bc483878a44bb2522aef2b5c,0.0,True
+Google,privacy,platform,20240101000021,https://policies.google.com/privacy,2024-01-01,2024Q1,9645,True,0,c8a3dc9a0002388b238bdae2061cd312,0.0,True
+Google,privacy,platform,20240401000024,https://policies.google.com/privacy,2024-04-01,2024Q2,10237,True,0,01040e3d2488b5a25f1f636840b748c8,0.0,True
+Google,privacy,platform,20240701002133,https://policies.google.com/privacy,2024-07-01,2024Q3,10237,True,0,01040e3d2488b5a25f1f636840b748c8,0.0,False
+Google,privacy,platform,20241001002056,https://policies.google.com/privacy,2024-10-01,2024Q4,10267,True,0,3394e25b0d8b300213a1f3c1d4a86d05,0.0,True
+Google,privacy,platform,20250101001418,https://policies.google.com/privacy,2025-01-01,2025Q1,10267,True,0,3394e25b0d8b300213a1f3c1d4a86d05,0.0,False
+Google,privacy,platform,20250401004454,https://policies.google.com/privacy,2025-04-01,2025Q2,8808,True,0,5a98f4142520c13bdbea9fd51829258e,0.0,True
+Google,privacy,platform,20250701001752,https://policies.google.com/privacy,2025-07-01,2025Q3,10274,True,0,b06241e4e7c0bc032146f9678e480c23,0.0,True
+Google,privacy,platform,20251001000309,https://policies.google.com/privacy,2025-10-01,2025Q4,14423,True,3,82ee1fea1f8bc14da453f54009a14059,2.080011093392498,True
+Google,privacy,platform,20260101001958,https://policies.google.com/privacy,2026-01-01,2026Q1,8810,True,0,e70348b588d130ee35a3022bb0019d13,0.0,True
+Google,privacy,platform,20260401000040,https://policies.google.com/privacy,2026-04-01,2026Q2,8810,True,0,e70348b588d130ee35a3022bb0019d13,0.0,False
+Google,privacy,platform,20260701005247,https://policies.google.com/privacy,2026-07-01,2026Q3,10604,True,0,4dae19628b2cd0a908b2abe456b3684f,0.0,True
+Google,privacy,platform,20261001004656,https://policies.google.com/privacy,2026-10-01,2026Q4,10571,True,0,82cf107ee20a693238f3380a76572d1c,0.0,True
+Google,terms,platform,20190101015507,https://policies.google.com/terms,2019-01-01,2019Q1,2064,True,0,efd751e31ffda7e47f56e9cd76f52db0,0.0,False
+Google,terms,platform,20190401004253,https://policies.google.com/terms,2019-04-01,2019Q2,2064,True,0,efd751e31ffda7e47f56e9cd76f52db0,0.0,False
+Google,terms,platform,20190701003021,https://policies.google.com/terms,2019-07-01,2019Q3,2065,True,0,910dcbfa62c920ecbb4d15b08659be52,0.0,True
+Google,terms,platform,20191001000052,https://policies.google.com/terms,2019-10-01,2019Q4,2065,True,0,910dcbfa62c920ecbb4d15b08659be52,0.0,False
+Google,terms,platform,20200101000944,https://policies.google.com/terms,2020-01-01,2020Q1,2065,True,0,910dcbfa62c920ecbb4d15b08659be52,0.0,False
+Google,terms,platform,20200401003648,https://policies.google.com/terms,2020-04-01,2020Q2,4165,True,2,2142c8d4844eddfb197085e76e90b013,4.8019207683073235,True
+Google,terms,platform,20200701003704,https://policies.google.com/terms,2020-07-01,2020Q3,4123,True,2,902357e58a878a70c3cf3c618ec2e987,4.8508367693427115,True
+Google,terms,platform,20201001000000,https://policies.google.com/terms,2020-10-01,2020Q4,4117,True,2,96fe8e0a37f196512b8adbae95ebd6df,4.857906242409522,True
+Google,terms,platform,20210101001518,https://policies.google.com/terms,2021-01-01,2021Q1,4178,True,2,a67ceca49bde859336026e5cb3fa0b5c,4.786979415988511,True
+Google,terms,platform,20210401002404,https://policies.google.com/terms,2021-04-01,2021Q2,4178,True,2,a67ceca49bde859336026e5cb3fa0b5c,4.786979415988511,False
+Google,terms,platform,20210701000947,https://policies.google.com/terms,2021-07-01,2021Q3,4178,True,2,a67ceca49bde859336026e5cb3fa0b5c,4.786979415988511,False
+Google,terms,platform,20211001010321,https://policies.google.com/terms,2021-10-01,2021Q4,4178,True,2,a67ceca49bde859336026e5cb3fa0b5c,4.786979415988511,False
+Google,terms,platform,20220101001236,https://policies.google.com/terms,2022-01-01,2022Q1,4238,True,2,6e5e32a1ad6accdf9f4d453303b138f1,4.719207173194904,True
+Google,terms,platform,20220401000121,https://policies.google.com/terms,2022-04-01,2022Q2,4137,True,2,bbee176a6a2551e78b16147de0496ee4,4.8344210780759,True
+Google,terms,platform,20220701002137,https://policies.google.com/terms,2022-07-01,2022Q3,4137,True,2,bbee176a6a2551e78b16147de0496ee4,4.8344210780759,False
+Google,terms,platform,20221001000532,https://policies.google.com/terms,2022-10-01,2022Q4,3826,True,0,ccd3c3814f6cfdde868bd157c514e9a2,0.0,True
+Google,terms,platform,20230101003631,https://policies.google.com/terms,2023-01-01,2023Q1,3826,True,0,ccd3c3814f6cfdde868bd157c514e9a2,0.0,False
+Google,terms,platform,20230401000407,https://policies.google.com/terms,2023-04-01,2023Q2,4301,True,2,a7c823bf809ae992648f387d042a0ae1,4.650081376424088,True
+Google,terms,platform,20230701004051,https://policies.google.com/terms,2023-07-01,2023Q3,4137,True,2,bbee176a6a2551e78b16147de0496ee4,4.8344210780759,True
+Google,terms,platform,20231001001204,https://policies.google.com/terms,2023-10-01,2023Q4,4139,True,2,3d6b56d6263b549627d8669d4969fe49,4.832085044696787,True
+Google,terms,platform,20240101000806,https://policies.google.com/terms,2024-01-01,2024Q1,4141,True,2,d7d5029ce717dd8b5fa0e4755e4c2059,4.829751267809708,True
+Google,terms,platform,20240401003805,https://policies.google.com/terms,2024-04-01,2024Q2,4141,True,2,d7d5029ce717dd8b5fa0e4755e4c2059,4.829751267809708,False
+Google,terms,platform,20240701002139,https://policies.google.com/terms,2024-07-01,2024Q3,4497,True,6,696405f3c6d4f80b94a60a8a84a38430,13.3422281521014,True
+Google,terms,platform,20241001002058,https://policies.google.com/terms,2024-10-01,2024Q4,4501,True,6,5d3737d10416bc7f2fc0d27de3f7d984,13.330371028660297,True
+Google,terms,platform,20250101002850,https://policies.google.com/terms,2025-01-01,2025Q1,4501,True,6,5d3737d10416bc7f2fc0d27de3f7d984,13.330371028660297,False
+Google,terms,platform,20250401002653,https://policies.google.com/terms,2025-04-01,2025Q2,4521,True,6,45b7105a27abb41bf9be2551f1d3e474,13.271400132714001,True
+Google,terms,platform,20250701012955,https://policies.google.com/terms,2025-07-01,2025Q3,5718,True,6,be19355c3b998f8424aaff286e31c9c3,10.493179433368311,True
+Google,terms,platform,20251001000714,https://policies.google.com/terms,2025-10-01,2025Q4,5721,True,6,5398ae6430f93fc5ac2815a7590b179d,10.48767697954903,True
+Google,terms,platform,20260101001958,https://policies.google.com/terms,2026-01-01,2026Q1,4592,True,6,5bab4228f1d47af10f16223ccfb3c8f7,13.066202090592336,True
+Google,terms,platform,20260401000041,https://policies.google.com/terms,2026-04-01,2026Q2,4592,True,6,5bab4228f1d47af10f16223ccfb3c8f7,13.066202090592336,False
+Google,terms,platform,20260701005255,https://policies.google.com/terms,2026-07-01,2026Q3,4568,True,6,10235e5e12fb6503ea0c52b50e676d5a,13.134851138353765,True
+Google,terms,platform,20261001013015,https://policies.google.com/terms,2026-10-01,2026Q4,4690,True,6,e744cc46b257e6eaee83b99d54f8dab0,12.79317697228145,True
+Grammarly,privacy,platform,20190113232451,https://www.grammarly.com/privacy-policy,2019-01-13,2019Q1,3600,True,0,272fd6b22f95e11fab3b316f30a1b4fe,0.0,False
+Grammarly,privacy,platform,20190401035357,https://www.grammarly.com/privacy-policy,2019-04-01,2019Q2,3693,True,0,458192c26fcd5745e85f5fc8ed78d05a,0.0,True
+Grammarly,privacy,platform,20190707212741,https://www.grammarly.com/privacy-policy,2019-07-07,2019Q3,3707,True,0,b07c71ef6688b8656dcb8ed35c45851c,0.0,True
+Grammarly,privacy,platform,20191001175259,https://www.grammarly.com/privacy-policy,2019-10-01,2019Q4,3707,True,0,b07c71ef6688b8656dcb8ed35c45851c,0.0,False
+Grammarly,privacy,platform,20200104192325,https://www.grammarly.com/privacy-policy,2020-01-04,2020Q1,4868,True,0,a374efc3957ea1d3df31520c39b83662,0.0,True
+Grammarly,privacy,platform,20200401090523,https://www.grammarly.com/privacy-policy,2020-04-01,2020Q2,4868,True,0,a374efc3957ea1d3df31520c39b83662,0.0,False
+Grammarly,privacy,platform,20200717030405,https://www.grammarly.com/privacy-policy,2020-07-17,2020Q3,4977,True,0,dea9a2262b00fe588a7ac1664fd6e765,0.0,True
+Grammarly,privacy,platform,20201006184001,https://www.grammarly.com/privacy-policy,2020-10-06,2020Q4,5461,True,0,b62dae61eafd2ec29463286ede52afa3,0.0,True
+Grammarly,privacy,platform,20210119071116,https://www.grammarly.com/privacy-policy,2021-01-19,2021Q1,5461,True,0,b62dae61eafd2ec29463286ede52afa3,0.0,False
+Grammarly,privacy,platform,20210401173851,https://www.grammarly.com/privacy-policy,2021-04-01,2021Q2,5316,True,0,18cf80eab9973003854931f7585b8722,0.0,True
+Grammarly,privacy,platform,20210704013202,https://www.grammarly.com/privacy-policy,2021-07-04,2021Q3,5337,True,0,e92eb08248be7ec60a79f633de556dee,0.0,True
+Grammarly,privacy,platform,20211002024205,https://www.grammarly.com/privacy-policy,2021-10-02,2021Q4,5337,True,0,e92eb08248be7ec60a79f633de556dee,0.0,False
+Grammarly,privacy,platform,20220103080151,https://www.grammarly.com/privacy-policy,2022-01-03,2022Q1,5337,True,0,e92eb08248be7ec60a79f633de556dee,0.0,False
+Grammarly,privacy,platform,20220402120400,https://www.grammarly.com/privacy-policy,2022-04-02,2022Q2,5329,True,0,45753910a5c6cc0e5a42274adfea4894,0.0,True
+Grammarly,privacy,platform,20220702011530,https://www.grammarly.com/privacy-policy,2022-07-02,2022Q3,5215,True,0,82a99af3446388e0bfacdc814205158f,0.0,True
+Grammarly,privacy,platform,20221002005038,https://www.grammarly.com/privacy-policy,2022-10-02,2022Q4,5215,True,0,82a99af3446388e0bfacdc814205158f,0.0,False
+Grammarly,privacy,platform,20230107034954,https://www.grammarly.com/privacy-policy,2023-01-07,2023Q1,3529,True,1,a762ed1bd57ffa100abd3d33633bc960,2.8336639274582036,True
+Grammarly,privacy,platform,20230401045659,https://www.grammarly.com/privacy-policy,2023-04-01,2023Q2,3523,True,2,27feac30ec6a25877faa32ed7a605ebe,5.676979846721544,True
+Grammarly,privacy,platform,20230701112508,https://www.grammarly.com/privacy-policy,2023-07-01,2023Q3,3529,True,1,a762ed1bd57ffa100abd3d33633bc960,2.8336639274582036,True
+Grammarly,privacy,platform,20231002114137,https://www.grammarly.com/privacy-policy,2023-10-02,2023Q4,3564,True,2,6759563a1e0d531ed638d106b2b20253,5.611672278338945,True
+Grammarly,privacy,platform,20240101023953,https://www.grammarly.com/privacy-policy,2024-01-01,2024Q1,3564,True,2,6759563a1e0d531ed638d106b2b20253,5.611672278338945,False
+Grammarly,privacy,platform,20240401112032,https://www.grammarly.com/privacy-policy,2024-04-01,2024Q2,3552,True,1,23164c31b5293e7c7dcfd5078fdea8f4,2.815315315315315,True
+Grammarly,privacy,platform,20240704103849,https://www.grammarly.com/privacy-policy,2024-07-04,2024Q3,2581,True,0,efa487c58ea7ac37f6ebc085cbce51fd,0.0,True
+Grammarly,privacy,platform,20241001152826,https://www.grammarly.com/privacy-policy,2024-10-01,2024Q4,2612,True,0,f2ecbcdabb99e58760b0da88bf277c81,0.0,True
+Grammarly,privacy,platform,20250104222539,https://www.grammarly.com/privacy-policy,2025-01-04,2025Q1,4130,True,0,1dd272b6f740cd3e92e7f5a27d7ea0b5,0.0,True
+Grammarly,privacy,platform,20250401104203,https://www.grammarly.com/privacy-policy,2025-04-01,2025Q2,4469,True,0,721da8c76aa8e015b450cc64b5d3eeff,0.0,True
+Grammarly,privacy,platform,20250701092018,https://www.grammarly.com/privacy-policy,2025-07-01,2025Q3,4866,True,0,e075522b108b36ae232ca6cd94350953,0.0,True
+Grammarly,privacy,platform,20251001105759,https://www.grammarly.com/privacy-policy,2025-10-01,2025Q4,4866,True,0,e075522b108b36ae232ca6cd94350953,0.0,False
+Grammarly,privacy,platform,20260101011850,https://www.grammarly.com/privacy-policy,2026-01-01,2026Q1,5570,True,3,8429d6fa5825dcd86d7a924a571fead3,5.385996409335727,True
+Grammarly,privacy,platform,20260401001130,https://www.grammarly.com/privacy-policy,2026-04-01,2026Q2,5570,True,3,8429d6fa5825dcd86d7a924a571fead3,5.385996409335727,False
+Grammarly,privacy,platform,20260701154641,https://www.grammarly.com/privacy-policy,2026-07-01,2026Q3,5570,True,3,8429d6fa5825dcd86d7a924a571fead3,5.385996409335727,False
+Grammarly,terms,platform,20190113232450,https://www.grammarly.com/terms,2019-01-13,2019Q1,7896,True,0,00f2aa4f971684e4db17c3936f67715b,0.0,False
+Grammarly,terms,platform,20190401035403,https://www.grammarly.com/terms,2019-04-01,2019Q2,7802,True,0,352c5bcd2561b88772e4aac5f179a1cc,0.0,True
+Grammarly,terms,platform,20190707212748,https://www.grammarly.com/terms,2019-07-07,2019Q3,7802,True,0,352c5bcd2561b88772e4aac5f179a1cc,0.0,False
+Grammarly,terms,platform,20191001175308,https://www.grammarly.com/terms,2019-10-01,2019Q4,7815,True,0,8fb25d4b9dfa232effb0432f1b7b9506,0.0,True
+Grammarly,terms,platform,20200104192334,https://www.grammarly.com/terms,2020-01-04,2020Q1,7815,True,0,8fb25d4b9dfa232effb0432f1b7b9506,0.0,False
+Grammarly,terms,platform,20200401090341,https://www.grammarly.com/terms,2020-04-01,2020Q2,7815,True,0,8fb25d4b9dfa232effb0432f1b7b9506,0.0,False
+Grammarly,terms,platform,20200717030417,https://www.grammarly.com/terms,2020-07-17,2020Q3,7815,True,0,8fb25d4b9dfa232effb0432f1b7b9506,0.0,False
+Grammarly,terms,platform,20201006184005,https://www.grammarly.com/terms,2020-10-06,2020Q4,7855,True,0,e5999400b01001de4bfccc3f2097f178,0.0,True
+Grammarly,terms,platform,20210107145453,https://www.grammarly.com/terms,2021-01-07,2021Q1,7902,True,0,e8491747376cf404edfccd9ce20e7735,0.0,True
+Grammarly,terms,platform,20210401173816,https://www.grammarly.com/terms,2021-04-01,2021Q2,7902,True,0,e8491747376cf404edfccd9ce20e7735,0.0,False
+Grammarly,terms,platform,20210704013143,https://www.grammarly.com/terms,2021-07-04,2021Q3,7867,True,0,ad07aef97bc0160081b7d1b5c22ae68d,0.0,True
+Grammarly,terms,platform,20211002024231,https://www.grammarly.com/terms,2021-10-02,2021Q4,7867,True,0,ad07aef97bc0160081b7d1b5c22ae68d,0.0,False
+Grammarly,terms,platform,20220103080106,https://www.grammarly.com/terms,2022-01-03,2022Q1,7867,True,0,ad07aef97bc0160081b7d1b5c22ae68d,0.0,False
+Grammarly,terms,platform,20220402212355,https://www.grammarly.com/terms,2022-04-02,2022Q2,7869,True,0,693437134cbe70804c05d9f2e47cd3ef,0.0,True
+Grammarly,terms,platform,20220702011546,https://www.grammarly.com/terms,2022-07-02,2022Q3,7977,True,0,fc3ca68e10a55f5a0c1bcadf3086e28f,0.0,True
+Grammarly,terms,platform,20221002005111,https://www.grammarly.com/terms,2022-10-02,2022Q4,7977,True,0,fc3ca68e10a55f5a0c1bcadf3086e28f,0.0,False
+Grammarly,terms,platform,20230107035006,https://www.grammarly.com/terms,2023-01-07,2023Q1,3233,True,0,b9d4289cf802fac991b761a26dd4cbeb,0.0,True
+Grammarly,terms,platform,20230401220840,https://www.grammarly.com/terms,2023-04-01,2023Q2,3227,True,1,18445eed78118ae27c2499bb914f9e03,3.098853424233034,True
+Grammarly,terms,platform,20230701112433,https://www.grammarly.com/terms,2023-07-01,2023Q3,3565,True,4,bdafface076d5e18eb2333697f03c9b0,11.220196353436185,True
+Grammarly,terms,platform,20231002114130,https://www.grammarly.com/terms,2023-10-02,2023Q4,3566,True,4,f8e6c9538bdbd5a8dc38dd41805ca2b7,11.217049915872126,True
+Grammarly,terms,platform,20240101021154,https://www.grammarly.com/terms,2024-01-01,2024Q1,3586,True,18,84ee0ff62ae7858e38e7c1a7cda6242e,50.19520356943669,True
+Grammarly,terms,platform,20240401085714,https://www.grammarly.com/terms,2024-04-01,2024Q2,3574,True,17,6b644dfda6862bf7796269972ce3e169,47.56575265808618,True
+Grammarly,terms,platform,20240703133006,https://www.grammarly.com/terms,2024-07-03,2024Q3,3574,True,17,6b644dfda6862bf7796269972ce3e169,47.56575265808618,False
+Grammarly,terms,platform,20241003054453,https://www.grammarly.com/terms,2024-10-03,2024Q4,3773,True,17,27832fa17ec94837343d4b64baf6b34e,45.05698383249403,True
+Grammarly,terms,platform,20250105081232,https://www.grammarly.com/terms,2025-01-05,2025Q1,3950,True,17,3dd4ab60f19404eabe0c5ccc510dbf20,43.037974683544306,True
+Grammarly,terms,platform,20250401070956,https://www.grammarly.com/terms,2025-04-01,2025Q2,3950,True,17,3dd4ab60f19404eabe0c5ccc510dbf20,43.037974683544306,False
+Grammarly,terms,platform,20250701070229,https://www.grammarly.com/terms,2025-07-01,2025Q3,3950,True,17,3dd4ab60f19404eabe0c5ccc510dbf20,43.037974683544306,False
+Grammarly,terms,platform,20251001112120,https://www.grammarly.com/terms,2025-10-01,2025Q4,3950,True,17,3dd4ab60f19404eabe0c5ccc510dbf20,43.037974683544306,False
+Grammarly,terms,platform,20260101045912,https://www.grammarly.com/terms,2026-01-01,2026Q1,9143,True,13,1e5a6236c3fbef6fd53e93ee4ac245c4,14.21852783550257,True
+Grammarly,terms,platform,20260401001130,https://www.grammarly.com/terms,2026-04-01,2026Q2,9143,True,13,1e5a6236c3fbef6fd53e93ee4ac245c4,14.21852783550257,False
+Grammarly,terms,platform,20260701154641,https://www.grammarly.com/terms,2026-07-01,2026Q3,9143,True,13,1e5a6236c3fbef6fd53e93ee4ac245c4,14.21852783550257,False
+Grammarly,terms,platform,20261001004405,https://www.grammarly.com/terms,2026-10-01,2026Q4,9143,True,13,1e5a6236c3fbef6fd53e93ee4ac245c4,14.21852783550257,False
+LinkedIn,privacy,platform,20210401061235,https://www.linkedin.com/legal/privacy-policy,2021-04-01,2021Q2,6514,True,0,4d35bef87b0bd353f977183cc64b1a4a,0.0,False
+LinkedIn,privacy,platform,20210701062120,https://www.linkedin.com/legal/privacy-policy,2021-07-01,2021Q3,6514,True,0,4d35bef87b0bd353f977183cc64b1a4a,0.0,False
+LinkedIn,privacy,platform,20211001021755,https://www.linkedin.com/legal/privacy-policy,2021-10-01,2021Q4,6514,True,0,4d35bef87b0bd353f977183cc64b1a4a,0.0,False
+LinkedIn,privacy,platform,20220101072132,https://www.linkedin.com/legal/privacy-policy,2022-01-01,2022Q1,6514,True,0,4d35bef87b0bd353f977183cc64b1a4a,0.0,False
+LinkedIn,privacy,platform,20220401074707,https://www.linkedin.com/legal/privacy-policy,2022-04-01,2022Q2,6604,True,0,f4ac1ae1124228c3fd5e506ac90fe0ef,0.0,True
+LinkedIn,privacy,platform,20220701132618,https://www.linkedin.com/legal/privacy-policy,2022-07-01,2022Q3,6518,True,0,962a8774dc93992cdbcebf476708bf3b,0.0,True
+LinkedIn,privacy,platform,20221001010516,https://www.linkedin.com/legal/privacy-policy,2022-10-01,2022Q4,6518,True,0,962a8774dc93992cdbcebf476708bf3b,0.0,False
+LinkedIn,privacy,platform,20230101061746,https://www.linkedin.com/legal/privacy-policy,2023-01-01,2023Q1,6503,True,0,6bc495914798aebf726f3102731501b3,0.0,True
+LinkedIn,privacy,platform,20230401113350,https://www.linkedin.com/legal/privacy-policy,2023-04-01,2023Q2,6503,True,0,b782232fccc6d9f9f14e5f15c4562ea7,0.0,True
+LinkedIn,privacy,platform,20230701035712,https://www.linkedin.com/legal/privacy-policy,2023-07-01,2023Q3,6503,True,0,b782232fccc6d9f9f14e5f15c4562ea7,0.0,False
+LinkedIn,privacy,platform,20231001034351,https://www.linkedin.com/legal/privacy-policy,2023-10-01,2023Q4,6503,True,0,b782232fccc6d9f9f14e5f15c4562ea7,0.0,False
+LinkedIn,privacy,platform,20240101192900,https://www.linkedin.com/legal/privacy-policy,2024-01-01,2024Q1,6570,True,0,34ff725ed699dbe2ef11a6c281d79853,0.0,True
+LinkedIn,privacy,platform,20240401045901,https://www.linkedin.com/legal/privacy-policy,2024-04-01,2024Q2,6507,True,0,f9199308291f9b4e731b57987824be34,0.0,True
+LinkedIn,privacy,platform,20240701092353,https://www.linkedin.com/legal/privacy-policy,2024-07-01,2024Q3,6512,True,0,802b1d4c020ce572df7e524ca52a28af,0.0,True
+LinkedIn,privacy,platform,20241001005837,https://www.linkedin.com/legal/privacy-policy,2024-10-01,2024Q4,6995,True,2,879d33b53f9494980845031355d5a52e,2.8591851322373123,True
+LinkedIn,privacy,platform,20250101143619,https://www.linkedin.com/legal/privacy-policy,2025-01-01,2025Q1,6890,True,2,06185a9b266551ac5df3a9b22c894283,2.9027576197387517,True
+LinkedIn,privacy,platform,20250401010040,https://www.linkedin.com/legal/privacy-policy,2025-04-01,2025Q2,6890,True,2,06185a9b266551ac5df3a9b22c894283,2.9027576197387517,False
+LinkedIn,privacy,platform,20250701085155,https://www.linkedin.com/legal/privacy-policy,2025-07-01,2025Q3,6887,True,2,db898ae71a8910286b142db5616011c6,2.9040220705677364,True
+LinkedIn,privacy,platform,20251001000257,https://www.linkedin.com/legal/privacy-policy,2025-10-01,2025Q4,6910,True,2,f9609eea69bdc233ab86787f42c1a77b,2.894356005788712,True
+LinkedIn,privacy,platform,20260101002345,https://www.linkedin.com/legal/privacy-policy,2026-01-01,2026Q1,7016,True,2,e55b70e1ee295c2c8b3b56fc74415a1e,2.8506271379703536,True
+LinkedIn,privacy,platform,20260401000520,https://www.linkedin.com/legal/privacy-policy,2026-04-01,2026Q2,6911,True,2,80fac511e92ebfbecf910407ad797b8a,2.893937201562726,True
+LinkedIn,privacy,platform,20260701050702,https://www.linkedin.com/legal/privacy-policy,2026-07-01,2026Q3,6911,True,2,80fac511e92ebfbecf910407ad797b8a,2.893937201562726,False
+LinkedIn,privacy,platform,20261001021954,https://www.linkedin.com/legal/privacy-policy,2026-10-01,2026Q4,7016,True,2,e55b70e1ee295c2c8b3b56fc74415a1e,2.8506271379703536,True
+LinkedIn,terms,platform,20210703095117,https://www.linkedin.com/legal/user-agreement,2021-07-03,2021Q3,4398,True,0,32a2510a06da2b075372a07cc13b3773,0.0,False
+LinkedIn,terms,platform,20211001224317,https://www.linkedin.com/legal/user-agreement,2021-10-01,2021Q4,4398,True,0,32a2510a06da2b075372a07cc13b3773,0.0,False
+LinkedIn,terms,platform,20220103145115,https://www.linkedin.com/legal/user-agreement,2022-01-03,2022Q1,4398,True,0,32a2510a06da2b075372a07cc13b3773,0.0,False
+LinkedIn,terms,platform,20220401030326,https://www.linkedin.com/legal/user-agreement,2022-04-01,2022Q2,4505,True,0,b5e23a21d6601af839cbf1aabb0345bc,0.0,True
+LinkedIn,terms,platform,20220704220700,https://www.linkedin.com/legal/user-agreement,2022-07-04,2022Q3,4419,True,0,076b0c5cc73dd8d60ffcd6cd4aa23d76,0.0,True
+LinkedIn,terms,platform,20221003221207,https://www.linkedin.com/legal/user-agreement,2022-10-03,2022Q4,4419,True,0,076b0c5cc73dd8d60ffcd6cd4aa23d76,0.0,False
+LinkedIn,terms,platform,20230101225317,https://www.linkedin.com/legal/user-agreement,2023-01-01,2023Q1,4419,True,0,076b0c5cc73dd8d60ffcd6cd4aa23d76,0.0,False
+LinkedIn,terms,platform,20230403021411,https://www.linkedin.com/legal/user-agreement,2023-04-03,2023Q2,4421,True,0,2828aa427d56deecc42ef7decdc402cd,0.0,True
+LinkedIn,terms,platform,20230701035652,https://www.linkedin.com/legal/user-agreement,2023-07-01,2023Q3,4421,True,0,2828aa427d56deecc42ef7decdc402cd,0.0,False
+LinkedIn,terms,platform,20231003031024,https://www.linkedin.com/legal/user-agreement,2023-10-03,2023Q4,4421,True,0,2828aa427d56deecc42ef7decdc402cd,0.0,False
+LinkedIn,terms,platform,20240104171610,https://www.linkedin.com/legal/user-agreement,2024-01-04,2024Q1,4421,True,0,2828aa427d56deecc42ef7decdc402cd,0.0,False
+LinkedIn,terms,platform,20240401074547,https://www.linkedin.com/legal/user-agreement,2024-04-01,2024Q2,4471,True,0,73fb9262b9654dfc6abbe17a6be43413,0.0,True
+LinkedIn,terms,platform,20240701164826,https://www.linkedin.com/legal/user-agreement,2024-07-01,2024Q3,4471,True,0,73fb9262b9654dfc6abbe17a6be43413,0.0,False
+LinkedIn,terms,platform,20241001092548,https://www.linkedin.com/legal/user-agreement,2024-10-01,2024Q4,4490,True,0,7047ae25c7797a965154caf8a99a988d,0.0,True
+LinkedIn,terms,platform,20250106185123,https://www.linkedin.com/legal/user-agreement,2025-01-06,2025Q1,5149,True,1,db32e2b6ba8a0d1133fca0735a1b432e,1.9421246844047388,True
+LinkedIn,terms,platform,20250401075424,https://www.linkedin.com/legal/user-agreement,2025-04-01,2025Q2,5149,True,1,db32e2b6ba8a0d1133fca0735a1b432e,1.9421246844047388,False
+LinkedIn,terms,platform,20250701193145,https://www.linkedin.com/legal/user-agreement,2025-07-01,2025Q3,5149,True,1,db32e2b6ba8a0d1133fca0735a1b432e,1.9421246844047388,False
+LinkedIn,terms,platform,20251001032216,https://www.linkedin.com/legal/user-agreement,2025-10-01,2025Q4,5173,True,1,34ea433a45d206bbabfffdd26ccfc311,1.9331142470520006,True
+LinkedIn,terms,platform,20260101061952,https://www.linkedin.com/legal/user-agreement,2026-01-01,2026Q1,5332,True,1,4247fc3290ef201842ad7b2b29e66d1d,1.8754688672168043,True
+LinkedIn,terms,platform,20260401012002,https://www.linkedin.com/legal/user-agreement,2026-04-01,2026Q2,5332,True,1,4247fc3290ef201842ad7b2b29e66d1d,1.8754688672168043,False
+LinkedIn,terms,platform,20260701000142,https://www.linkedin.com/legal/user-agreement,2026-07-01,2026Q3,5332,True,1,4247fc3290ef201842ad7b2b29e66d1d,1.8754688672168043,False
+LinkedIn,terms,platform,20261001043701,https://www.linkedin.com/legal/user-agreement,2026-10-01,2026Q4,5332,True,1,4247fc3290ef201842ad7b2b29e66d1d,1.8754688672168043,False
+Meta,gen AI privacy,platform,20230724063112,https://www.facebook.com/privacy/genai/,2023-07-24,2023Q3,892,True,23,89557a11f2c75820018d2b4cd3a8cbc1,257.847533632287,False
+Meta,gen AI privacy,platform,20231028215307,https://www.facebook.com/privacy/genai,2023-10-28,2023Q4,884,True,23,49f1221370b4ce15c6c03602c38118e2,260.18099547511315,True
+Meta,gen AI privacy,platform,20240701030555,https://www.facebook.com/privacy/genai,2024-07-01,2024Q3,1210,True,22,3b415f139da12957c26e4e41b8ddf7c2,181.8181818181818,True
+Meta,gen AI privacy,platform,20241001165509,https://www.facebook.com/privacy/genai/,2024-10-01,2024Q4,1210,True,22,3b415f139da12957c26e4e41b8ddf7c2,181.8181818181818,False
+Meta,gen AI privacy,platform,20250106103025,https://www.facebook.com/privacy/genai,2025-01-06,2025Q1,1225,True,22,f1b78f6903ebec0098fdd0e772d45e50,179.59183673469389,True
+Meta,gen AI privacy,platform,20250405034723,https://www.facebook.com/privacy/genai/,2025-04-05,2025Q2,1225,True,22,f1b78f6903ebec0098fdd0e772d45e50,179.59183673469389,False
+Meta,privacy,platform,20190106085619,https://www.facebook.com/policy.php,2019-01-06,2019Q1,4420,True,0,616f1a253f3233f57e4107b6e77d414a,0.0,False
+Meta,privacy,platform,20190401084417,https://www.facebook.com/policy.php,2019-04-01,2019Q2,5032,True,0,ac10adae8c89db93e2d1367769783149,0.0,True
+Meta,privacy,platform,20190701211627,https://www.facebook.com/policy.php,2019-07-01,2019Q3,4324,True,0,81346dea674c3590fe12cec5b900f4ea,0.0,True
+Meta,privacy,platform,20191001065150,https://www.facebook.com/policy.php,2019-10-01,2019Q4,4398,True,0,507a10613bd31bcd571be18ac4b92ac5,0.0,True
+Meta,privacy,platform,20200101214455,https://www.facebook.com/policy.php,2020-01-01,2020Q1,4451,True,0,a6b543964c798172d67c6a2ee78e2870,0.0,True
+Meta,privacy,platform,20200403165546,https://www.facebook.com/policy.php,2020-04-03,2020Q2,4416,True,0,c9548a50b5e73a2aba98965b5bfbd419,0.0,True
+Meta,privacy,platform,20200702064050,https://www.facebook.com/policy.php,2020-07-02,2020Q3,4456,True,0,289866ce22cb8dfa788317cbf1bbe8eb,0.0,True
+Meta,privacy,platform,20201002214657,https://www.facebook.com/policy.php,2020-10-02,2020Q4,4462,True,0,5908672ffdcc5145ee58dc7fb34713ba,0.0,True
+Meta,privacy,platform,20210101025029,https://www.facebook.com/policy.php,2021-01-01,2021Q1,4463,True,0,96f144d47b153a04c935b9133f6fac91,0.0,True
+Meta,privacy,platform,20210401064250,https://www.facebook.com/policy.php,2021-04-01,2021Q2,4436,True,0,6ba2b1bffa0e649fd74a253af4a6e3fd,0.0,True
+Meta,privacy,platform,20210701020959,https://www.facebook.com/policy.php,2021-07-01,2021Q3,4436,True,0,55dff8852442ec3f5e7a65b113135820,0.0,True
+Meta,privacy,platform,20211001025457,https://www.facebook.com/policy.php,2021-10-01,2021Q4,4430,True,0,f81ce2ff7d4fe7e158ca302061ad635d,0.0,True
+Meta,privacy,platform,20220101021051,https://www.facebook.com/policy.php,2022-01-01,2022Q1,4403,True,0,5d27e96e2311b8c5d2d275a888e917ad,0.0,True
+Meta,privacy,platform,20220401040418,https://www.facebook.com/policy.php,2022-04-01,2022Q2,4432,True,0,41fe317c0264392695fef89f434361fe,0.0,True
+Meta,privacy,platform,20220701002521,https://www.facebook.com/privacy/policy/,2022-07-01,2022Q3,5936,True,0,53f92504c892ba81eb998c244111a97a,0.0,True
+Meta,privacy,platform,20230401021524,https://www.facebook.com/privacy/policy/,2023-04-01,2023Q2,5926,True,0,b25a2683959d464a6fd6f6d1d53df5f4,0.0,True
+Meta,privacy,platform,20231001020713,https://www.facebook.com/privacy/policy/,2023-10-01,2023Q4,6105,True,0,b3d2ff8237580a104e83d70e0886c1e5,0.0,True
+Meta,privacy,platform,20241001010608,https://www.facebook.com/privacy/policy/,2024-10-01,2024Q4,9662,True,0,a71ea7d28fa7194d18ed24570e1e83e7,0.0,True
+Meta,privacy,platform,20250101041354,https://www.facebook.com/privacy/policy/,2025-01-01,2025Q1,6256,True,3,4695df2039718b6dd57ab7388bd604e4,4.79539641943734,True
+Meta,privacy,platform,20250401173350,https://www.facebook.com/privacy/policy,2025-04-01,2025Q2,9005,True,0,36a70b73b4e00ff866c77dabcfe54545,0.0,True
+Meta,privacy,platform,20250702162815,https://www.facebook.com/privacy/policy/,2025-07-02,2025Q3,6353,True,3,d6532109d2aad4a89fdc55ad5dc99302,4.722178498347238,True
+Meta,privacy,platform,20251001005411,https://www.facebook.com/privacy/policy/,2025-10-01,2025Q4,6291,True,3,75ad2fc1cb24241c861fb79546383784,4.768717215069146,True
+Meta,privacy,platform,20260101011412,https://www.facebook.com/privacy/policy/,2026-01-01,2026Q1,7843,True,0,9f3e1732df4f9e2484548909b083a69d,0.0,True
+Meta,privacy,platform,20260401093015,https://www.facebook.com/privacy/policy/,2026-04-01,2026Q2,7487,True,2,9d666bf231c1b94bb84438487bee00e0,2.6712969146520633,True
+Meta,privacy,platform,20260701060245,https://www.facebook.com/privacy/policy/,2026-07-01,2026Q3,7688,True,0,f80ec29f17dff434ab7eb47bce68358a,0.0,True
+Meta,privacy,platform,20261001000354,https://www.facebook.com/privacy/policy/,2026-10-01,2026Q4,7641,True,0,e189a8083931d2cf7fe6c3e6bd8fb84c,0.0,True
+Meta,terms,platform,20190101041155,https://www.facebook.com/terms.php,2019-01-01,2019Q1,3378,True,2,bb8c425f3653fcf95301842f0f471e52,5.920663114268797,False
+Meta,terms,platform,20190401012544,https://www.facebook.com/terms.php,2019-04-01,2019Q2,3806,True,0,f294f4aa119ee26d24e9dce7722b9374,0.0,True
+Meta,terms,platform,20190701003529,https://www.facebook.com/terms.php,2019-07-01,2019Q3,3416,True,2,3140f25429f1bbadf1f1e9f3742f82b2,5.85480093676815,True
+Meta,terms,platform,20191001040238,https://www.facebook.com/terms.php,2019-10-01,2019Q4,4183,True,2,dd27db737555f8da2f10840eaba10cda,4.781257470714798,True
+Meta,terms,platform,20200101005400,https://www.facebook.com/terms.php,2020-01-01,2020Q1,4184,True,2,493861bf4be065533d522a36f05fce3a,4.780114722753346,True
+Meta,terms,platform,20200401003023,https://www.facebook.com/terms.php,2020-04-01,2020Q2,4184,True,2,4d4fa694681090c8253e9f87a37ae523,4.780114722753346,True
+Meta,terms,platform,20200701000714,https://www.facebook.com/terms.php,2020-07-01,2020Q3,4188,True,2,6fdc00b0b9821a81ddb099123b72da95,4.775549188156638,True
+Meta,terms,platform,20201001010720,https://www.facebook.com/terms.php,2020-10-01,2020Q4,4207,True,2,1687567dd2f222c9d6f027f7a2999f0a,4.753981459472308,True
+Meta,terms,platform,20210101020051,https://www.facebook.com/terms.php,2021-01-01,2021Q1,4272,True,2,928c2953da313b99ebca6387ee3de84c,4.681647940074907,True
+Meta,terms,platform,20210401002828,https://www.facebook.com/terms.php,2021-04-01,2021Q2,4236,True,2,b9b1273f7bd17da53caaea9d92fb3a27,4.721435316336167,True
+Meta,terms,platform,20210701003732,https://www.facebook.com/terms.php,2021-07-01,2021Q3,4236,True,2,63ee94a29664252eddcee89a4fa50323,4.721435316336167,True
+Meta,terms,platform,20211001001706,https://www.facebook.com/terms.php,2021-10-01,2021Q4,4230,True,2,64457eaa139f0a1ebd4694149e11129b,4.7281323877068555,True
+Meta,terms,platform,20220101012039,https://www.facebook.com/terms.php,2022-01-01,2022Q1,4291,True,2,80505f5079d38605301b698aeb71a4fb,4.6609182008855745,True
+Meta,terms,platform,20220401003147,https://www.facebook.com/terms.php,2022-04-01,2022Q2,4322,True,2,bbbf50f7149ab206517df37c4268b19d,4.6274872744099955,True
+Meta,terms,platform,20220701005009,https://www.facebook.com/terms.php,2022-07-01,2022Q3,4333,True,2,4d6b7d5cf7f23179f072ca9607f61641,4.6157396722824835,True
+Meta,terms,platform,20221001001503,https://www.facebook.com/terms.php,2022-10-01,2022Q4,5207,True,2,08166aa66c8a90304dd80cfa5d533dad,3.8409832917226807,True
+Meta,terms,platform,20230101022339,https://www.facebook.com/terms.php,2023-01-01,2023Q1,5209,True,2,e5f7471a1e48b5313db0109cdf71eb22,3.8395085429065077,True
+Meta,terms,platform,20230401005951,https://www.facebook.com/terms.php,2023-04-01,2023Q2,5211,True,2,889a3faa5152fbbd4b640fdbce49e51e,3.8380349261178273,True
+Meta,terms,platform,20230701000420,https://www.facebook.com/terms.php,2023-07-01,2023Q3,5224,True,2,7568582ab86e465fc770173b13714595,3.8284839203675345,True
+Meta,terms,platform,20231001022711,https://www.facebook.com/terms.php,2023-10-01,2023Q4,5225,True,2,532fa90e83c4f85b9825f55dcb5cc3ba,3.827751196172249,True
+Meta,terms,platform,20240101000737,https://www.facebook.com/terms.php,2024-01-01,2024Q1,5146,True,2,7ab021d87c5889fae82f87391011fc8b,3.8865137971239796,True
+Meta,terms,platform,20240401052834,https://www.facebook.com/terms.php,2024-04-01,2024Q2,5155,True,2,885dd974dd5e5c87ace18ea201aed520,3.8797284190106693,True
+Meta,terms,platform,20240701001313,https://www.facebook.com/terms.php,2024-07-01,2024Q3,5153,True,2,2782e9a947e08cadf5268edcb25517b5,3.8812342324859306,True
+Meta,terms,platform,20241001002248,https://www.facebook.com/terms.php,2024-10-01,2024Q4,5155,True,2,c26d6516be0049582db97fc48be00c60,3.8797284190106693,True
+Meta,terms,platform,20250101051453,https://www.facebook.com/terms.php,2025-01-01,2025Q1,5177,True,2,53c94ef2b2fe768cf3e0b532a8baac02,3.8632412594166503,True
+Meta,terms,platform,20250402052153,https://www.facebook.com/terms.php,2025-04-02,2025Q2,6029,True,3,82baf9debab4caba9cd74213d6058ceb,4.975949577044286,True
+Meta,terms,platform,20250702165228,https://www.facebook.com/terms.php,2025-07-02,2025Q3,5437,True,3,55cb880081a74ee0396295f9ce71a636,5.51774875850653,True
+Meta,terms,platform,20251001005459,https://www.facebook.com/terms.php,2025-10-01,2025Q4,5438,True,3,a25d670fc31d79bce583b9fbe6652216,5.516734093416697,True
+Meta,terms,platform,20260101221024,https://www.facebook.com/terms.php,2026-01-01,2026Q1,5622,True,3,eb7365273bfd9d334883d612df5219e7,5.3361792956243335,True
+Meta,terms,platform,20260401132222,https://www.facebook.com/terms.php,2026-04-01,2026Q2,5332,True,3,377938abf36a430c8b8df8d5a4e66ab6,5.626406601650412,True
+Meta,terms,platform,20260701075009,https://www.facebook.com/terms.php,2026-07-01,2026Q3,5321,True,0,e6e679af06101ac69ace13cf8efda010,0.0,True
+Meta,terms,platform,20261001000353,https://www.facebook.com/terms.php,2026-10-01,2026Q4,5321,True,0,e6e679af06101ac69ace13cf8efda010,0.0,False
+Microsoft,privacy,platform,20190101165858,https://privacy.microsoft.com/en-US/privacystatement,2019-01-01,2019Q1,31137,True,3,955cb3138a202b682383cc4b565c88e9,0.9634839579920994,False
+Microsoft,privacy,platform,20190403001321,https://privacy.microsoft.com/en-US/privacystatement,2019-04-03,2019Q2,30949,True,3,3f0d539b3cdf7d767ae66643bafb8e66,0.9693366506187598,True
+Microsoft,privacy,platform,20190701012109,https://privacy.microsoft.com/en-us/privacystatement,2019-07-01,2019Q3,32874,True,3,49962147fb38d8aff83b0b65c0bad282,0.9125752874612155,True
+Microsoft,privacy,platform,20191001024516,https://privacy.microsoft.com/en-US/privacystatement,2019-10-01,2019Q4,33783,True,5,19f6a779752d8d24569bc84dd20190dd,1.4800343367966138,True
+Microsoft,privacy,platform,20200101000329,https://privacy.microsoft.com/en-US/privacystatement,2020-01-01,2020Q1,35236,True,5,ed2b28aba4ced745afc4e070c32f2dd2,1.4190032920876376,True
+Microsoft,privacy,platform,20200401010637,https://privacy.microsoft.com/en-us/privacystatement,2020-04-01,2020Q2,34966,True,5,8ce68d5aa64ccbf9a34aa40b2bea52ac,1.4299605330892866,True
+Microsoft,privacy,platform,20200701050501,https://privacy.microsoft.com/en-us/privacystatement,2020-07-01,2020Q3,36264,True,5,390e5b68f7e3ce70b41ad9f2e14edabf,1.3787778513125966,True
+Microsoft,privacy,platform,20201001031143,https://privacy.microsoft.com/en-us/privacystatement,2020-10-01,2020Q4,37075,True,6,576fba5d0d87dddeac4c8eb4120a9154,1.6183412002697235,True
+Microsoft,privacy,platform,20210101033358,https://privacy.microsoft.com/en-us/privacystatement,2021-01-01,2021Q1,36971,True,6,72ea6b9659cf4e05a7989b734426f37e,1.6228936193232535,True
+Microsoft,privacy,platform,20210401041240,https://privacy.microsoft.com/en-US/privacystatement,2021-04-01,2021Q2,38666,True,6,749d4451bf0c328f248a472a5e56a99b,1.551750892256763,True
+Microsoft,privacy,platform,20210701020126,https://privacy.microsoft.com/en-US/privacystatement,2021-07-01,2021Q3,38709,True,6,d007bafb0ef538393189a01044fc5a06,1.5500271254746958,True
+Microsoft,privacy,platform,20211001001852,https://privacy.microsoft.com/en-us/privacystatement,2021-10-01,2021Q4,37948,True,6,f8d7d5430f0a2115b3306cd030968187,1.5811109939917782,True
+Microsoft,privacy,platform,20220101002449,https://privacy.microsoft.com/en-us/privacystatement,2022-01-01,2022Q1,38156,True,6,762337d0479f1850af6b6ab66bcec81f,1.5724918754586434,True
+Microsoft,privacy,platform,20220401022534,https://privacy.microsoft.com/en-us/privacystatement,2022-04-01,2022Q2,38781,True,6,656b731fc960a7bc40419995481e5ba1,1.5471493772723757,True
+Microsoft,privacy,platform,20220701023739,https://privacy.microsoft.com/en-us/privacystatement,2022-07-01,2022Q3,38862,True,6,a38c429edf505f62850c2536eed376c9,1.543924656476764,True
+Microsoft,privacy,platform,20221001005239,https://privacy.microsoft.com/en-us/privacystatement,2022-10-01,2022Q4,39828,True,6,57c69e94eba93e15c93f0fdfce6421cd,1.5064778547755349,True
+Microsoft,privacy,platform,20230101035722,https://privacy.microsoft.com/en-us/privacystatement,2023-01-01,2023Q1,41459,True,6,a976f7ea698fc299a9ba31d287572aef,1.4472129091391495,True
+Microsoft,privacy,platform,20230401001451,https://privacy.microsoft.com/en-us/privacystatement,2023-04-01,2023Q2,41901,True,6,388fa233f57185f52a4dc62c9ac553f8,1.4319467315815853,True
+Microsoft,privacy,platform,20230701004259,https://privacy.microsoft.com/en-us/privacystatement,2023-07-01,2023Q3,43396,True,6,564d489dab0d7a53fb2cd0ad4f9fd818,1.3826159093003965,True
+Microsoft,privacy,platform,20231001001317,https://privacy.microsoft.com/en-us/privacystatement,2023-10-01,2023Q4,43871,True,10,16011763e37e95731086a901b5620b90,2.2794100886690525,True
+Microsoft,privacy,platform,20240101032937,https://privacy.microsoft.com/en-US/privacystatement/,2024-01-01,2024Q1,44163,True,10,77f3b6f4c66c7eebad66b7325b1b3294,2.264338926250481,True
+Microsoft,privacy,platform,20240401001038,https://privacy.microsoft.com/en-us/privacystatement,2024-04-01,2024Q2,46788,True,13,1f62eee323e0b4b472547be44941252c,2.778490211165256,True
+Microsoft,privacy,platform,20240701031636,https://privacy.microsoft.com/en-us/privacystatement,2024-07-01,2024Q3,47940,True,13,d57e370939c0ef20321cfc368181bdfb,2.711722987067167,True
+Microsoft,privacy,platform,20241001002529,https://www.microsoft.com/en-us/privacy/privacystatement,2024-10-01,2024Q4,49822,True,17,0a0ebfe165695f879910cd04f7cd4b66,3.412147244189314,True
+Microsoft,privacy,platform,20250101000414,https://www.microsoft.com/en-us/privacy/privacystatement,2025-01-01,2025Q1,50463,True,17,d32e0344479670c5972004e5b3cb8ec9,3.3688048669322077,True
+Microsoft,privacy,platform,20250401001734,https://www.microsoft.com/en-US/privacy/privacystatement,2025-04-01,2025Q2,51538,True,17,1678ca356bd745aa95238b375a36bb91,3.2985370018238966,True
+Microsoft,privacy,platform,20250701040551,https://www.microsoft.com/en-us/privacy/privacystatement,2025-07-01,2025Q3,50309,True,17,018fb5175345521fa6c0ff73d61026e5,3.3791170565902724,True
+Microsoft,privacy,platform,20251001000346,https://www.microsoft.com/en-us/privacy/privacystatement,2025-10-01,2025Q4,50835,True,17,6a4fceaa791fb81a2c49fd9a75365b00,3.3441526507327626,True
+Microsoft,privacy,platform,20260101010636,https://www.microsoft.com/en-us/privacy/privacystatement,2026-01-01,2026Q1,50747,True,19,07bfd7bb9f05502b8dd224fd54ff6ee3,3.7440636884939016,True
+Microsoft,privacy,platform,20260401001540,https://www.microsoft.com/en-us/privacy/privacystatement,2026-04-01,2026Q2,50583,True,20,7a21800347b84f3634e30f9ac5728c29,3.953897554514363,True
+Microsoft,privacy,platform,20260701001128,https://www.microsoft.com/en-us/privacy/privacystatement,2026-07-01,2026Q3,33596,True,18,354993e67fa62cbead046a4538f767dc,5.357780688177164,True
+Microsoft,privacy,platform,20261001003329,https://www.microsoft.com/en-US/privacy/privacystatement,2026-10-01,2026Q4,33675,True,17,a515fae90e6aa96710be2e8d15c8d954,5.0482553823311065,True
+Microsoft,terms,platform,20190102052501,https://www.microsoft.com/en-us/servicesagreement/,2019-01-02,2019Q1,15461,True,0,f62b3b4399f8e5bdc89b7695a6934bcd,0.0,False
+Microsoft,terms,platform,20190401125812,https://www.microsoft.com/en-us/servicesagreement/,2019-04-01,2019Q2,15440,True,0,4eec49c3f28569832b04997b7d648387,0.0,True
+Microsoft,terms,platform,20190701010831,https://www.microsoft.com/en-us/servicesagreement/,2019-07-01,2019Q3,15459,True,0,d4d0985bef599d619baf8993c0879e48,0.0,True
+Microsoft,terms,platform,20191001024517,https://www.microsoft.com/en-us/servicesagreement/,2019-10-01,2019Q4,15499,True,0,080ee63a80a0ac89243d3aea552be8ec,0.0,True
+Microsoft,terms,platform,20200101000242,https://www.microsoft.com/en-us/servicesagreement/,2020-01-01,2020Q1,15507,True,0,dc5e71da27d1c54ad0ce4c289b7e0344,0.0,True
+Microsoft,terms,platform,20200401054155,https://www.microsoft.com/en-us/servicesagreement/,2020-04-01,2020Q2,15490,True,0,37db885636f5aacbfa7934291c1dfeb2,0.0,True
+Microsoft,terms,platform,20200701000000,https://www.microsoft.com/en-us/servicesagreement/,2020-07-01,2020Q3,15488,True,0,65447bbebf7f43a95f5201283678a4f7,0.0,True
+Microsoft,terms,platform,20201001083208,https://www.microsoft.com/en-US/servicesagreement/,2020-10-01,2020Q4,15238,True,0,6cd2008e4339312e072dc1a46ba43843,0.0,True
+Microsoft,terms,platform,20210101083136,https://www.microsoft.com/en-US/servicesagreement/,2021-01-01,2021Q1,15215,True,0,d4330a6ea94d4a94e3409ae797f33b5a,0.0,True
+Microsoft,terms,platform,20210401012107,https://www.microsoft.com/en-us/servicesagreement/,2021-04-01,2021Q2,15216,True,0,78f491267588fa95cc1bae99581e3799,0.0,True
+Microsoft,terms,platform,20210701014815,https://www.microsoft.com/en-us/servicesagreement/,2021-07-01,2021Q3,14553,True,0,9f1f11e1dcecfae5f0d7663b6ab158b1,0.0,True
+Microsoft,terms,platform,20211001065203,https://www.microsoft.com/en-us/servicesagreement,2021-10-01,2021Q4,14586,True,0,a826833933d6eaf8dc7f6f3589cd04db,0.0,True
+Microsoft,terms,platform,20220101032229,https://www.microsoft.com/en-us/servicesagreement/,2022-01-01,2022Q1,14587,True,0,be5643ebae1798126ec1ff20a8da6e75,0.0,True
+Microsoft,terms,platform,20220401023640,https://www.microsoft.com/en-us/servicesagreement/,2022-04-01,2022Q2,14587,True,0,be5643ebae1798126ec1ff20a8da6e75,0.0,False
+Microsoft,terms,platform,20220701053453,https://www.microsoft.com/en-us/servicesagreement,2022-07-01,2022Q3,14602,True,0,7d73527805c069e7d60b8000ad47d9cc,0.0,True
+Microsoft,terms,platform,20221001072410,https://www.microsoft.com/en-us/servicesagreement,2022-10-01,2022Q4,15397,True,0,691e84793a94058175ad4b9214d24dc2,0.0,True
+Microsoft,terms,platform,20230101063322,https://www.microsoft.com/en-US/servicesagreement/,2023-01-01,2023Q1,15397,True,0,691e84793a94058175ad4b9214d24dc2,0.0,False
+Microsoft,terms,platform,20230401002412,https://www.microsoft.com/en-US/servicesagreement/,2023-04-01,2023Q2,15400,True,0,4bd82a21c3b45289670527bbb190d603,0.0,True
+Microsoft,terms,platform,20230701022850,https://www.microsoft.com/en-us/servicesagreement/,2023-07-01,2023Q3,15426,True,0,87cf38ede54814306bdde9f7f3ed191f,0.0,True
+Microsoft,terms,platform,20231001001329,https://www.microsoft.com/en-us/servicesagreement/,2023-10-01,2023Q4,16718,True,1,e2a76b5ee7fcdb2f68296dc0c514b9ea,0.5981576743629621,True
+Microsoft,terms,platform,20240101045004,https://www.microsoft.com/en-US/servicesagreement/,2024-01-01,2024Q1,16586,True,1,dba3ee674dbd271ccc1dffc21f4f725f,0.6029181237187989,True
+Microsoft,terms,platform,20240401003514,https://www.microsoft.com/en-US/servicesagreement/,2024-04-01,2024Q2,16586,True,1,dba3ee674dbd271ccc1dffc21f4f725f,0.6029181237187989,False
+Microsoft,terms,platform,20240701012515,https://www.microsoft.com/en-us/servicesagreement/,2024-07-01,2024Q3,16586,True,1,dba3ee674dbd271ccc1dffc21f4f725f,0.6029181237187989,False
+Microsoft,terms,platform,20241001002739,https://www.microsoft.com/en-us/servicesagreement/,2024-10-01,2024Q4,17264,True,1,3c2d9776dc01a236a63b330f16ac0813,0.5792400370713624,True
+Microsoft,terms,platform,20250101011521,https://www.microsoft.com/en-US/servicesagreement/,2025-01-01,2025Q1,17271,True,1,f7426a12804c5865ada469d2884a407c,0.5790052689479473,True
+Microsoft,terms,platform,20250401005052,https://www.microsoft.com/en-us/servicesagreement,2025-04-01,2025Q2,17281,True,1,599bbb5564efeaf9b61fa33f4567e482,0.5786702158439905,True
+Microsoft,terms,platform,20250701025053,https://www.microsoft.com/en-us/servicesagreement/,2025-07-01,2025Q3,17285,True,1,5e2155a291900aaa911d142a7a3e0f03,0.5785363031530228,True
+Microsoft,terms,platform,20251001004148,https://www.microsoft.com/en-us/servicesagreement/,2025-10-01,2025Q4,17995,True,2,7d37243d6e092c653139c6400b5bf949,1.1114198388441234,True
+Microsoft,terms,platform,20260101042316,https://www.microsoft.com/en-us/servicesagreement/,2026-01-01,2026Q1,17995,True,2,df436b6578be9ff8681f8e654f6d1f56,1.1114198388441234,True
+Microsoft,terms,platform,20260401001551,https://www.microsoft.com/en-US/servicesagreement/,2026-04-01,2026Q2,18005,True,2,ff96e4e7668479d0668557a9f80267b0,1.1108025548458762,True
+Microsoft,terms,platform,20260701002850,https://www.microsoft.com/en-US/servicesagreement/,2026-07-01,2026Q3,18005,True,2,617c6f67f0751cac886d2acf406966ca,1.1108025548458762,True
+Microsoft,terms,platform,20261001003328,https://www.microsoft.com/en-US/servicesagreement/,2026-10-01,2026Q4,17980,True,2,a5e018cca48399d2d915082c2155d2b5,1.1123470522803116,True
+OpenAI,privacy,AI lab,20230227230602,https://openai.com/policies/privacy-policy,2023-02-27,2023Q1,2056,True,0,c0b51deecbb630eed21489ee2c54ec6e,0.0,False
+OpenAI,privacy,AI lab,20230401070620,https://openai.com/policies/privacy-policy,2023-04-01,2023Q2,2611,True,0,2c0afbc7288abfb271e277c7e9b3dcdd,0.0,True
+OpenAI,privacy,AI lab,20230701005604,https://openai.com/policies/privacy-policy,2023-07-01,2023Q3,2966,True,5,581f81c198300cc80822064fe524d07a,16.857720836142953,True
+OpenAI,privacy,AI lab,20240101172539,https://openai.com/policies/privacy-policy,2024-01-01,2024Q1,3138,True,5,e477fbf95c8d32971fca88a603a95c22,15.933715742511152,True
+OpenAI,privacy,AI lab,20240401070735,https://openai.com/policies/privacy-policy,2024-04-01,2024Q2,3138,True,5,e477fbf95c8d32971fca88a603a95c22,15.933715742511152,False
+OpenAI,privacy,AI lab,20240701041522,https://openai.com/policies/privacy-policy/,2024-07-01,2024Q3,3217,True,5,77e0fa915163fa4c703a371c6a0c9793,15.54243083618278,True
+OpenAI,privacy,AI lab,20241001064811,https://openai.com/policies/privacy-policy/,2024-10-01,2024Q4,3242,True,5,63b86b6e6a6da5e767eb54584b3105ff,15.422578655151142,True
+OpenAI,privacy,AI lab,20250104200608,https://openai.com/policies/privacy-policy/,2025-01-04,2025Q1,3036,True,3,e3e61101df758ed1f681d11982d353be,9.881422924901186,True
+OpenAI,privacy,AI lab,20250401182725,https://openai.com/policies/privacy-policy/,2025-04-01,2025Q2,3054,True,3,a5eaaad57b53e53acf1c0fa254aa89a3,9.823182711198427,True
+OpenAI,privacy,AI lab,20250702152257,https://openai.com/policies/privacy-policy/,2025-07-02,2025Q3,2978,True,3,4342016e982a7e6eac83282d39e5cdf0,10.073875083948959,True
+OpenAI,privacy,AI lab,20251003180249,https://openai.com/policies/privacy-policy/,2025-10-03,2025Q4,3190,True,4,8237b2eaf00231857c251b10fa7fc31b,12.539184952978058,True
+OpenAI,privacy,AI lab,20260101035300,https://openai.com/policies/privacy-policy/,2026-01-01,2026Q1,2978,True,3,953c58596ff3b79a63bdbfdf24d97723,10.073875083948959,True
+OpenAI,privacy,AI lab,20260401035922,https://openai.com/policies/privacy-policy/,2026-04-01,2026Q2,4571,True,5,5f42e91e1e1a6a5e8f2d249c08372bf0,10.938525486764384,True
+OpenAI,privacy,AI lab,20260701134523,https://openai.com/policies/privacy-policy/,2026-07-01,2026Q3,4794,True,5,2aa1f4a7d344ff28aa6090c793a6977f,10.429703796412182,True
+OpenAI,privacy,AI lab,20261001070228,https://openai.com/policies/privacy-policy/,2026-10-01,2026Q4,4729,True,5,c60847a13d88cae79f69f193ab9799ff,10.573059843518713,True
+OpenAI,terms,AI lab,20230227230602,https://openai.com/policies/terms-of-use,2023-02-27,2023Q1,3482,True,2,456fed218ffe935e4757b2261be4121d,5.743825387708214,False
+OpenAI,terms,AI lab,20230401070558,https://openai.com/policies/terms-of-use,2023-04-01,2023Q2,3961,True,4,a35d7b271f9820e205d179070c21d023,10.09845998485231,True
+OpenAI,terms,AI lab,20230702134238,https://openai.com/policies/terms-of-use,2023-07-02,2023Q3,3951,True,4,f98944229bb3adf9861a0f678b756d18,10.124019235636549,True
+OpenAI,terms,AI lab,20240102115024,https://openai.com/policies/terms-of-use,2024-01-02,2024Q1,3320,True,5,455d18b124abcd6d32b7012471277fc4,15.060240963855422,True
+OpenAI,terms,AI lab,20240401172456,https://openai.com/policies/terms-of-use,2024-04-01,2024Q2,3320,True,5,455d18b124abcd6d32b7012471277fc4,15.060240963855422,False
+OpenAI,terms,AI lab,20240701044717,https://openai.com/policies/terms-of-use/,2024-07-01,2024Q3,3351,True,5,7e821e8caa7837ce3a177614c31003c0,14.920919128618323,True
+OpenAI,terms,AI lab,20241001195420,https://openai.com/policies/terms-of-use/,2024-10-01,2024Q4,3401,True,5,9809c292ff6611b71b0ee33c838c76f5,14.701558365186711,True
+OpenAI,terms,AI lab,20250107115912,https://openai.com/policies/terms-of-use/,2025-01-07,2025Q1,3467,True,5,399d13da130dc543cb775f0cc47968da,14.42169022209403,True
+OpenAI,terms,AI lab,20250401095224,https://openai.com/policies/terms-of-use/,2025-04-01,2025Q2,3485,True,5,d78817aee48f3947a5533f2285323465,14.347202295552368,True
+OpenAI,terms,AI lab,20250702152257,https://openai.com/policies/terms-of-use/,2025-07-02,2025Q3,3404,True,5,9e713994ee155db963b4fafb313458fa,14.688601645123384,True
+OpenAI,terms,AI lab,20251003180537,https://openai.com/policies/terms-of-use/,2025-10-03,2025Q4,3522,True,5,4c24ee106b7e04e301a26c651d57d64a,14.19647927314026,True
+OpenAI,terms,AI lab,20260101022811,https://openai.com/policies/terms-of-use/,2026-01-01,2026Q1,3392,True,5,caa3fa3af63bc0a1411c2e8f8fd4b954,14.74056603773585,True
+OpenAI,terms,AI lab,20260401035516,https://openai.com/policies/terms-of-use/,2026-04-01,2026Q2,3550,True,5,38510565fe5c21f2d7f65520a1043fa0,14.084507042253522,True
+OpenAI,terms,AI lab,20260701134522,https://openai.com/policies/terms-of-use/,2026-07-01,2026Q3,3375,True,5,a7041d2a7ec7683e532f5f2e40139c0d,14.814814814814815,True
+OpenAI,terms,AI lab,20261001032446,https://openai.com/policies/terms-of-use/,2026-10-01,2026Q4,3375,True,5,a7041d2a7ec7683e532f5f2e40139c0d,14.814814814814815,False
+Perplexity,privacy,AI lab,20240311214530,https://www.perplexity.ai/hub/legal/privacy-policy,2024-03-11,2024Q1,703,True,0,807068b9d4b979f59960aa3dbaaeeb47,0.0,False
+Perplexity,privacy,AI lab,20240403210137,https://www.perplexity.ai/hub/legal/privacy-policy,2024-04-03,2024Q2,703,True,0,33ca59f7f786bd4ad35ab87b3984dea3,0.0,True
+Perplexity,privacy,AI lab,20240701092112,https://www.perplexity.ai/hub/legal/privacy-policy,2024-07-01,2024Q3,2888,True,0,c7a267bbd39aaa200ab17386ac240f64,0.0,True
+Perplexity,privacy,AI lab,20241004230441,https://www.perplexity.ai/hub/legal/privacy-policy,2024-10-04,2024Q4,2873,True,0,ccafb0c977fe09ebda767f5f61ca8281,0.0,True
+Perplexity,privacy,AI lab,20250101090846,https://www.perplexity.ai/hub/legal/privacy-policy,2025-01-01,2025Q1,4843,True,1,13133cfae25203cbc43c4a1ed188cc32,2.0648358455502787,True
+Perplexity,privacy,AI lab,20250401130036,https://www.perplexity.ai/hub/legal/privacy-policy,2025-04-01,2025Q2,4832,True,1,bbfb7d2cb8314c222532b26b719ecaa1,2.0695364238410594,True
+Perplexity,privacy,AI lab,20250715045419,https://www.perplexity.ai/hub/legal/privacy-policy,2025-07-15,2025Q3,5036,True,1,023be8dedb5e63ba4fb9cd7c00a4858e,1.9857029388403493,True
+Perplexity,privacy,AI lab,20251029142624,https://www.perplexity.ai/hub/legal/privacy-policy,2025-10-29,2025Q4,5050,True,1,e4e6c8146704252ac229eaa20ad3073c,1.9801980198019804,True
+Perplexity,privacy,AI lab,20260107110640,https://www.perplexity.ai/hub/legal/privacy-policy,2026-01-07,2026Q1,5121,True,1,b934f206e22867d4dff76de84ac2b617,1.9527436047646944,True
+Perplexity,privacy,AI lab,20260406164032,https://www.perplexity.ai/hub/legal/privacy-policy,2026-04-06,2026Q2,5781,True,1,774cf10b27ab7dd7a5a5cb92d6c9aec6,1.729804532087874,True
+Perplexity,privacy,AI lab,20260702055703,https://www.perplexity.ai/hub/legal/privacy-policy,2026-07-02,2026Q3,5781,True,1,774cf10b27ab7dd7a5a5cb92d6c9aec6,1.729804532087874,False
+Perplexity,terms,AI lab,20240311214752,https://www.perplexity.ai/hub/legal/terms-of-service,2024-03-11,2024Q1,1274,True,0,6daf559668f3c209dc12cd144482ba52,0.0,False
+Perplexity,terms,AI lab,20240403210137,https://www.perplexity.ai/hub/legal/terms-of-service,2024-04-03,2024Q2,1274,True,0,2131979ab031a9a34e1b713d9d3e7bc7,0.0,True
+Perplexity,terms,AI lab,20240730150329,https://www.perplexity.ai/hub/legal/terms-of-service,2024-07-30,2024Q3,7913,True,6,f29f509c8da7e7c2349e836e00d023a8,7.582459244281561,True
+Perplexity,terms,AI lab,20241119060643,https://www.perplexity.ai/hub/legal/terms-of-service,2024-11-19,2024Q4,8829,True,6,8daa7b24fe7f76a0a33960edcc4e4961,6.7957866123003745,True
+Perplexity,terms,AI lab,20250124085848,https://www.perplexity.ai/hub/legal/terms-of-service,2025-01-24,2025Q1,8828,True,6,b984155a3eeb24935692bf43a8c4d533,6.796556411418215,True
+Perplexity,terms,AI lab,20250401130036,https://www.perplexity.ai/hub/legal/terms-of-service,2025-04-01,2025Q2,8828,True,6,b984155a3eeb24935692bf43a8c4d533,6.796556411418215,False
+Perplexity,terms,AI lab,20250725120256,https://www.perplexity.ai/hub/legal/terms-of-service,2025-07-25,2025Q3,9050,True,6,e2ab988e4635851bb67f147df21fa748,6.629834254143646,True
+Perplexity,terms,AI lab,20251113223343,https://www.perplexity.ai/hub/legal/terms-of-service,2025-11-13,2025Q4,9051,True,6,b637167647830e3604524ed302d705c6,6.629101756711965,True
+Perplexity,terms,AI lab,20260202040817,https://www.perplexity.ai/hub/legal/terms-of-service,2026-02-02,2026Q1,9199,True,6,4a218d75a683594b5a9a49bc217e2eae,6.522448092183933,True
+Perplexity,terms,AI lab,20260406164043,https://www.perplexity.ai/hub/legal/terms-of-service,2026-04-06,2026Q2,8999,True,6,6b9c818882d8469b1aa83bac246d957e,6.66740748972108,True
+Perplexity,terms,AI lab,20260709200845,https://www.perplexity.ai/hub/legal/terms-of-service,2026-07-09,2026Q3,8998,True,6,7da430bf926e3b427a796b0bcd825247,6.6681484774394315,True
+Perplexity,terms,AI lab,20261003190159,https://www.perplexity.ai/hub/legal/terms-of-service,2026-10-03,2026Q4,9063,True,6,d608b607a386a611f75e18ccc36558d6,6.620324395895399,True
+Pinterest,privacy,platform,20190103224523,https://policy.pinterest.com/en/privacy-policy,2019-01-03,2019Q1,3757,True,0,fd130378a092211e2397f47e9f72f9e8,0.0,False
+Pinterest,privacy,platform,20190403022030,https://policy.pinterest.com/en/privacy-policy,2019-04-03,2019Q2,3757,True,0,fd130378a092211e2397f47e9f72f9e8,0.0,False
+Pinterest,privacy,platform,20190701103753,https://policy.pinterest.com/en/privacy-policy,2019-07-01,2019Q3,3876,True,0,73ecf7e7763777b6225740637a55107e,0.0,True
+Pinterest,privacy,platform,20191001105117,https://policy.pinterest.com/en/privacy-policy,2019-10-01,2019Q4,3876,True,0,73ecf7e7763777b6225740637a55107e,0.0,False
+Pinterest,privacy,platform,20200101034928,https://policy.pinterest.com/en/privacy-policy,2020-01-01,2020Q1,4427,True,0,290c1272a82baeb5e49883e9bfa91335,0.0,True
+Pinterest,privacy,platform,20200401015104,https://policy.pinterest.com/en/privacy-policy,2020-04-01,2020Q2,4431,True,0,98386bf9ce35511fcf8fe356b18899fb,0.0,True
+Pinterest,privacy,platform,20200701213337,https://policy.pinterest.com/en/privacy-policy,2020-07-01,2020Q3,4431,True,0,790b09c1480a4ecd0b2b98416f6bbbc3,0.0,True
+Pinterest,privacy,platform,20201001060422,https://policy.pinterest.com/en/privacy-policy,2020-10-01,2020Q4,4235,True,0,eac843166eaa4a2e8b8cb50a579badd3,0.0,True
+Pinterest,privacy,platform,20210101004619,https://policy.pinterest.com/en/privacy-policy,2021-01-01,2021Q1,4235,True,0,eac843166eaa4a2e8b8cb50a579badd3,0.0,False
+Pinterest,privacy,platform,20210401174231,https://policy.pinterest.com/en/privacy-policy,2021-04-01,2021Q2,4235,True,0,eac843166eaa4a2e8b8cb50a579badd3,0.0,False
+Pinterest,privacy,platform,20210701000606,https://policy.pinterest.com/en/privacy-policy,2021-07-01,2021Q3,4212,True,0,9e2e0c36f227137817b539279a2ba2c8,0.0,True
+Pinterest,privacy,platform,20211001020424,https://policy.pinterest.com/en/privacy-policy,2021-10-01,2021Q4,4212,True,0,4394b3bcbed4a5bec5191d3eb9d56cfe,0.0,True
+Pinterest,privacy,platform,20220101060148,https://policy.pinterest.com/en/privacy-policy,2022-01-01,2022Q1,4212,True,0,4394b3bcbed4a5bec5191d3eb9d56cfe,0.0,False
+Pinterest,privacy,platform,20220401022345,https://policy.pinterest.com/en/privacy-policy,2022-04-01,2022Q2,4212,True,0,4394b3bcbed4a5bec5191d3eb9d56cfe,0.0,False
+Pinterest,privacy,platform,20220701000742,https://policy.pinterest.com/en/privacy-policy,2022-07-01,2022Q3,4212,True,0,4394b3bcbed4a5bec5191d3eb9d56cfe,0.0,False
+Pinterest,privacy,platform,20221001043344,https://policy.pinterest.com/en/privacy-policy,2022-10-01,2022Q4,4212,True,0,4394b3bcbed4a5bec5191d3eb9d56cfe,0.0,False
+Pinterest,privacy,platform,20230101101211,https://policy.pinterest.com/en/privacy-policy,2023-01-01,2023Q1,3676,True,0,c84e5baeb9cbb3fbe86d9d9df62c4ef7,0.0,True
+Pinterest,privacy,platform,20230401045621,https://policy.pinterest.com/en/privacy-policy,2023-04-01,2023Q2,3635,True,0,2f716db871e51acf1f394b12342f7339,0.0,True
+Pinterest,privacy,platform,20230701081653,https://policy.pinterest.com/en/privacy-policy,2023-07-01,2023Q3,3635,True,0,2f716db871e51acf1f394b12342f7339,0.0,False
+Pinterest,privacy,platform,20231001014511,https://policy.pinterest.com/en/privacy-policy,2023-10-01,2023Q4,6493,True,1,5e6a1b4f65082c0a24805eb1e3019e90,1.5401201293700908,True
+Pinterest,privacy,platform,20240101042535,https://policy.pinterest.com/en/privacy-policy,2024-01-01,2024Q1,6493,True,1,5e6a1b4f65082c0a24805eb1e3019e90,1.5401201293700908,False
+Pinterest,privacy,platform,20240401062841,https://policy.pinterest.com/en/privacy-policy,2024-04-01,2024Q2,6612,True,2,bc800801fcca8cc9ba58d5c2a55482e7,3.0248033877797944,True
+Pinterest,privacy,platform,20240701030127,https://policy.pinterest.com/en/privacy-policy,2024-07-01,2024Q3,6719,True,2,c89f7aefc758c1c8dbd2c26f834ecdf4,2.976633427593392,True
+Pinterest,privacy,platform,20241001012942,https://policy.pinterest.com/en/privacy-policy,2024-10-01,2024Q4,6780,True,2,38a66009e5bc52987071de6dcfc3f018,2.949852507374631,True
+Pinterest,privacy,platform,20250101015233,https://policy.pinterest.com/en/privacy-policy,2025-01-01,2025Q1,6809,True,2,834f6fc60ab13e8c8fd01d5a9cc57dd2,2.93728888236158,True
+Pinterest,privacy,platform,20250401031856,https://policy.pinterest.com/en/privacy-policy,2025-04-01,2025Q2,6829,True,2,8f4f1aaa84df1711d598144d4b6b12ef,2.928686484111876,True
+Pinterest,privacy,platform,20251001090037,https://policy.pinterest.com/en/privacy-policy,2025-10-01,2025Q4,7807,True,10,10024c8337a423e51c60bfb5aab6afc0,12.809017548354042,True
+Pinterest,privacy,platform,20260101003123,https://policy.pinterest.com/en/privacy-policy,2026-01-01,2026Q1,7755,True,10,08de8f5cf0b03876e064c58ad7213138,12.894906511927788,True
+Pinterest,privacy,platform,20260402183958,https://policy.pinterest.com/en/privacy-policy,2026-04-02,2026Q2,7755,True,10,08de8f5cf0b03876e064c58ad7213138,12.894906511927788,False
+Pinterest,privacy,platform,20260702052118,https://policy.pinterest.com/en/privacy-policy,2026-07-02,2026Q3,7754,True,10,0b370a912300196a4ac1dc09a8205524,12.896569512509672,True
+Pinterest,privacy,platform,20261001074946,https://policy.pinterest.com/en/privacy-policy,2026-10-01,2026Q4,7863,True,10,df61e7a441d16e9c7b29210a346403c1,12.717792191275594,True
+Pinterest,terms,platform,20190102111854,https://policy.pinterest.com/en/terms-of-service,2019-01-02,2019Q1,3016,True,0,bc19ad43be81df6ae951840442416e2c,0.0,False
+Pinterest,terms,platform,20190401052240,https://policy.pinterest.com/en/terms-of-service,2019-04-01,2019Q2,3028,True,0,1af198025e4d3e8b7b5e26dfca7b459a,0.0,True
+Pinterest,terms,platform,20190709165832,https://policy.pinterest.com/en/terms-of-service,2019-07-09,2019Q3,3043,True,0,1d3935896358e903409fb16e76d11104,0.0,True
+Pinterest,terms,platform,20191001105117,https://policy.pinterest.com/en/terms-of-service,2019-10-01,2019Q4,3043,True,0,1d3935896358e903409fb16e76d11104,0.0,False
+Pinterest,terms,platform,20200102072214,https://policy.pinterest.com/en/terms-of-service,2020-01-02,2020Q1,3043,True,0,1d3935896358e903409fb16e76d11104,0.0,False
+Pinterest,terms,platform,20200404102737,https://policy.pinterest.com/en/terms-of-service,2020-04-04,2020Q2,3043,True,0,1d3935896358e903409fb16e76d11104,0.0,False
+Pinterest,terms,platform,20200703111418,https://policy.pinterest.com/en/terms-of-service,2020-07-03,2020Q3,3028,True,0,f4dcc6aa692245c014d3528386aa889b,0.0,True
+Pinterest,terms,platform,20201001145126,https://policy.pinterest.com/en/terms-of-service,2020-10-01,2020Q4,3028,True,0,f4dcc6aa692245c014d3528386aa889b,0.0,False
+Pinterest,terms,platform,20210101161143,https://policy.pinterest.com/en/terms-of-service,2021-01-01,2021Q1,3028,True,0,f4dcc6aa692245c014d3528386aa889b,0.0,False
+Pinterest,terms,platform,20210403232855,https://policy.pinterest.com/en/terms-of-service,2021-04-03,2021Q2,3028,True,0,f4dcc6aa692245c014d3528386aa889b,0.0,False
+Pinterest,terms,platform,20210701113021,https://policy.pinterest.com/en/terms-of-service,2021-07-01,2021Q3,3013,True,0,cd692e81dbcf7d3db703468539e7b5f7,0.0,True
+Pinterest,terms,platform,20211001091808,https://policy.pinterest.com/en/terms-of-service,2021-10-01,2021Q4,3013,True,0,cd692e81dbcf7d3db703468539e7b5f7,0.0,False
+Pinterest,terms,platform,20220101071315,https://policy.pinterest.com/en/terms-of-service,2022-01-01,2022Q1,3013,True,0,cd692e81dbcf7d3db703468539e7b5f7,0.0,False
+Pinterest,terms,platform,20220401004523,https://policy.pinterest.com/en/terms-of-service,2022-04-01,2022Q2,3013,True,0,cd692e81dbcf7d3db703468539e7b5f7,0.0,False
+Pinterest,terms,platform,20220701144440,https://policy.pinterest.com/en/terms-of-service,2022-07-01,2022Q3,3013,True,0,cd692e81dbcf7d3db703468539e7b5f7,0.0,False
+Pinterest,terms,platform,20221001043324,https://policy.pinterest.com/en/terms-of-service,2022-10-01,2022Q4,3013,True,0,cd692e81dbcf7d3db703468539e7b5f7,0.0,False
+Pinterest,terms,platform,20230101135935,https://policy.pinterest.com/en/terms-of-service,2023-01-01,2023Q1,3013,True,0,cd692e81dbcf7d3db703468539e7b5f7,0.0,False
+Pinterest,terms,platform,20230401124118,https://policy.pinterest.com/en/terms-of-service,2023-04-01,2023Q2,3055,True,0,44d9ab92eeaf4c03ef9c41b0ff33c91c,0.0,True
+Pinterest,terms,platform,20230701081637,https://policy.pinterest.com/en/terms-of-service,2023-07-01,2023Q3,3055,True,0,44d9ab92eeaf4c03ef9c41b0ff33c91c,0.0,False
+Pinterest,terms,platform,20231001014355,https://policy.pinterest.com/en/terms-of-service,2023-10-01,2023Q4,4620,True,0,dbb123491760e5019b567a426349fd38,0.0,True
+Pinterest,terms,platform,20240101001831,https://policy.pinterest.com/en/terms-of-service,2024-01-01,2024Q1,4620,True,0,dbb123491760e5019b567a426349fd38,0.0,False
+Pinterest,terms,platform,20240401010243,https://policy.pinterest.com/en/terms-of-service,2024-04-01,2024Q2,4698,True,0,9bfefb0320572ae4cbf6c0091e0f94ca,0.0,True
+Pinterest,terms,platform,20240701030954,https://policy.pinterest.com/en/terms-of-service,2024-07-01,2024Q3,4722,True,0,efbc2be263d16ce5c8e455ef0e70c15c,0.0,True
+Pinterest,terms,platform,20241001025227,https://policy.pinterest.com/en/terms-of-service,2024-10-01,2024Q4,4784,True,0,cc59138b9845075040578acc8fa12799,0.0,True
+Pinterest,terms,platform,20250101101051,https://policy.pinterest.com/en/terms-of-service,2025-01-01,2025Q1,4813,True,0,95375da794f02393a2e5780fbd4794d8,0.0,True
+Pinterest,terms,platform,20250401031355,https://policy.pinterest.com/en/terms-of-service,2025-04-01,2025Q2,4835,True,0,344a60383903e58653b6c208ae888e5a,0.0,True
+Pinterest,terms,platform,20250701225618,https://policy.pinterest.com/en/terms-of-service,2025-07-01,2025Q3,4913,True,0,7e89e3c035bf6e1a6c7526e2ba1ba046,0.0,True
+Pinterest,terms,platform,20251001073212,https://policy.pinterest.com/en/terms-of-service,2025-10-01,2025Q4,4913,True,0,7e89e3c035bf6e1a6c7526e2ba1ba046,0.0,False
+Pinterest,terms,platform,20260101072603,https://policy.pinterest.com/en/terms-of-service,2026-01-01,2026Q1,4861,True,0,03283ac13e2587c1b101dd8450c9b0ce,0.0,True
+Pinterest,terms,platform,20260402205247,https://policy.pinterest.com/en/terms-of-service,2026-04-02,2026Q2,4861,True,0,03283ac13e2587c1b101dd8450c9b0ce,0.0,False
+Pinterest,terms,platform,20260703173613,https://policy.pinterest.com/en/terms-of-service,2026-07-03,2026Q3,4860,True,0,40db37f520c5ae26d0bba017b8415e98,0.0,True
+Pinterest,terms,platform,20261006143533,https://policy.pinterest.com/en/terms-of-service,2026-10-06,2026Q4,4930,True,0,b4c34154cbc7976f7e024bb9ccf13385,0.0,True
+Reddit,privacy,platform,20190101174116,https://www.redditinc.com/policies/privacy-policy,2019-01-01,2019Q1,3506,True,0,e630873c4fa53035f227497a9e64bb35,0.0,False
+Reddit,privacy,platform,20190401064444,https://www.redditinc.com/policies/privacy-policy,2019-04-01,2019Q2,3510,True,0,03fca98bd76a041b52b5002d03ac053e,0.0,True
+Reddit,privacy,platform,20190701110455,https://www.redditinc.com/policies/privacy-policy,2019-07-01,2019Q3,3510,True,0,03fca98bd76a041b52b5002d03ac053e,0.0,False
+Reddit,privacy,platform,20191001000433,https://www.redditinc.com/policies/privacy-policy,2019-10-01,2019Q4,3519,True,0,c86f00fe67d993f172f26c3df4fb23d8,0.0,True
+Reddit,privacy,platform,20200101001222,https://www.redditinc.com/policies/privacy-policy,2020-01-01,2020Q1,3519,True,0,c86f00fe67d993f172f26c3df4fb23d8,0.0,False
+Reddit,privacy,platform,20200401015734,https://www.redditinc.com/policies/privacy-policy,2020-04-01,2020Q2,3756,True,0,45081620915a6cecf999a64a0162a5c8,0.0,True
+Reddit,privacy,platform,20200701005527,https://www.redditinc.com/policies/privacy-policy,2020-07-01,2020Q3,3754,True,0,2d288f9537df9e71705ef33633f8439e,0.0,True
+Reddit,privacy,platform,20201001035037,https://www.redditinc.com/policies/privacy-policy,2020-10-01,2020Q4,4392,True,0,f0c005e524f6b149d375f55a7e60b593,0.0,True
+Reddit,privacy,platform,20210101050022,https://www.redditinc.com/policies/privacy-policy,2021-01-01,2021Q1,4356,True,0,38ccd3361772eac9e166fa74078710ab,0.0,True
+Reddit,privacy,platform,20210401000049,https://www.redditinc.com/policies/privacy-policy,2021-04-01,2021Q2,4338,True,0,a9c7881dc1570815c4b9a88d597f8fac,0.0,True
+Reddit,privacy,platform,20210701010435,https://www.redditinc.com/policies/privacy-policy,2021-07-01,2021Q3,4344,True,0,93dbdc1231661b2c6beac8b34dbcd41d,0.0,True
+Reddit,privacy,platform,20211001004137,https://www.redditinc.com/policies/privacy-policy,2021-10-01,2021Q4,4365,True,0,f6526cfe71a934daef007c040c5020c3,0.0,True
+Reddit,privacy,platform,20220101040840,https://www.redditinc.com/policies/privacy-policy,2022-01-01,2022Q1,4378,True,0,abf3f9f8c6497a7b27ec537104bc2937,0.0,True
+Reddit,privacy,platform,20220401001159,https://www.redditinc.com/policies/privacy-policy,2022-04-01,2022Q2,4384,True,0,0575e3aaa001b0c693a314b016c18666,0.0,True
+Reddit,privacy,platform,20220701002539,https://www.reddit.com/policies/privacy-policy,2022-07-01,2022Q3,4317,True,0,dc47a372ec354e0dc01767d7204d3189,0.0,True
+Reddit,privacy,platform,20221001000216,https://www.reddit.com/policies/privacy-policy,2022-10-01,2022Q4,4317,True,0,bc5a39cf23cd44e68cf49f9d88d9580e,0.0,True
+Reddit,privacy,platform,20230101004904,https://www.reddit.com/policies/privacy-policy,2023-01-01,2023Q1,4531,True,0,d0bbae3935c1428e3a7ad73fb629d739,0.0,True
+Reddit,privacy,platform,20230401002126,https://www.reddit.com/policies/privacy-policy,2023-04-01,2023Q2,4531,True,0,d0bbae3935c1428e3a7ad73fb629d739,0.0,False
+Reddit,privacy,platform,20230701001347,https://www.reddit.com/policies/privacy-policy,2023-07-01,2023Q3,4531,True,0,d0bbae3935c1428e3a7ad73fb629d739,0.0,False
+Reddit,privacy,platform,20231001023929,https://www.reddit.com/policies/privacy-policy,2023-10-01,2023Q4,4605,True,0,a8614d914c7f902208431ba5505172fa,0.0,True
+Reddit,privacy,platform,20240101173856,https://www.reddit.com/policies/privacy-policy,2024-01-01,2024Q1,4608,True,0,eb3e2187ec58c8e97d8283a122bf05de,0.0,True
+Reddit,privacy,platform,20240401001625,https://www.reddit.com/policies/privacy-policy,2024-04-01,2024Q2,5089,True,0,4484ec5e9b0cf23ffb2d3ec9e1f163b2,0.0,True
+Reddit,privacy,platform,20240701164623,https://www.reddit.com/policies/privacy-policy,2024-07-01,2024Q3,5089,True,0,4484ec5e9b0cf23ffb2d3ec9e1f163b2,0.0,False
+Reddit,privacy,platform,20241001003659,https://www.reddit.com/policies/privacy-policy,2024-10-01,2024Q4,5611,True,0,068fb7920bb086f590474277e580d0c5,0.0,True
+Reddit,privacy,platform,20250101091400,https://www.reddit.com/policies/privacy-policy,2025-01-01,2025Q1,5676,True,0,bd8a7e2101293f81d135c5f24d8cec4b,0.0,True
+Reddit,privacy,platform,20250406123741,https://www.reddit.com/policies/privacy-policy,2025-04-06,2025Q2,5603,True,0,2d04b9d7eacbb111c0481c2f4ce932a9,0.0,True
+Reddit,privacy,platform,20250701001900,https://www.reddit.com/policies/privacy-policy,2025-07-01,2025Q3,5985,True,0,d7c5122d0edaf565ee24122d0d4ac6d1,0.0,True
+Reddit,privacy,platform,20251001012535,https://www.reddit.com/policies/privacy-policy,2025-10-01,2025Q4,5994,True,0,03e53894871833e6254c6c4d780379fc,0.0,True
+Reddit,privacy,platform,20260101004555,https://www.reddit.com/policies/privacy-policy,2026-01-01,2026Q1,5994,True,0,03e53894871833e6254c6c4d780379fc,0.0,False
+Reddit,privacy,platform,20260401004447,https://www.reddit.com/policies/privacy-policy,2026-04-01,2026Q2,6055,True,0,bd7ec0dec863008e2dc0ac4c0c8badc2,0.0,True
+Reddit,privacy,platform,20260701003008,https://www.reddit.com/policies/privacy-policy,2026-07-01,2026Q3,8208,True,0,02fec111323842a168190baa3abe617a,0.0,True
+Reddit,privacy,platform,20261001044630,https://www.reddit.com/policies/privacy-policy,2026-10-01,2026Q4,8175,True,0,c4e4ba5d4e2c3b68109d195d45a2fd82,0.0,True
+Reddit,terms,platform,20190102002259,https://www.redditinc.com/policies/user-agreement,2019-01-02,2019Q1,3425,True,0,d0598957e73f57b4b41194f149238933,0.0,False
+Reddit,terms,platform,20190401064442,https://www.redditinc.com/policies/user-agreement,2019-04-01,2019Q2,3429,True,0,16c9d6d8a6758417903aee01559bcb85,0.0,True
+Reddit,terms,platform,20190701110455,https://www.redditinc.com/policies/user-agreement,2019-07-01,2019Q3,3476,True,0,54e7c81bcb8a723ea2a7ed5324c4efe3,0.0,True
+Reddit,terms,platform,20191001000432,https://www.redditinc.com/policies/user-agreement,2019-10-01,2019Q4,3483,True,0,17974e2fd2eb6d664d817cf08186076a,0.0,True
+Reddit,terms,platform,20200101000142,https://www.redditinc.com/policies/user-agreement,2020-01-01,2020Q1,3483,True,0,17974e2fd2eb6d664d817cf08186076a,0.0,False
+Reddit,terms,platform,20200401031657,https://www.redditinc.com/policies/user-agreement,2020-04-01,2020Q2,3486,True,0,3cae2408778806714d5ddac4311fc047,0.0,True
+Reddit,terms,platform,20200701013335,https://www.redditinc.com/policies/user-agreement,2020-07-01,2020Q3,3491,True,0,6f99f2202b136c8f9eaa8da153f40f0e,0.0,True
+Reddit,terms,platform,20201001021010,https://www.redditinc.com/policies/user-agreement,2020-10-01,2020Q4,3539,True,0,270a8f62a4588dcd884f743567c58c97,0.0,True
+Reddit,terms,platform,20210101001516,https://www.redditinc.com/policies/user-agreement,2021-01-01,2021Q1,3502,True,0,5c5bb390c98918176bb7becb2361d61a,0.0,True
+Reddit,terms,platform,20210401024211,https://www.redditinc.com/policies/user-agreement,2021-04-01,2021Q2,3484,True,0,000e6515bc7f181ac70ad1612abdab16,0.0,True
+Reddit,terms,platform,20210701015835,https://www.redditinc.com/policies/user-agreement,2021-07-01,2021Q3,3490,True,0,dae9fad827d5c11e0449f03901a8676a,0.0,True
+Reddit,terms,platform,20211001043409,https://www.redditinc.com/policies/user-agreement,2021-10-01,2021Q4,7387,True,0,7658b0c6fc702f0bba7fdf25bfe9caa6,0.0,True
+Reddit,terms,platform,20220101030031,https://www.redditinc.com/policies/user-agreement,2022-01-01,2022Q1,7400,True,0,5add2bf97ad408c79986be72bf020d88,0.0,True
+Reddit,terms,platform,20220401001056,https://www.redditinc.com/policies/user-agreement,2022-04-01,2022Q2,7406,True,0,297cdaa151c00a422448b78a472f5af5,0.0,True
+Reddit,terms,platform,20220701050511,https://www.redditinc.com/policies/user-agreement,2022-07-01,2022Q3,7406,True,0,297cdaa151c00a422448b78a472f5af5,0.0,False
+Reddit,terms,platform,20221001062258,https://www.redditinc.com/policies/user-agreement,2022-10-01,2022Q4,7414,True,0,462cc89cb9c207f315ee2d64582a6266,0.0,True
+Reddit,terms,platform,20230101003415,https://www.redditinc.com/policies/user-agreement,2023-01-01,2023Q1,7418,True,0,74d45fbd4bbff741866e6c7378428100,0.0,True
+Reddit,terms,platform,20230401090510,https://www.redditinc.com/policies/user-agreement,2023-04-01,2023Q2,7404,True,0,cd4d4666590db7855e55fefcdf333f08,0.0,True
+Reddit,terms,platform,20230701024400,https://www.redditinc.com/policies/user-agreement,2023-07-01,2023Q3,7318,True,0,a56be84a4f4260a30ef2d7e313bf2b1a,0.0,True
+Reddit,terms,platform,20231001023925,https://www.redditinc.com/policies/user-agreement,2023-10-01,2023Q4,7414,True,0,b4167dbdfd7afd4c8b5a932adfa39a93,0.0,True
+Reddit,terms,platform,20240101003756,https://www.redditinc.com/policies/user-agreement,2024-01-01,2024Q1,7414,True,0,432710ff2837dd2b8313eb0209e74a4d,0.0,True
+Reddit,terms,platform,20240401020438,https://www.redditinc.com/policies/user-agreement,2024-04-01,2024Q2,7636,True,0,6a5c828b604878bfcdbe1a8b652d047d,0.0,True
+Reddit,terms,platform,20240701033504,https://www.redditinc.com/policies/user-agreement,2024-07-01,2024Q3,7628,True,0,6169d4ba17327d4261dce2b1d4f7f49a,0.0,True
+Reddit,terms,platform,20241001021543,https://redditinc.com/policies/user-agreement,2024-10-01,2024Q4,8606,True,2,7295091be1af2c969b589af2fb36c632,2.3239600278875203,True
+Reddit,terms,platform,20250101090701,https://redditinc.com/policies/user-agreement,2025-01-01,2025Q1,8762,True,2,c33fd03f33364d45fd6e3ff101e2a5d0,2.282583884957772,True
+Reddit,terms,platform,20250401005954,https://redditinc.com/policies/user-agreement,2025-04-01,2025Q2,9247,True,2,01c4fc3082b8a97d02b4d45b0bbea266,2.162863631448037,True
+Reddit,terms,platform,20250701010303,https://redditinc.com/policies/user-agreement,2025-07-01,2025Q3,9681,True,2,2a21560b3bc0f51c4d61f0ba51ff7440,2.0659022828220226,True
+Reddit,terms,platform,20251001001822,https://redditinc.com/policies/user-agreement,2025-10-01,2025Q4,12473,True,2,547e7f529846fec2edcc981e68f99c8c,1.6034634811192177,True
+Reddit,terms,platform,20260101010731,https://redditinc.com/policies/user-agreement,2026-01-01,2026Q1,12563,True,2,4fcedfd6ed90d56b4df86d903b50112c,1.5919764387487065,True
+Reddit,terms,platform,20260401052523,https://redditinc.com/policies/user-agreement,2026-04-01,2026Q2,12676,True,2,60b1cd23b96b6ca93cd28ca1777cb222,1.577784790154623,True
+Reddit,terms,platform,20260701003432,https://redditinc.com/policies/user-agreement,2026-07-01,2026Q3,13422,True,2,19b7d4283145eadb3660a9ed75fd61b6,1.4900908955446284,True
+Reddit,terms,platform,20261001065609,https://redditinc.com/policies/user-agreement,2026-10-01,2026Q4,13088,True,2,da5c912eef908cfd9bc6b6065834267e,1.528117359413203,True
+Slack,AI principles,platform,20200930165801,https://slack.com/trust/data-management/privacy-principles,2020-09-30,2020Q3,464,True,0,c4a982501127e622eea31cdcd860aff4,0.0,False
+Slack,AI principles,platform,20201001135316,https://slack.com/trust/data-management/privacy-principles,2020-10-01,2020Q4,464,True,0,c4a982501127e622eea31cdcd860aff4,0.0,False
+Slack,AI principles,platform,20210120103020,https://slack.com/trust/data-management/privacy-principles,2021-01-20,2021Q1,464,True,0,c4a982501127e622eea31cdcd860aff4,0.0,False
+Slack,AI principles,platform,20210416121036,https://slack.com/trust/data-management/privacy-principles,2021-04-16,2021Q2,464,True,0,c4a982501127e622eea31cdcd860aff4,0.0,False
+Slack,AI principles,platform,20210725105234,https://slack.com/trust/data-management/privacy-principles,2021-07-25,2021Q3,464,True,0,c4a982501127e622eea31cdcd860aff4,0.0,False
+Slack,AI principles,platform,20211027083145,https://slack.com/trust/data-management/privacy-principles,2021-10-27,2021Q4,464,True,0,c4a982501127e622eea31cdcd860aff4,0.0,False
+Slack,AI principles,platform,20220119154010,https://slack.com/trust/data-management/privacy-principles,2022-01-19,2022Q1,464,True,0,c4a982501127e622eea31cdcd860aff4,0.0,False
+Slack,AI principles,platform,20220421133428,https://slack.com/trust/data-management/privacy-principles,2022-04-21,2022Q2,464,True,0,c4a982501127e622eea31cdcd860aff4,0.0,False
+Slack,AI principles,platform,20220702015028,https://slack.com/trust/data-management/privacy-principles,2022-07-02,2022Q3,464,True,0,c4a982501127e622eea31cdcd860aff4,0.0,False
+Slack,AI principles,platform,20221002042730,https://slack.com/trust/data-management/privacy-principles,2022-10-02,2022Q4,464,True,0,c4a982501127e622eea31cdcd860aff4,0.0,False
+Slack,AI principles,platform,20230130223404,https://slack.com/trust/data-management/privacy-principles,2023-01-30,2023Q1,464,True,0,c4a982501127e622eea31cdcd860aff4,0.0,False
+Slack,AI principles,platform,20230409125939,https://slack.com/trust/data-management/privacy-principles,2023-04-09,2023Q2,464,True,0,c4a982501127e622eea31cdcd860aff4,0.0,False
+Slack,AI principles,platform,20230927164505,https://slack.com/trust/data-management/privacy-principles,2023-09-27,2023Q3,944,True,5,5aa234b552fef8b388c63d9f61f3bc05,52.96610169491525,True
+Slack,AI principles,platform,20231003181759,https://slack.com/trust/data-management/privacy-principles,2023-10-03,2023Q4,944,True,5,5aa234b552fef8b388c63d9f61f3bc05,52.96610169491525,False
+Slack,AI principles,platform,20240229212230,https://slack.com/trust/data-management/privacy-principles,2024-02-29,2024Q1,947,True,5,d752b6cca1dacc46a91717291b24eb41,52.79831045406547,True
+Slack,AI principles,platform,20240426191322,https://slack.com/trust/data-management/privacy-principles,2024-04-26,2024Q2,947,True,5,d752b6cca1dacc46a91717291b24eb41,52.79831045406547,False
+Slack,AI principles,platform,20240820110129,https://slack.com/trust/data-management/privacy-principles,2024-08-20,2024Q3,1231,True,11,122190d0e0692fa4b1a40306d7fe7333,89.35824532900082,True
+Slack,AI principles,platform,20241216000941,https://slack.com/trust/data-management/privacy-principles,2024-12-16,2024Q4,1232,True,11,b6a75da9272b79a9c97782e9beb5013d,89.28571428571428,True
+Slack,AI principles,platform,20250104012224,https://slack.com/trust/data-management/privacy-principles,2025-01-04,2025Q1,1232,True,11,b6a75da9272b79a9c97782e9beb5013d,89.28571428571428,False
+Slack,AI principles,platform,20250403055515,https://slack.com/trust/data-management/privacy-principles,2025-04-03,2025Q2,1232,True,11,b6a75da9272b79a9c97782e9beb5013d,89.28571428571428,False
+Slack,AI principles,platform,20250704125152,https://slack.com/trust/data-management/privacy-principles,2025-07-04,2025Q3,1126,True,11,138d0356d72c3b31824851d71b582396,97.69094138543518,True
+Slack,AI principles,platform,20251014232834,https://slack.com/trust/data-management/privacy-principles,2025-10-14,2025Q4,1125,True,11,395e5979bbaa443dd3f9f9edf82bb020,97.77777777777777,True
+Slack,AI principles,platform,20260118193747,https://slack.com/trust/data-management/privacy-principles,2026-01-18,2026Q1,1125,True,11,395e5979bbaa443dd3f9f9edf82bb020,97.77777777777777,False
+Slack,AI principles,platform,20260420025159,https://slack.com/trust/data-management/privacy-principles,2026-04-20,2026Q2,1127,True,11,12008a48d1c9096df50b69b350f067ec,97.60425909494234,True
+Slack,AI principles,platform,20260716173218,https://slack.com/trust/data-management/privacy-principles,2026-07-16,2026Q3,1127,True,11,12008a48d1c9096df50b69b350f067ec,97.60425909494234,False
+Slack,AI principles,platform,20261002192122,https://slack.com/trust/data-management/privacy-principles,2026-10-02,2026Q4,1127,True,11,12008a48d1c9096df50b69b350f067ec,97.60425909494234,False
+Slack,privacy,platform,20200916221556,https://slack.com/trust/privacy/privacy-policy,2020-09-16,2020Q3,4114,True,0,3b626ba43ac206814a27dec4558b11b5,0.0,False
+Slack,privacy,platform,20201001012415,https://slack.com/trust/privacy/privacy-policy,2020-10-01,2020Q4,4114,True,0,3b626ba43ac206814a27dec4558b11b5,0.0,False
+Slack,privacy,platform,20210115141344,https://slack.com/trust/privacy/privacy-policy,2021-01-15,2021Q1,4083,True,0,bcfb429105498887e9f0ca4f32fb5744,0.0,True
+Slack,privacy,platform,20210403153535,https://slack.com/trust/privacy/privacy-policy,2021-04-03,2021Q2,4083,True,0,bcfb429105498887e9f0ca4f32fb5744,0.0,False
+Slack,privacy,platform,20210701061116,https://slack.com/trust/privacy/privacy-policy,2021-07-01,2021Q3,4184,True,0,7150e715d6853f672ce83554f91e063f,0.0,True
+Slack,privacy,platform,20211002024143,https://slack.com/trust/privacy/privacy-policy,2021-10-02,2021Q4,4188,True,0,cce8d147f4cc47bae8f76b270bf80217,0.0,True
+Slack,privacy,platform,20220103150559,https://slack.com/trust/privacy/privacy-policy,2022-01-03,2022Q1,4188,True,0,cce8d147f4cc47bae8f76b270bf80217,0.0,False
+Slack,privacy,platform,20220401013339,https://slack.com/trust/privacy/privacy-policy,2022-04-01,2022Q2,4193,True,0,f913e037b6705bfdacda323b6dafa150,0.0,True
+Slack,privacy,platform,20220701015832,https://slack.com/trust/privacy/privacy-policy,2022-07-01,2022Q3,4193,True,0,f913e037b6705bfdacda323b6dafa150,0.0,False
+Slack,privacy,platform,20221001024022,https://slack.com/trust/privacy/privacy-policy,2022-10-01,2022Q4,5649,True,0,6f4aaacf7d9a700c6b62410e38605219,0.0,True
+Slack,privacy,platform,20230101015720,https://slack.com/trust/privacy/privacy-policy,2023-01-01,2023Q1,5664,True,0,fe0fa3434f72de99a76316ae73562237,0.0,True
+Slack,privacy,platform,20230401044300,https://slack.com/trust/privacy/privacy-policy,2023-04-01,2023Q2,5832,True,0,70479c988098cfeb7cc7509a3a38fec4,0.0,True
+Slack,privacy,platform,20230701025221,https://slack.com/trust/privacy/privacy-policy,2023-07-01,2023Q3,5832,True,0,70479c988098cfeb7cc7509a3a38fec4,0.0,False
+Slack,privacy,platform,20231001011909,https://slack.com/trust/privacy/privacy-policy,2023-10-01,2023Q4,5927,True,0,346d290867180fa69dbb096e7daac634,0.0,True
+Slack,privacy,platform,20240101011702,https://slack.com/trust/privacy/privacy-policy,2024-01-01,2024Q1,5927,True,0,346d290867180fa69dbb096e7daac634,0.0,False
+Slack,privacy,platform,20240401012610,https://slack.com/trust/privacy/privacy-policy,2024-04-01,2024Q2,5927,True,0,346d290867180fa69dbb096e7daac634,0.0,False
+Slack,privacy,platform,20240701195513,https://slack.com/trust/privacy/privacy-policy,2024-07-01,2024Q3,5927,True,0,346d290867180fa69dbb096e7daac634,0.0,False
+Slack,privacy,platform,20241001023626,https://slack.com/trust/privacy/privacy-policy,2024-10-01,2024Q4,5927,True,0,346d290867180fa69dbb096e7daac634,0.0,False
+Slack,privacy,platform,20250103143721,https://slack.com/trust/privacy/privacy-policy,2025-01-03,2025Q1,5932,True,0,00876742eeb82528d49385bad22d1d00,0.0,True
+Slack,privacy,platform,20250401022518,https://slack.com/trust/privacy/privacy-policy,2025-04-01,2025Q2,5932,True,0,00876742eeb82528d49385bad22d1d00,0.0,False
+Slack,privacy,platform,20250701033248,https://slack.com/trust/privacy/privacy-policy,2025-07-01,2025Q3,5932,True,0,00876742eeb82528d49385bad22d1d00,0.0,False
+Slack,privacy,platform,20251001041417,https://slack.com/trust/privacy/privacy-policy,2025-10-01,2025Q4,5921,True,0,278508310b3197a7dc3603e19be9a364,0.0,True
+Slack,privacy,platform,20260101011045,https://slack.com/trust/privacy/privacy-policy,2026-01-01,2026Q1,5921,True,0,278508310b3197a7dc3603e19be9a364,0.0,False
+Slack,privacy,platform,20260401075411,https://slack.com/trust/privacy/privacy-policy,2026-04-01,2026Q2,5921,True,0,278508310b3197a7dc3603e19be9a364,0.0,False
+Slack,privacy,platform,20260701084943,https://slack.com/trust/privacy/privacy-policy,2026-07-01,2026Q3,5921,True,0,278508310b3197a7dc3603e19be9a364,0.0,False
+Slack,privacy,platform,20261001070753,https://slack.com/trust/privacy/privacy-policy,2026-10-01,2026Q4,5921,True,0,278508310b3197a7dc3603e19be9a364,0.0,False
+Slack,terms,platform,20190112021759,https://slack.com/terms-of-service,2019-01-12,2019Q1,5861,True,0,f0a17d468ba76a695d1bcdc3073fd059,0.0,False
+Slack,terms,platform,20190409132710,https://slack.com/terms-of-service,2019-04-09,2019Q2,5863,True,0,1e1363ab027d9a33fe24eecec1a80486,0.0,True
+Slack,terms,platform,20190713034216,https://slack.com/terms-of-service,2019-07-13,2019Q3,5863,True,0,1e1363ab027d9a33fe24eecec1a80486,0.0,False
+Slack,terms,platform,20191013202351,https://slack.com/terms-of-service,2019-10-13,2019Q4,5863,True,0,1e1363ab027d9a33fe24eecec1a80486,0.0,False
+Slack,terms,platform,20200114070840,https://slack.com/terms-of-service,2020-01-14,2020Q1,5863,True,0,1e1363ab027d9a33fe24eecec1a80486,0.0,False
+Slack,terms,platform,20200401145909,https://slack.com/terms-of-service,2020-04-01,2020Q2,5863,True,0,1e1363ab027d9a33fe24eecec1a80486,0.0,False
+Slack,terms,platform,20200711122306,https://slack.com/terms-of-service,2020-07-11,2020Q3,5873,True,0,3d2109fb43f8f3562758168ccc40106d,0.0,True
+Slack,terms,platform,20201001034434,https://slack.com/terms-of-service,2020-10-01,2020Q4,5873,True,0,3d2109fb43f8f3562758168ccc40106d,0.0,False
+Slack,terms,platform,20210111155619,https://slack.com/terms-of-service,2021-01-11,2021Q1,5873,True,0,3d2109fb43f8f3562758168ccc40106d,0.0,False
+Slack,terms,platform,20210403055822,https://slack.com/terms-of-service,2021-04-03,2021Q2,5873,True,0,3d2109fb43f8f3562758168ccc40106d,0.0,False
+Slack,terms,platform,20210701083356,https://slack.com/terms-of-service,2021-07-01,2021Q3,5873,True,0,3d2109fb43f8f3562758168ccc40106d,0.0,False
+Slack,terms,platform,20211001073957,https://slack.com/terms-of-service,2021-10-01,2021Q4,5885,True,0,e93cf066efa4a50f3affac64385e7ccb,0.0,True
+Slack,terms,platform,20220108182553,https://slack.com/terms-of-service,2022-01-08,2022Q1,5885,True,0,e93cf066efa4a50f3affac64385e7ccb,0.0,False
+Slack,terms,platform,20220401052154,https://slack.com/terms-of-service,2022-04-01,2022Q2,5885,True,0,e93cf066efa4a50f3affac64385e7ccb,0.0,False
+Slack,terms,platform,20220701015203,https://slack.com/terms-of-service,2022-07-01,2022Q3,5885,True,0,e93cf066efa4a50f3affac64385e7ccb,0.0,False
+Slack,terms,platform,20221001010632,https://slack.com/terms-of-service,2022-10-01,2022Q4,5910,True,0,377f459aed32c8366d12c8f7ddb83ea9,0.0,True
+Slack,terms,platform,20230101015704,https://slack.com/terms-of-service,2023-01-01,2023Q1,5910,True,0,377f459aed32c8366d12c8f7ddb83ea9,0.0,False
+Slack,terms,platform,20230406084341,https://slack.com/terms-of-service/user,2023-04-06,2023Q2,2200,True,0,90e138c5ad4ba4e90fd8d0c366158ed8,0.0,True
+Slack,terms,platform,20230719203045,https://slack.com/terms-of-service/user,2023-07-19,2023Q3,2200,True,0,90e138c5ad4ba4e90fd8d0c366158ed8,0.0,False
+Slack,terms,platform,20231004013523,https://slack.com/terms-of-service/user,2023-10-04,2023Q4,2200,True,0,90e138c5ad4ba4e90fd8d0c366158ed8,0.0,False
+Slack,terms,platform,20240105185620,https://slack.com/terms-of-service/user,2024-01-05,2024Q1,2200,True,0,90e138c5ad4ba4e90fd8d0c366158ed8,0.0,False
+Slack,terms,platform,20240401201212,https://slack.com/terms-of-service/user,2024-04-01,2024Q2,2204,True,0,2ccb98939445353be2944f0d47cae5cf,0.0,True
+Slack,terms,platform,20240703034221,https://slack.com/terms-of-service/user,2024-07-03,2024Q3,2204,True,0,2ccb98939445353be2944f0d47cae5cf,0.0,False
+Slack,terms,platform,20241009160014,https://slack.com/terms-of-service/user,2024-10-09,2024Q4,2204,True,0,2ccb98939445353be2944f0d47cae5cf,0.0,False
+Slack,terms,platform,20250109213057,https://slack.com/terms-of-service/user,2025-01-09,2025Q1,2205,True,0,3aec3972f32987af3b2071be890ceb4e,0.0,True
+Slack,terms,platform,20250404022533,https://slack.com/terms-of-service/user,2025-04-04,2025Q2,2205,True,0,3aec3972f32987af3b2071be890ceb4e,0.0,False
+Slack,terms,platform,20250701104315,https://slack.com/terms-of-service/user,2025-07-01,2025Q3,2205,True,0,3aec3972f32987af3b2071be890ceb4e,0.0,False
+Slack,terms,platform,20251110232129,https://slack.com/terms-of-service/user,2025-11-10,2025Q4,2205,True,0,3aec3972f32987af3b2071be890ceb4e,0.0,False
+Slack,terms,platform,20260118074725,https://slack.com/terms-of-service/user,2026-01-18,2026Q1,2205,True,0,3aec3972f32987af3b2071be890ceb4e,0.0,False
+Slack,terms,platform,20260406125507,https://slack.com/terms-of-service/user,2026-04-06,2026Q2,2205,True,0,3aec3972f32987af3b2071be890ceb4e,0.0,False
+Slack,terms,platform,20260708140604,https://slack.com/terms-of-service/user,2026-07-08,2026Q3,2205,True,0,3aec3972f32987af3b2071be890ceb4e,0.0,False
+Slack,terms,platform,20261010163819,https://slack.com/terms-of-service/user,2026-10-10,2026Q4,2205,True,0,3aec3972f32987af3b2071be890ceb4e,0.0,False
+Spotify,privacy,platform,20190115050128,https://www.spotify.com/us/legal/privacy-policy/,2019-01-15,2019Q1,4786,True,0,283777bbc648e0aef36048e5a6fcb25a,0.0,False
+Spotify,privacy,platform,20190401125339,https://www.spotify.com/us/legal/privacy-policy/,2019-04-01,2019Q2,4786,True,0,283777bbc648e0aef36048e5a6fcb25a,0.0,False
+Spotify,privacy,platform,20190701115431,https://www.spotify.com/us/legal/privacy-policy/,2019-07-01,2019Q3,4786,True,0,283777bbc648e0aef36048e5a6fcb25a,0.0,False
+Spotify,privacy,platform,20191001020423,https://www.spotify.com/us/legal/privacy-policy/,2019-10-01,2019Q4,4786,True,0,283777bbc648e0aef36048e5a6fcb25a,0.0,False
+Spotify,privacy,platform,20200101050827,https://www.spotify.com/us/legal/privacy-policy/,2020-01-01,2020Q1,4639,True,0,8c7dea36d2ce16577a0bafb81aec5f22,0.0,True
+Spotify,privacy,platform,20200402005029,https://www.spotify.com/us/legal/privacy-policy/,2020-04-02,2020Q2,4636,True,0,6922fd9ceed8d6b0e10e97607acf3955,0.0,True
+Spotify,privacy,platform,20200701024835,https://www.spotify.com/us/legal/privacy-policy/,2020-07-01,2020Q3,4636,True,0,6922fd9ceed8d6b0e10e97607acf3955,0.0,False
+Spotify,privacy,platform,20201001020422,https://www.spotify.com/us/legal/privacy-policy/,2020-10-01,2020Q4,4636,True,0,6922fd9ceed8d6b0e10e97607acf3955,0.0,False
+Spotify,privacy,platform,20210101001437,https://www.spotify.com/us/legal/privacy-policy/,2021-01-01,2021Q1,4636,True,0,6922fd9ceed8d6b0e10e97607acf3955,0.0,False
+Spotify,privacy,platform,20210401001503,https://www.spotify.com/us/legal/privacy-policy/,2021-04-01,2021Q2,4635,True,0,5a994b1a8ee06f4b8e8902ed4f53cdfd,0.0,True
+Spotify,privacy,platform,20210701031207,https://www.spotify.com/us/legal/privacy-policy/,2021-07-01,2021Q3,4635,True,0,5a994b1a8ee06f4b8e8902ed4f53cdfd,0.0,False
+Spotify,privacy,platform,20211001052739,https://www.spotify.com/us/legal/privacy-policy/,2021-10-01,2021Q4,4118,True,0,2162edfe34a443710ddfbbc17acc98de,0.0,True
+Spotify,privacy,platform,20220101052813,https://www.spotify.com/us/legal/privacy-policy/,2022-01-01,2022Q1,4186,True,0,698a4f9e8bf6be123012613cfa8466f7,0.0,True
+Spotify,privacy,platform,20220401025616,https://www.spotify.com/us/legal/privacy-policy/,2022-04-01,2022Q2,4160,True,0,739897f908f68eea7f0b1ee4ba53a3f9,0.0,True
+Spotify,privacy,platform,20220701060029,https://www.spotify.com/us/legal/privacy-policy/,2022-07-01,2022Q3,5759,True,0,9da66670f64845b949a101207dfe1cda,0.0,True
+Spotify,privacy,platform,20221001014557,https://www.spotify.com/us/legal/privacy-policy/,2022-10-01,2022Q4,5736,True,0,e26cbfdcd7192ecc6bf6982cffc8b0bb,0.0,True
+Spotify,privacy,platform,20230101005146,https://www.spotify.com/us/legal/privacy-policy/,2023-01-01,2023Q1,7055,True,0,cfcc47d2370e6c743386a6b84bad6111,0.0,True
+Spotify,privacy,platform,20230401140520,https://www.spotify.com/us/legal/privacy-policy/,2023-04-01,2023Q2,6934,True,0,649fabedb1391f42941358f0a4e1e163,0.0,True
+Spotify,privacy,platform,20230701184314,https://www.spotify.com/us/legal/privacy-policy/,2023-07-01,2023Q3,5853,True,0,6d36e74cad0e6cbfd22e1adf313c92a6,0.0,True
+Spotify,privacy,platform,20231001103805,https://www.spotify.com/us/legal/privacy-policy/,2023-10-01,2023Q4,5828,True,0,cdd2a187a828231b18bc3972f7c39d08,0.0,True
+Spotify,privacy,platform,20240101060331,https://www.spotify.com/us/legal/privacy-policy/,2024-01-01,2024Q1,5942,True,0,9a7feb52451389a3e466ee5add612eb9,0.0,True
+Spotify,privacy,platform,20240401003131,https://www.spotify.com/us/legal/privacy-policy/,2024-04-01,2024Q2,5919,True,0,ca79e2e98b4a90eff503363805d02e9f,0.0,True
+Spotify,privacy,platform,20240701001846,https://www.spotify.com/us/legal/privacy-policy/,2024-07-01,2024Q3,6328,True,0,549ea90f0bb21d13e5347cec8d829ea4,0.0,True
+Spotify,privacy,platform,20241001035349,https://www.spotify.com/us/legal/privacy-policy/,2024-10-01,2024Q4,6154,True,0,415c8e59b0ec49039195e5f1e0476573,0.0,True
+Spotify,privacy,platform,20250101013212,https://www.spotify.com/us/legal/privacy-policy/,2025-01-01,2025Q1,6132,True,0,93173cef74c6fd6978315ce1e36abf83,0.0,True
+Spotify,privacy,platform,20250401022004,https://www.spotify.com/us/legal/privacy-policy/,2025-04-01,2025Q2,6132,True,0,93173cef74c6fd6978315ce1e36abf83,0.0,False
+Spotify,privacy,platform,20250702071935,https://www.spotify.com/us/legal/privacy-policy/,2025-07-02,2025Q3,6293,True,1,94443fd30b3fb4769ab30b1ae54cd4f3,1.589067217543302,True
+Spotify,privacy,platform,20251001000343,https://www.spotify.com/us/legal/privacy-policy/,2025-10-01,2025Q4,6478,True,1,9f3e59c6bfda9489ce84d3a213f0fa27,1.5436863229391788,True
+Spotify,privacy,platform,20260102055436,https://www.spotify.com/us/legal/privacy-policy/,2026-01-02,2026Q1,6456,True,1,b2084b72d200b2468b5df1bb8915748b,1.5489467162329615,True
+Spotify,privacy,platform,20260401045712,https://www.spotify.com/us/legal/privacy-policy/,2026-04-01,2026Q2,6456,True,1,b2084b72d200b2468b5df1bb8915748b,1.5489467162329615,False
+Spotify,privacy,platform,20260701034539,https://www.spotify.com/us/legal/privacy-policy/,2026-07-01,2026Q3,6670,True,1,ee0ece4af8b653206d0aa41e37949c28,1.4992503748125936,True
+Spotify,privacy,platform,20261001070438,https://www.spotify.com/us/legal/privacy-policy/,2026-10-01,2026Q4,6670,True,1,86ea3e5ce0beee112be8972856b177d6,1.4992503748125936,True
+Spotify,terms,platform,20190112022306,https://www.spotify.com/us/legal/end-user-agreement/,2019-01-12,2019Q1,7935,True,0,0aad4f6497fb49130f210aabc34cc8af,0.0,False
+Spotify,terms,platform,20190401125338,https://www.spotify.com/us/legal/end-user-agreement/,2019-04-01,2019Q2,7559,True,0,0f2fcbce286aa5c9a8067fefcbbba09b,0.0,True
+Spotify,terms,platform,20190709165238,https://www.spotify.com/us/legal/end-user-agreement/,2019-07-09,2019Q3,7559,True,0,0f2fcbce286aa5c9a8067fefcbbba09b,0.0,False
+Spotify,terms,platform,20191003034002,https://www.spotify.com/us/legal/end-user-agreement/,2019-10-03,2019Q4,7559,True,0,0f2fcbce286aa5c9a8067fefcbbba09b,0.0,False
+Spotify,terms,platform,20200104175342,https://www.spotify.com/us/legal/end-user-agreement/,2020-01-04,2020Q1,7559,True,0,0f2fcbce286aa5c9a8067fefcbbba09b,0.0,False
+Spotify,terms,platform,20200401231238,https://www.spotify.com/us/legal/end-user-agreement/,2020-04-01,2020Q2,7559,True,0,0f2fcbce286aa5c9a8067fefcbbba09b,0.0,False
+Spotify,terms,platform,20200701110652,https://www.spotify.com/us/legal/end-user-agreement/,2020-07-01,2020Q3,7559,True,0,0f2fcbce286aa5c9a8067fefcbbba09b,0.0,False
+Spotify,terms,platform,20201001190448,https://www.spotify.com/us/legal/end-user-agreement/,2020-10-01,2020Q4,7559,True,0,0f2fcbce286aa5c9a8067fefcbbba09b,0.0,False
+Spotify,terms,platform,20210108214544,https://www.spotify.com/us/legal/end-user-agreement/,2021-01-08,2021Q1,7561,True,0,632b2f9c7d3bcca52774d924cdfff679,0.0,True
+Spotify,terms,platform,20210402145833,https://www.spotify.com/us/legal/end-user-agreement/,2021-04-02,2021Q2,7559,True,0,2da3b5473f1bba7047fb12d94840505a,0.0,True
+Spotify,terms,platform,20210703060442,https://www.spotify.com/us/legal/end-user-agreement/,2021-07-03,2021Q3,7559,True,0,2da3b5473f1bba7047fb12d94840505a,0.0,False
+Spotify,terms,platform,20211001171342,https://www.spotify.com/us/legal/end-user-agreement/,2021-10-01,2021Q4,6012,True,0,2f3aeb2ba5e613af9d8eebb93884a846,0.0,True
+Spotify,terms,platform,20220102205155,https://www.spotify.com/us/legal/end-user-agreement/,2022-01-02,2022Q1,5949,True,0,3763bfe5736e9a8486622098e5d4103f,0.0,True
+Spotify,terms,platform,20220401034625,https://www.spotify.com/us/legal/end-user-agreement/,2022-04-01,2022Q2,5949,True,0,3763bfe5736e9a8486622098e5d4103f,0.0,False
+Spotify,terms,platform,20220705173210,https://www.spotify.com/us/legal/end-user-agreement/,2022-07-05,2022Q3,5949,True,0,3763bfe5736e9a8486622098e5d4103f,0.0,False
+Spotify,terms,platform,20221001202327,https://www.spotify.com/us/legal/end-user-agreement/,2022-10-01,2022Q4,5949,True,0,3763bfe5736e9a8486622098e5d4103f,0.0,False
+Spotify,terms,platform,20230102111404,https://www.spotify.com/us/legal/end-user-agreement/,2023-01-02,2023Q1,5949,True,0,3763bfe5736e9a8486622098e5d4103f,0.0,False
+Spotify,terms,platform,20230401130444,https://www.spotify.com/us/legal/end-user-agreement/,2023-04-01,2023Q2,7971,True,0,d44760462f63014d051038b694eb85f1,0.0,True
+Spotify,terms,platform,20230701174348,https://www.spotify.com/us/legal/end-user-agreement/,2023-07-01,2023Q3,7929,True,0,1d47748189528850923ade914e1c0049,0.0,True
+Spotify,terms,platform,20231001011153,https://www.spotify.com/us/legal/end-user-agreement/,2023-10-01,2023Q4,7929,True,0,1d47748189528850923ade914e1c0049,0.0,False
+Spotify,terms,platform,20240101020226,https://www.spotify.com/us/legal/end-user-agreement/,2024-01-01,2024Q1,7927,True,0,b0b38ae2c6314ea4ca65f881a092fa9e,0.0,True
+Spotify,terms,platform,20240401204745,https://www.spotify.com/us/legal/end-user-agreement/,2024-04-01,2024Q2,7926,True,0,fc625f1f46c490d6d7766b9e60340f80,0.0,True
+Spotify,terms,platform,20240701001823,https://www.spotify.com/us/legal/end-user-agreement/,2024-07-01,2024Q3,7926,True,0,fc625f1f46c490d6d7766b9e60340f80,0.0,False
+Spotify,terms,platform,20241002055641,https://www.spotify.com/us/legal/end-user-agreement/,2024-10-02,2024Q4,7926,True,0,fc625f1f46c490d6d7766b9e60340f80,0.0,False
+Spotify,terms,platform,20250101013212,https://www.spotify.com/us/legal/end-user-agreement/,2025-01-01,2025Q1,7926,True,0,fc625f1f46c490d6d7766b9e60340f80,0.0,False
+Spotify,terms,platform,20250401040018,https://www.spotify.com/us/legal/end-user-agreement/,2025-04-01,2025Q2,7926,True,0,fc625f1f46c490d6d7766b9e60340f80,0.0,False
+Spotify,terms,platform,20250702071937,https://www.spotify.com/us/legal/end-user-agreement/,2025-07-02,2025Q3,7926,True,0,fc625f1f46c490d6d7766b9e60340f80,0.0,False
+Spotify,terms,platform,20251001050657,https://www.spotify.com/us/legal/end-user-agreement/,2025-10-01,2025Q4,8674,True,0,ce7c523a4fce97fb8138364219665f35,0.0,True
+Spotify,terms,platform,20260102055519,https://www.spotify.com/us/legal/end-user-agreement/,2026-01-02,2026Q1,8674,True,0,ce7c523a4fce97fb8138364219665f35,0.0,False
+Spotify,terms,platform,20260401045709,https://www.spotify.com/us/legal/end-user-agreement/,2026-04-01,2026Q2,8674,True,0,ce7c523a4fce97fb8138364219665f35,0.0,False
+Spotify,terms,platform,20260701034543,https://www.spotify.com/us/legal/end-user-agreement/,2026-07-01,2026Q3,8674,True,0,ce7c523a4fce97fb8138364219665f35,0.0,False
+Spotify,terms,platform,20261001070438,https://www.spotify.com/us/legal/end-user-agreement/,2026-10-01,2026Q4,8806,True,0,d61bc6f9f8b9458db8b65abaf4507a0d,0.0,True
+StackOverflow,privacy,platform,20190101045354,https://stackoverflow.com/legal/privacy-policy,2019-01-01,2019Q1,5315,True,0,210f305789196433af024b08ba38d6da,0.0,False
+StackOverflow,privacy,platform,20190401001036,https://stackoverflow.com/legal/privacy-policy,2019-04-01,2019Q2,5316,True,0,49824119f060db20f2f882c4744381aa,0.0,True
+StackOverflow,privacy,platform,20190701000639,https://stackoverflow.com/legal/privacy-policy,2019-07-01,2019Q3,5316,True,0,49824119f060db20f2f882c4744381aa,0.0,False
+StackOverflow,privacy,platform,20191001054443,https://stackoverflow.com/legal/privacy-policy,2019-10-01,2019Q4,5316,True,0,49824119f060db20f2f882c4744381aa,0.0,False
+StackOverflow,privacy,platform,20200101000208,https://stackoverflow.com/legal/privacy-policy,2020-01-01,2020Q1,5336,True,0,b07d491278170968cd5e1c6278feb721,0.0,True
+StackOverflow,privacy,platform,20200401023613,https://stackoverflow.com/legal/privacy-policy,2020-04-01,2020Q2,5308,True,0,72f0d6db6e86080f6a49b345669cc2c1,0.0,True
+StackOverflow,privacy,platform,20200701120938,https://stackoverflow.com/legal/privacy-policy,2020-07-01,2020Q3,5288,True,0,0830c0989dab1ac0ba153a4bfb68d341,0.0,True
+StackOverflow,privacy,platform,20201001081023,https://stackoverflow.com/legal/privacy-policy,2020-10-01,2020Q4,5305,True,0,1b40d5b8355b8d4e178ec8ead47ebd6e,0.0,True
+StackOverflow,privacy,platform,20210101114430,https://stackoverflow.com/legal/privacy-policy,2021-01-01,2021Q1,5288,True,0,0830c0989dab1ac0ba153a4bfb68d341,0.0,True
+StackOverflow,privacy,platform,20210401001823,https://stackoverflow.com/legal/privacy-policy,2021-04-01,2021Q2,5338,True,0,3dd5c8e40820f0ec69575547e2ba8b3b,0.0,True
+StackOverflow,privacy,platform,20210701211912,https://stackoverflow.com/legal/privacy-policy,2021-07-01,2021Q3,5356,True,0,4bd315c5ba0b6ba9a2ccb05bdb7f213e,0.0,True
+StackOverflow,privacy,platform,20211001024438,https://stackoverflow.com/legal/privacy-policy,2021-10-01,2021Q4,8537,True,0,953eaaed62ca1b7cd15e2d3017cf6a5e,0.0,True
+StackOverflow,privacy,platform,20220101012236,https://stackoverflow.com/legal/privacy-policy,2022-01-01,2022Q1,8506,True,0,10ec3045348398048db993078da6535f,0.0,True
+StackOverflow,privacy,platform,20220401032457,https://stackoverflow.com/legal/privacy-policy,2022-04-01,2022Q2,8509,True,0,0e489a761f5ce6b9b27f53cc0d87af3b,0.0,True
+StackOverflow,privacy,platform,20220701015958,https://stackoverflow.com/legal/privacy-policy,2022-07-01,2022Q3,8509,True,0,500a964aae36303e5afce86656ef5120,0.0,True
+StackOverflow,privacy,platform,20221001005447,https://stackoverflow.com/legal/privacy-policy,2022-10-01,2022Q4,8513,True,0,9efee69c654644372a91e952ddb077f2,0.0,True
+StackOverflow,privacy,platform,20230101012044,https://stackoverflow.com/legal/privacy-policy,2023-01-01,2023Q1,8513,True,0,9efee69c654644372a91e952ddb077f2,0.0,False
+StackOverflow,privacy,platform,20230401002531,https://stackoverflow.com/legal/privacy-policy,2023-04-01,2023Q2,8516,True,0,ab7ff5c7ba3c04bf5c1cc64d4e6e6929,0.0,True
+StackOverflow,privacy,platform,20230701002513,https://stackoverflow.com/legal/privacy-policy,2023-07-01,2023Q3,8516,True,0,ab7ff5c7ba3c04bf5c1cc64d4e6e6929,0.0,False
+StackOverflow,privacy,platform,20231001020115,https://stackoverflow.com/legal/privacy-policy,2023-10-01,2023Q4,8537,True,0,b0841c2745478f4ac23ea568df2e3c85,0.0,True
+StackOverflow,privacy,platform,20240101011202,https://stackoverflow.com/legal/privacy-policy,2024-01-01,2024Q1,8537,True,0,b0841c2745478f4ac23ea568df2e3c85,0.0,False
+StackOverflow,privacy,platform,20240401021124,https://stackoverflow.com/legal/privacy-policy,2024-04-01,2024Q2,8502,True,0,c41d24ce6cafbd7c801ad8737b0cbb51,0.0,True
+StackOverflow,privacy,platform,20240701005805,https://stackoverflow.com/legal/privacy-policy,2024-07-01,2024Q3,8502,True,0,c41d24ce6cafbd7c801ad8737b0cbb51,0.0,False
+StackOverflow,privacy,platform,20241001023523,https://stackoverflow.com/legal/privacy-policy,2024-10-01,2024Q4,8508,True,0,96563b9f360f2c146e935406a2a23ac3,0.0,True
+StackOverflow,privacy,platform,20250101184209,https://stackoverflow.com/legal/privacy-policy,2025-01-01,2025Q1,8508,True,0,96563b9f360f2c146e935406a2a23ac3,0.0,False
+StackOverflow,privacy,platform,20250401074250,https://stackoverflow.com/legal/privacy-policy,2025-04-01,2025Q2,8495,True,0,545899b0f5c362ee11f4ab424bd830de,0.0,True
+StackOverflow,privacy,platform,20250701025618,https://stackoverflow.com/legal/privacy-policy,2025-07-01,2025Q3,8536,True,0,646274fd4ed9f1c8b2a0c82a9a7824e1,0.0,True
+StackOverflow,privacy,platform,20251001013756,https://stackoverflow.com/legal/privacy-policy,2025-10-01,2025Q4,8552,True,0,8734e9ae4d2bbf00f516defb7795fff7,0.0,True
+StackOverflow,privacy,platform,20260101011627,https://stackoverflow.com/legal/privacy-policy,2026-01-01,2026Q1,8528,True,0,d2225089de96b449a3cfb1eefdfa1449,0.0,True
+StackOverflow,privacy,platform,20260401050056,https://stackoverflow.com/legal/privacy-policy,2026-04-01,2026Q2,8528,True,0,d2225089de96b449a3cfb1eefdfa1449,0.0,False
+StackOverflow,privacy,platform,20260701012012,https://stackoverflow.com/legal/privacy-policy,2026-07-01,2026Q3,8539,True,0,05f096cf7328ef5c18faa611ce225110,0.0,True
+StackOverflow,privacy,platform,20261001064029,https://stackoverflow.com/legal/privacy-policy,2026-10-01,2026Q4,8520,True,0,b25d00b3993917880602f0da5597a4de,0.0,True
+StackOverflow,terms,platform,20190101065740,https://stackoverflow.com/legal/terms-of-service/public,2019-01-01,2019Q1,4113,True,0,9897f40c3fa233758960905e08344224,0.0,False
+StackOverflow,terms,platform,20190401000933,https://stackoverflow.com/legal/terms-of-service/public,2019-04-01,2019Q2,4113,True,0,9897f40c3fa233758960905e08344224,0.0,False
+StackOverflow,terms,platform,20190701003847,https://stackoverflow.com/legal/terms-of-service/public,2019-07-01,2019Q3,4108,True,0,e0427b9e55d15e88666a2e81cb1f448b,0.0,True
+StackOverflow,terms,platform,20191001055528,https://stackoverflow.com/legal/terms-of-service/public,2019-10-01,2019Q4,4108,True,0,e0427b9e55d15e88666a2e81cb1f448b,0.0,False
+StackOverflow,terms,platform,20200101000210,https://stackoverflow.com/legal/terms-of-service/public,2020-01-01,2020Q1,4133,True,0,f266e5c10d8e6ead6438625bdef9b8b6,0.0,True
+StackOverflow,terms,platform,20200401082213,https://stackoverflow.com/legal/terms-of-service/public,2020-04-01,2020Q2,4133,True,0,f266e5c10d8e6ead6438625bdef9b8b6,0.0,False
+StackOverflow,terms,platform,20200701000820,https://stackoverflow.com/legal/terms-of-service/public,2020-07-01,2020Q3,4147,True,0,0588bc51d3bedc6c6cc037dabe487405,0.0,True
+StackOverflow,terms,platform,20201001081023,https://stackoverflow.com/legal/terms-of-service/public,2020-10-01,2020Q4,4164,True,0,f054140b0ee20082a48b67c787f05e32,0.0,True
+StackOverflow,terms,platform,20210101114405,https://stackoverflow.com/legal/terms-of-service/public,2021-01-01,2021Q1,4147,True,0,0588bc51d3bedc6c6cc037dabe487405,0.0,True
+StackOverflow,terms,platform,20210401000427,https://stackoverflow.com/legal/terms-of-service/public,2021-04-01,2021Q2,4150,True,0,7d53c0d12191a4f843c7afb5e39cd9a0,0.0,True
+StackOverflow,terms,platform,20210701011813,https://stackoverflow.com/legal/terms-of-service/public,2021-07-01,2021Q3,4168,True,0,4d337a4164b844534c882d3d17a07095,0.0,True
+StackOverflow,terms,platform,20211001004318,https://stackoverflow.com/legal/terms-of-service/public,2021-10-01,2021Q4,4176,True,0,99c535be8f29a19beacca2cfe8beb89b,0.0,True
+StackOverflow,terms,platform,20220101014922,https://stackoverflow.com/legal/terms-of-service/public,2022-01-01,2022Q1,4168,True,0,4d337a4164b844534c882d3d17a07095,0.0,True
+StackOverflow,terms,platform,20220401061543,https://stackoverflow.com/legal/terms-of-service/public,2022-04-01,2022Q2,4786,True,0,78d5fdcc3a6fec4280a4f001904a1fea,0.0,True
+StackOverflow,terms,platform,20220701002224,https://stackoverflow.com/legal/terms-of-service/public,2022-07-01,2022Q3,4786,True,0,f0f1886479e91cd57888d6789220b0d3,0.0,True
+StackOverflow,terms,platform,20221001082505,https://stackoverflow.com/legal/terms-of-service/public,2022-10-01,2022Q4,4790,True,0,cc9ac1e0ce01f9addeb9485fa33345be,0.0,True
+StackOverflow,terms,platform,20230101015852,https://stackoverflow.com/legal/terms-of-service/public,2023-01-01,2023Q1,4790,True,0,8c22ac6aed3dfdc866bd228fd2c66df8,0.0,True
+StackOverflow,terms,platform,20230401010749,https://stackoverflow.com/legal/terms-of-service/public,2023-04-01,2023Q2,4793,True,0,fb7901bb0489224fe509021cfd1e47f1,0.0,True
+StackOverflow,terms,platform,20230702011633,https://stackoverflow.com/legal/terms-of-service/public,2023-07-02,2023Q3,4793,True,0,fb7901bb0489224fe509021cfd1e47f1,0.0,False
+StackOverflow,terms,platform,20231001055021,https://stackoverflow.com/legal/terms-of-service/public,2023-10-01,2023Q4,4809,True,0,449f168f972f7ca75bbb1d7efbb77197,0.0,True
+StackOverflow,terms,platform,20240101011502,https://stackoverflow.com/legal/terms-of-service/public,2024-01-01,2024Q1,4809,True,0,449f168f972f7ca75bbb1d7efbb77197,0.0,False
+StackOverflow,terms,platform,20240401020112,https://stackoverflow.com/legal/terms-of-service/public,2024-04-01,2024Q2,4774,True,0,0bd0d2be20472b893d46b99f3184e915,0.0,True
+StackOverflow,terms,platform,20240701005809,https://stackoverflow.com/legal/terms-of-service/public,2024-07-01,2024Q3,4774,True,0,0bd0d2be20472b893d46b99f3184e915,0.0,False
+StackOverflow,terms,platform,20241001025336,https://stackoverflow.com/legal/terms-of-service/public,2024-10-01,2024Q4,4257,True,0,ba22374d00d84d8f9631c105da4cfde1,0.0,True
+StackOverflow,terms,platform,20250101082130,https://stackoverflow.com/legal/terms-of-service/public,2025-01-01,2025Q1,4257,True,0,ba22374d00d84d8f9631c105da4cfde1,0.0,False
+StackOverflow,terms,platform,20250402195943,https://stackoverflow.com/legal/terms-of-service/public,2025-04-02,2025Q2,4244,True,0,42d2fb0e8b3e5d5f84eed289a4bfb293,0.0,True
+StackOverflow,terms,platform,20250701014905,https://stackoverflow.com/legal/terms-of-service/public,2025-07-01,2025Q3,4244,True,0,42d2fb0e8b3e5d5f84eed289a4bfb293,0.0,False
+StackOverflow,terms,platform,20251001013744,https://stackoverflow.com/legal/terms-of-service/public,2025-10-01,2025Q4,4260,True,0,a34d99ba8a29c11f9f6c1ffa6b3eea27,0.0,True
+StackOverflow,terms,platform,20260101070716,https://stackoverflow.com/legal/terms-of-service/public,2026-01-01,2026Q1,4854,True,3,caeda51838be324e61e5283c2ee1bdea,6.1804697156983925,True
+StackOverflow,terms,platform,20260401000100,https://stackoverflow.com/legal/terms-of-service/public,2026-04-01,2026Q2,4854,True,3,caeda51838be324e61e5283c2ee1bdea,6.1804697156983925,False
+StackOverflow,terms,platform,20260701012003,https://stackoverflow.com/legal/terms-of-service/public,2026-07-01,2026Q3,4865,True,3,4cf534a97b52a0a35cc3328e99a6e1a3,6.166495375128469,True
+StackOverflow,terms,platform,20261001064029,https://stackoverflow.com/legal/terms-of-service/public,2026-10-01,2026Q4,4846,True,3,a9e75c0c60ecf19de238aca2afb73efe,6.190672719768881,True
+X,privacy,platform,20190101071845,https://twitter.com/en/privacy,2019-01-01,2019Q1,5738,True,0,d47d710eb604c89cb28ccdd598ff2551,0.0,False
+X,privacy,platform,20190401065558,https://twitter.com/en/privacy,2019-04-01,2019Q2,5738,True,0,d47d710eb604c89cb28ccdd598ff2551,0.0,False
+X,privacy,platform,20190701002337,https://twitter.com/en/privacy,2019-07-01,2019Q3,5738,True,0,d47d710eb604c89cb28ccdd598ff2551,0.0,False
+X,privacy,platform,20191001000027,https://twitter.com/en/privacy,2019-10-01,2019Q4,5738,True,0,d47d710eb604c89cb28ccdd598ff2551,0.0,False
+X,privacy,platform,20200101000045,https://twitter.com/en/privacy,2020-01-01,2020Q1,11295,True,0,41d22a239cc94c480512759f6ea413d2,0.0,True
+X,privacy,platform,20200401002751,https://twitter.com/en/privacy,2020-04-01,2020Q2,6285,True,0,f0d944f2779ee949b16e401c7ed8ee29,0.0,True
+X,privacy,platform,20200701082017,https://twitter.com/en/privacy,2020-07-01,2020Q3,6270,True,0,f68687e1c35b46e619fcaeeb02f4a86e,0.0,True
+X,privacy,platform,20201001023301,https://twitter.com/en/privacy,2020-10-01,2020Q4,6293,True,0,584b0e8adc82686143623a6921878dde,0.0,True
+X,privacy,platform,20210101002236,https://twitter.com/en/privacy,2021-01-01,2021Q1,6293,True,0,584b0e8adc82686143623a6921878dde,0.0,False
+X,privacy,platform,20210401055505,https://twitter.com/en/privacy,2021-04-01,2021Q2,6293,True,0,584b0e8adc82686143623a6921878dde,0.0,False
+X,privacy,platform,20210701000713,https://twitter.com/en/privacy,2021-07-01,2021Q3,6293,True,0,584b0e8adc82686143623a6921878dde,0.0,False
+X,privacy,platform,20211001020422,https://twitter.com/en/privacy,2021-10-01,2021Q4,6515,True,0,1112ae8ab25b6c52d8089d613fbf9d59,0.0,True
+X,privacy,platform,20220101032806,https://twitter.com/en/privacy,2022-01-01,2022Q1,6515,True,0,1112ae8ab25b6c52d8089d613fbf9d59,0.0,False
+X,privacy,platform,20220401001515,https://twitter.com/en/privacy,2022-04-01,2022Q2,6515,True,0,1112ae8ab25b6c52d8089d613fbf9d59,0.0,False
+X,privacy,platform,20220701000104,https://twitter.com/en/privacy,2022-07-01,2022Q3,4471,True,0,e224b6ae6ef59a06bd3efc80256452fd,0.0,True
+X,privacy,platform,20221001023841,https://twitter.com/en/privacy,2022-10-01,2022Q4,4471,True,0,e224b6ae6ef59a06bd3efc80256452fd,0.0,False
+X,privacy,platform,20230101004225,https://twitter.com/en/privacy,2023-01-01,2023Q1,4471,True,0,e224b6ae6ef59a06bd3efc80256452fd,0.0,False
+X,privacy,platform,20230401000709,https://twitter.com/en/privacy,2023-04-01,2023Q2,4471,True,0,e224b6ae6ef59a06bd3efc80256452fd,0.0,False
+X,privacy,platform,20230701002830,https://twitter.com/en/privacy,2023-07-01,2023Q3,4393,True,0,4c0e0d63a7f5a62d899e4ab5fe097ee9,0.0,True
+X,privacy,platform,20231001011813,https://twitter.com/en/privacy,2023-10-01,2023Q4,4685,True,2,72661983c754ab39c30369558c381268,4.268943436499466,True
+X,privacy,platform,20240101001636,https://twitter.com/en/privacy,2024-01-01,2024Q1,4696,True,2,8857ac439998af529bc9f8d39444b783,4.258943781942079,True
+X,privacy,platform,20240401004737,https://twitter.com/en/privacy,2024-04-01,2024Q2,3948,True,2,ca50ba4d613a05fd4587bc543b1ff9c8,5.065856129685917,True
+X,privacy,platform,20240701004132,https://x.com/en/privacy,2024-07-01,2024Q3,3978,True,2,71da56cbabacc1b9751c9f839a3d0d53,5.027652086475616,True
+X,privacy,platform,20241001005827,https://x.com/en/privacy,2024-10-01,2024Q4,4728,True,2,87ffc56c76861bc9ea3c84af03e13d83,4.230118443316413,True
+X,privacy,platform,20250101073111,https://x.com/en/privacy,2025-01-01,2025Q1,5434,True,3,33013bdf877b537dffc93cf3b9025835,5.520794994479205,True
+X,privacy,platform,20250401165234,https://x.com/en/privacy,2025-04-01,2025Q2,5434,True,3,33013bdf877b537dffc93cf3b9025835,5.520794994479205,False
+X,privacy,platform,20250701181952,https://x.com/en/privacy,2025-07-01,2025Q3,10935,True,6,27f37071f403fa089f5069b6525a0d13,5.486968449931413,True
+X,privacy,platform,20251001000253,https://x.com/en/privacy,2025-10-01,2025Q4,5471,True,3,171c838dde46038b89519a117ca5c512,5.483458234326449,True
+X,privacy,platform,20260101002543,https://x.com/en/privacy,2026-01-01,2026Q1,10955,True,6,28e25ae94f3ad15692bd5b49a816a861,5.476951163852122,True
+X,privacy,platform,20260401000428,https://x.com/en/privacy,2026-04-01,2026Q2,5490,True,3,af591628b7a7138926c124e1e9ca16d7,5.46448087431694,True
+X,privacy,platform,20260701061339,https://x.com/en/privacy,2026-07-01,2026Q3,5490,True,3,af591628b7a7138926c124e1e9ca16d7,5.46448087431694,False
+X,privacy,platform,20261001000125,https://x.com/en/privacy,2026-10-01,2026Q4,5499,True,3,61a8587b30dc22e6efbdf456d9c36b80,5.455537370430987,True
+X,terms,platform,20190101071842,https://twitter.com/en/tos,2019-01-01,2019Q1,5555,True,0,da10e8e232eda5b5992c921143564fba,0.0,False
+X,terms,platform,20190401065556,https://twitter.com/en/tos,2019-04-01,2019Q2,5555,True,0,da10e8e232eda5b5992c921143564fba,0.0,False
+X,terms,platform,20190701002337,https://twitter.com/en/tos,2019-07-01,2019Q3,5555,True,0,da10e8e232eda5b5992c921143564fba,0.0,False
+X,terms,platform,20191001000020,https://twitter.com/en/tos,2019-10-01,2019Q4,5560,True,0,9d26f00e40119149559b1994f57d5437,0.0,True
+X,terms,platform,20200101000040,https://twitter.com/en/tos,2020-01-01,2020Q1,11295,True,0,68781489bc707faca5212d1b7bc38a8d,0.0,True
+X,terms,platform,20200401034319,https://twitter.com/en/tos,2020-04-01,2020Q2,5821,True,0,987e6caeab029cafc8990843e8fd9e4f,0.0,True
+X,terms,platform,20200701081950,https://twitter.com/en/tos,2020-07-01,2020Q3,5852,True,0,abb3f86489ef0357fa7575bdae6fd6d9,0.0,True
+X,terms,platform,20201001023248,https://twitter.com/en/tos,2020-10-01,2020Q4,5853,True,0,253d5553e470434e4184b1d967a4dc71,0.0,True
+X,terms,platform,20210101011043,https://twitter.com/en/tos,2021-01-01,2021Q1,5859,True,0,7d493061796da68c7d7ecd217c985661,0.0,True
+X,terms,platform,20210401055450,https://twitter.com/en/tos,2021-04-01,2021Q2,5859,True,0,7d493061796da68c7d7ecd217c985661,0.0,False
+X,terms,platform,20210701043137,https://twitter.com/en/tos,2021-07-01,2021Q3,5859,True,0,7d493061796da68c7d7ecd217c985661,0.0,False
+X,terms,platform,20211001055252,https://twitter.com/en/tos,2021-10-01,2021Q4,5917,True,0,eaa235c1e9aef23e7414509b92f33e70,0.0,True
+X,terms,platform,20220101032817,https://twitter.com/en/tos,2022-01-01,2022Q1,5917,True,0,eaa235c1e9aef23e7414509b92f33e70,0.0,False
+X,terms,platform,20220401011523,https://twitter.com/en/tos,2022-04-01,2022Q2,5917,True,0,eaa235c1e9aef23e7414509b92f33e70,0.0,False
+X,terms,platform,20220701132348,https://twitter.com/en/tos,2022-07-01,2022Q3,5972,True,0,dd2db71315faa3dda8f80bdca0653625,0.0,True
+X,terms,platform,20221001051436,https://twitter.com/en/tos,2022-10-01,2022Q4,5972,True,0,dd2db71315faa3dda8f80bdca0653625,0.0,False
+X,terms,platform,20230101061846,https://twitter.com/en/tos,2023-01-01,2023Q1,5972,True,0,dd2db71315faa3dda8f80bdca0653625,0.0,False
+X,terms,platform,20230402012944,https://twitter.com/en/tos,2023-04-02,2023Q2,5972,True,0,dd2db71315faa3dda8f80bdca0653625,0.0,False
+X,terms,platform,20230701001204,https://twitter.com/en/tos,2023-07-01,2023Q3,5987,True,0,e8f3897e1913f1847e62bb7110554182,0.0,True
+X,terms,platform,20231001011935,https://twitter.com/en/tos,2023-10-01,2023Q4,6998,True,0,00683335d497ae33f9db9ae7b589f285,0.0,True
+X,terms,platform,20240101022103,https://twitter.com/en/tos,2024-01-01,2024Q1,7146,True,0,a3a35443cf2c8d6833002e2d4dc847b1,0.0,True
+X,terms,platform,20240401004141,https://twitter.com/en/tos,2024-04-01,2024Q2,7146,True,0,a3a35443cf2c8d6833002e2d4dc847b1,0.0,False
+X,terms,platform,20240701154016,https://x.com/en/tos,2024-07-01,2024Q3,7146,True,0,a3a35443cf2c8d6833002e2d4dc847b1,0.0,False
+X,terms,platform,20241001050407,https://x.com/en/tos,2024-10-01,2024Q4,7146,True,0,a3a35443cf2c8d6833002e2d4dc847b1,0.0,False
+X,terms,platform,20250101072734,https://x.com/en/tos,2025-01-01,2025Q1,8319,True,4,9e52139387af9743c0e237c1c8ab7ba4,4.808270224786633,True
+X,terms,platform,20250402052341,https://x.com/en/tos,2025-04-02,2025Q2,8321,True,4,bcb1b7bd5ef56194bce064e8bce4cd37,4.807114529503665,True
+X,terms,platform,20250701201504,https://x.com/en/tos,2025-07-01,2025Q3,8321,True,4,a11ebfef3ddf0a6246e4dfb28c0a553f,4.807114529503665,True
+X,terms,platform,20251001000148,https://x.com/en/tos,2025-10-01,2025Q4,8319,True,4,b401984767726e80488311d952219daf,4.808270224786633,True
+X,terms,platform,20260101013220,https://x.com/en/tos,2026-01-01,2026Q1,17664,True,8,96466f20ead93f540473152f954a72f7,4.528985507246377,True
+X,terms,platform,20260401000318,https://x.com/en/tos,2026-04-01,2026Q2,9346,True,4,f4280852a64fca1a75e08077c1ec1ae7,4.279905842071474,True
+X,terms,platform,20260703073851,https://x.com/en/tos,2026-07-03,2026Q3,9387,True,4,7764521b492fc8047fcaab87c1b61cb2,4.26121231490359,True
+X,terms,platform,20261001000126,https://x.com/en/tos,2026-10-01,2026Q4,19296,True,8,4b78de19059a79dad69f3f808b38bd12,4.1459369817578775,True
+Zoom,privacy,platform,20211101192401,https://explore.zoom.us/en/privacy/,2021-11-01,2021Q4,4689,True,0,9019033b45b2cd65dab9235ef3af30fe,0.0,False
+Zoom,privacy,platform,20220104025535,https://explore.zoom.us/en/privacy/,2022-01-04,2022Q1,4845,True,0,cecc0198d226c246275324891155d022,0.0,True
+Zoom,privacy,platform,20220405154615,https://explore.zoom.us/en/privacy/,2022-04-05,2022Q2,4792,True,0,3adfc082208afbaf283904507d6b39ed,0.0,True
+Zoom,privacy,platform,20220701024008,https://explore.zoom.us/en/privacy/,2022-07-01,2022Q3,4792,True,0,3adfc082208afbaf283904507d6b39ed,0.0,False
+Zoom,privacy,platform,20221001025254,https://explore.zoom.us/en/privacy/,2022-10-01,2022Q4,5372,True,0,8e1b752d2b2961b0a5d7bf351d124093,0.0,True
+Zoom,privacy,platform,20230101093027,https://explore.zoom.us/en/privacy/,2023-01-01,2023Q1,7015,True,0,64713fff20fdd4c29f04868ce135d805,0.0,True
+Zoom,privacy,platform,20230401000600,https://explore.zoom.us/en/privacy/,2023-04-01,2023Q2,7027,True,0,702f3f52989538f9af886905b4e37713,0.0,True
+Zoom,privacy,platform,20230701142919,https://explore.zoom.us/en/privacy/,2023-07-01,2023Q3,7206,True,2,1453684ed481914f130437af4bcb6600,2.775464890369137,True
+Zoom,privacy,platform,20231001044917,https://explore.zoom.us/en/privacy/,2023-10-01,2023Q4,7390,True,4,37ef3deeb349c00008dfbde24400ea36,5.412719891745603,True
+Zoom,privacy,platform,20240101160653,https://explore.zoom.us/en/privacy/,2024-01-01,2024Q1,8062,True,4,d3288d6fbc8166047b60357d1ad8817f,4.9615480029769286,True
+Zoom,privacy,platform,20240401162537,https://explore.zoom.us/en/privacy/,2024-04-01,2024Q2,8080,True,4,44204aa91c40dc10ca5c2fbb49772ef7,4.9504950495049505,True
+Zoom,privacy,platform,20240702074338,https://explore.zoom.us/en/privacy/,2024-07-02,2024Q3,8080,True,4,44204aa91c40dc10ca5c2fbb49772ef7,4.9504950495049505,False
+Zoom,privacy,platform,20250204225501,https://www.zoom.com/en/trust/privacy/privacy-statement/,2025-02-04,2025Q1,8304,True,4,21b6f854023b44daab82c07a1dc68624,4.8169556840077075,True
+Zoom,privacy,platform,20250401194201,https://www.zoom.com/en/trust/privacy/privacy-statement/,2025-04-01,2025Q2,8304,True,4,21b6f854023b44daab82c07a1dc68624,4.8169556840077075,False
+Zoom,privacy,platform,20250702052804,https://www.zoom.com/en/trust/privacy/privacy-statement/,2025-07-02,2025Q3,8154,True,4,0beb9007d76976d2b56b503bf0e749fc,4.905567819475104,True
+Zoom,privacy,platform,20251001030300,https://www.zoom.com/en/trust/privacy/privacy-statement/,2025-10-01,2025Q4,8154,True,4,0beb9007d76976d2b56b503bf0e749fc,4.905567819475104,False
+Zoom,privacy,platform,20260101014705,https://www.zoom.com/en/trust/privacy/privacy-statement/,2026-01-01,2026Q1,8154,True,4,0beb9007d76976d2b56b503bf0e749fc,4.905567819475104,False
+Zoom,privacy,platform,20260401010434,https://www.zoom.com/en/trust/privacy/privacy-statement/,2026-04-01,2026Q2,8149,True,4,dc77835475c8e6ab748dbcbfea397200,4.908577739599951,True
+Zoom,privacy,platform,20260701032111,https://www.zoom.com/en/trust/privacy/privacy-statement/,2026-07-01,2026Q3,8149,True,4,4b4585eb50a7d9ec6ffb145dc5294c6c,4.908577739599951,True
+Zoom,privacy,platform,20261001015002,https://www.zoom.com/en/trust/privacy/privacy-statement/,2026-10-01,2026Q4,8237,True,4,eaef0bfa1bee54a8eb7d207c3dd5e736,4.856136943061794,True
+Zoom,terms,platform,20210824034400,https://explore.zoom.us/en/terms/,2021-08-24,2021Q3,4718,True,0,b4d6488728726b4266a853b4c7900808,0.0,False
+Zoom,terms,platform,20211001130344,https://explore.zoom.us/en/terms/,2021-10-01,2021Q4,4718,True,0,b4d6488728726b4266a853b4c7900808,0.0,False
+Zoom,terms,platform,20220116093759,https://explore.zoom.us/en/terms/,2022-01-16,2022Q1,4887,True,0,1eab872490fc3afebb9bfe3fb22aa2e5,0.0,True
+Zoom,terms,platform,20220411214950,https://explore.zoom.us/en/terms/,2022-04-11,2022Q2,4892,True,0,cca253c37b13f4b90ad24bbf55fd5a85,0.0,True
+Zoom,terms,platform,20220701012454,https://explore.zoom.us/en/terms/,2022-07-01,2022Q3,6101,True,0,ef117d18ca10a7c9857c31e6c9721ace,0.0,True
+Zoom,terms,platform,20221001010357,https://explore.zoom.us/en/terms/,2022-10-01,2022Q4,6081,True,0,074f26eacad622abb64451d409c3daa4,0.0,True
+Zoom,terms,platform,20230101074007,https://explore.zoom.us/en/terms/,2023-01-01,2023Q1,6288,True,0,17bf692726412cba40f29ede3c11f672,0.0,True
+Zoom,terms,platform,20230401010654,https://explore.zoom.us/en/terms/,2023-04-01,2023Q2,6292,True,0,7c7ed6b43a0d3daf21f4ebe3376d3042,0.0,True
+Zoom,terms,platform,20230701221912,https://explore.zoom.us/en/terms/,2023-07-01,2023Q3,14413,True,4,0ce389d25799d4539f9ceaaf823aea8a,2.775272323596753,True
+Zoom,terms,platform,20231001044906,https://explore.zoom.us/en/terms/,2023-10-01,2023Q4,13939,True,2,64f6e80ccbf62516336f890c7447868f,1.4348231580457707,True
+Zoom,terms,platform,20240104173716,https://explore.zoom.us/en/terms/,2024-01-04,2024Q1,13939,True,2,64f6e80ccbf62516336f890c7447868f,1.4348231580457707,False
+Zoom,terms,platform,20240401160820,https://explore.zoom.us/en/terms/,2024-04-01,2024Q2,13939,True,2,64f6e80ccbf62516336f890c7447868f,1.4348231580457707,False
+Zoom,terms,platform,20240703155828,https://explore.zoom.us/en/terms/,2024-07-03,2024Q3,13939,True,2,64f6e80ccbf62516336f890c7447868f,1.4348231580457707,False
+Zoom,terms,platform,20241004033149,https://www.zoom.com/en/trust/terms/,2024-10-04,2024Q4,13973,True,2,a58f3eab7bb69e694c124112940cc404,1.4313318542904174,True
+Zoom,terms,platform,20250108173109,https://www.zoom.com/en/trust/terms/,2025-01-08,2025Q1,13969,True,2,cc5f5c54cdd90ee643eb0bcff539e485,1.4317417137948314,True
+Zoom,terms,platform,20250401142611,https://www.zoom.com/en/trust/terms/,2025-04-01,2025Q2,13969,True,2,cc5f5c54cdd90ee643eb0bcff539e485,1.4317417137948314,False
+Zoom,terms,platform,20250702052804,https://www.zoom.com/en/trust/terms/,2025-07-02,2025Q3,13969,True,2,cc5f5c54cdd90ee643eb0bcff539e485,1.4317417137948314,False
+Zoom,terms,platform,20251004033627,https://www.zoom.com/en/trust/terms/,2025-10-04,2025Q4,13969,True,2,cc5f5c54cdd90ee643eb0bcff539e485,1.4317417137948314,False
+Zoom,terms,platform,20260108072650,https://www.zoom.com/en/trust/terms/,2026-01-08,2026Q1,13969,True,2,cc5f5c54cdd90ee643eb0bcff539e485,1.4317417137948314,False
+Zoom,terms,platform,20260401010433,https://www.zoom.com/en/trust/terms/,2026-04-01,2026Q2,13969,True,2,cc5f5c54cdd90ee643eb0bcff539e485,1.4317417137948314,False
+Zoom,terms,platform,20260701032111,https://www.zoom.com/en/trust/terms/,2026-07-01,2026Q3,13969,True,2,cc5f5c54cdd90ee643eb0bcff539e485,1.4317417137948314,False
+Zoom,terms,platform,20261001015002,https://www.zoom.com/en/trust/terms/,2026-10-01,2026Q4,13969,True,2,cc5f5c54cdd90ee643eb0bcff539e485,1.4317417137948314,False
+xAI,privacy,AI lab,20231105204933,https://x.ai/legal/privacy-policy/,2023-11-05,2023Q4,3173,True,3,5498b6438797d8f5e3fb8a76a56737d9,9.454774661203908,False
+xAI,privacy,AI lab,20240104203231,https://x.ai/legal/privacy-policy/,2024-01-04,2024Q1,3173,True,3,5498b6438797d8f5e3fb8a76a56737d9,9.454774661203908,False
+xAI,privacy,AI lab,20241105061714,https://x.ai/legal/privacy-policy,2024-11-05,2024Q4,5693,True,6,065e2fab25eab1902668cc78085fb54a,10.539258738802037,True
+xAI,privacy,AI lab,20250103080755,https://x.ai/legal/privacy-policy,2025-01-03,2025Q1,5743,True,5,cb48cd419c425ab2700cbbead27d1e60,8.706251088281386,True
+xAI,privacy,AI lab,20250401020744,https://x.ai/legal/privacy-policy,2025-04-01,2025Q2,4026,True,7,0fc065e1f9045070e0b900c94d6a9c4d,17.386984600099353,True
+xAI,privacy,AI lab,20250708180458,https://x.ai/legal/privacy-policy,2025-07-08,2025Q3,4117,True,7,431397127c579616a31899560bc3458b,17.002671848433327,True
+xAI,privacy,AI lab,20251001050025,https://x.ai/legal/privacy-policy,2025-10-01,2025Q4,4178,True,7,de7449bf4d607a3bb5452365a46f52e2,16.75442795595979,True
+xAI,privacy,AI lab,20260101041650,https://x.ai/legal/privacy-policy,2026-01-01,2026Q1,4173,True,7,2598d1bd47804d87ad35e46316bc9da0,16.774502755811167,True
+xAI,privacy,AI lab,20260401165200,https://x.ai/legal/privacy-policy,2026-04-01,2026Q2,4237,True,8,f895c998b4e6b845d23b1dfcdbb4f756,18.881283927307056,True
+xAI,privacy,AI lab,20260703114055,https://x.ai/legal/privacy-policy,2026-07-03,2026Q3,4203,True,8,0ee8a1c61f39f1979491bfea93a4a935,19.034023316678564,True
+xAI,privacy,AI lab,20261001070529,https://x.ai/legal/privacy-policy,2026-10-01,2026Q4,4203,True,8,b28f8b10030ca27ae9507288f17dcba6,19.034023316678564,True
+xAI,terms,AI lab,20231105204933,https://x.ai/legal/terms-of-service/,2023-11-05,2023Q4,4345,True,2,b583aa8efbb7549114ff62afec4d3cdb,4.602991944764097,False
+xAI,terms,AI lab,20240104203347,https://x.ai/legal/terms-of-service/,2024-01-04,2024Q1,4345,True,2,b583aa8efbb7549114ff62afec4d3cdb,4.602991944764097,False
+xAI,terms,AI lab,20241105061712,https://x.ai/legal/terms-of-service,2024-11-05,2024Q4,9661,True,6,db9f0082df21eb91253aa7a91978e5e4,6.210537211468792,True
+xAI,terms,AI lab,20250103080800,https://x.ai/legal/terms-of-service,2025-01-03,2025Q1,9738,True,6,c420a08cb4764ca454f419284b3b14bf,6.161429451632779,True
+xAI,terms,AI lab,20250402012002,https://x.ai/legal/terms-of-service,2025-04-02,2025Q2,6938,True,6,38fde4fb67113a8666acdc11b32a65ea,8.648025367541077,True
+xAI,terms,AI lab,20250701160315,https://x.ai/legal/terms-of-service,2025-07-01,2025Q3,5439,True,6,f7364f89be34b60e453ce4af1d124121,11.031439602868176,True
+xAI,terms,AI lab,20251018143416,https://x.ai/legal/terms-of-service,2025-10-18,2025Q4,5439,True,6,4ff03eb3dc6a0edcaae19f7eebb22c6c,11.031439602868176,True
+xAI,terms,AI lab,20260102155302,https://x.ai/legal/terms-of-service,2026-01-02,2026Q1,5946,True,6,ea3057cecdf0cbb84cca209292e29d1d,10.090817356205854,True
+xAI,terms,AI lab,20260416184625,https://x.ai/legal/terms-of-service,2026-04-16,2026Q2,6358,True,6,e924967ae39ea367a6274bc86db96dda,9.436929852154766,True
+xAI,terms,AI lab,20260701071133,https://x.ai/legal/terms-of-service,2026-07-01,2026Q3,7032,True,7,d9f88f4d31385e6969863e718a17c9bd,9.954493742889646,True
+xAI,terms,AI lab,20261001070528,https://x.ai/legal/terms-of-service,2026-10-01,2026Q4,7914,True,7,0af0e5f6bdf464e288c76a0befa38a7d,8.845084660096031,True

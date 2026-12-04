@@ -1,0 +1,44 @@
+company,doc,group,quarters,first,last,latest_chars,usable
+Adobe,ML FAQ,platform,28,2019Q1,2026Q1,5468,True
+Adobe,privacy,platform,32,2019Q1,2026Q4,42343,True
+Adobe,terms,platform,32,2019Q1,2026Q4,131,True
+Anthropic,privacy,AI lab,12,2024Q1,2026Q4,40091,True
+Anthropic,terms,AI lab,12,2024Q1,2026Q4,28777,True
+Discord,privacy,platform,27,2020Q2,2026Q4,35521,True
+Discord,terms,platform,27,2020Q2,2026Q4,59562,True
+Dropbox,AI principles,platform,14,2023Q3,2026Q4,2081,True
+Dropbox,privacy,platform,32,2019Q1,2026Q4,17788,True
+Dropbox,terms,platform,32,2019Q1,2026Q4,25378,True
+Google,Gemini privacy,platform,12,2024Q1,2026Q4,279,True
+Google,privacy,platform,32,2019Q1,2026Q4,65754,True
+Google,terms,platform,32,2019Q1,2026Q4,29456,True
+Grammarly,privacy,platform,31,2019Q1,2026Q3,35463,True
+Grammarly,terms,platform,32,2019Q1,2026Q4,57342,True
+LinkedIn,privacy,platform,32,2019Q1,2026Q4,42681,True
+LinkedIn,terms,platform,32,2019Q1,2026Q4,32826,True
+Meta,gen AI privacy,platform,14,2023Q3,2026Q4,1669,True
+Meta,privacy,platform,32,2019Q1,2026Q4,57108,True
+Meta,terms,platform,32,2019Q1,2026Q4,39196,True
+Microsoft,privacy,platform,32,2019Q1,2026Q4,212719,True
+Microsoft,terms,platform,32,2019Q1,2026Q4,116642,True
+OpenAI,privacy,AI lab,16,2023Q1,2026Q4,28644,True
+OpenAI,terms,AI lab,16,2023Q1,2026Q4,20594,True
+Perplexity,privacy,AI lab,11,2024Q1,2026Q3,37372,True
+Perplexity,terms,AI lab,12,2024Q1,2026Q4,55981,True
+Pinterest,privacy,platform,32,2019Q1,2026Q4,48635,True
+Pinterest,terms,platform,32,2019Q1,2026Q4,29734,True
+Reddit,privacy,platform,32,2019Q1,2026Q4,60999,True
+Reddit,terms,platform,32,2019Q1,2026Q4,84964,True
+Slack,AI principles,platform,26,2020Q3,2026Q4,7101,True
+Slack,privacy,platform,26,2020Q3,2026Q4,39123,True
+Slack,terms,platform,32,2019Q1,2026Q4,13220,True
+Spotify,privacy,platform,32,2019Q1,2026Q4,40781,True
+Spotify,terms,platform,32,2019Q1,2026Q4,55147,True
+StackOverflow,privacy,platform,32,2019Q1,2026Q4,53451,True
+StackOverflow,terms,platform,32,2019Q1,2026Q4,30372,True
+X,privacy,platform,32,2019Q1,2026Q4,33445,True
+X,terms,platform,32,2019Q1,2026Q4,120900,True
+Zoom,privacy,platform,20,2021Q4,2026Q4,53823,True
+Zoom,terms,platform,22,2021Q3,2026Q4,87429,True
+xAI,privacy,AI lab,11,2023Q4,2026Q4,26197,True
+xAI,terms,AI lab,11,2023Q4,2026Q4,48899,True
