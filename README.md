@@ -66,4 +66,5 @@ This project examines how AI language in major online platforms' and AI labs' pr
 
 ## How to reproduce
 
-1. Clone the repository and install the dependencies:
+1. Clone the repository and install the dependencies
+2. Notebook won't run unless the cache/ and data/ folders are in your directory.
